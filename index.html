@@ -172,6 +172,7 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
           <button class="btn-cia btn-azul" type="button" id="btnCotarAzul">✈️ Azul Linhas Aéreas</button>
           <button class="btn-cia btn-latam" type="button" id="btnCotarLatam">✈️ LATAM Airlines</button>
           <button class="btn-cia btn-decolar" type="button" id="btnCotarDecolar">🌐 Comparar na Decolar</button>
+          <button class="btn-cia" style="background:#0284c7" type="button" id="btnCotarAviasales">🔍 Menores Tarifas (Aviasales)</button>
         </div>
 
         <!-- Rota Especial em Destaque -->
@@ -185,6 +186,7 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
             <button class="btn-cia btn-gol" style="padding:8px 14px;font-size:12.5px" onclick="cotarRotaEspecifica('GOL','BEL','MCP','2027-01-16','2027-01-23')">Ver na GOL →</button>
             <button class="btn-cia btn-azul" style="padding:8px 14px;font-size:12.5px" onclick="cotarRotaEspecifica('Azul','BEL','MCP','2027-01-16','2027-01-23')">Ver na Azul →</button>
             <button class="btn-cia btn-latam" style="padding:8px 14px;font-size:12.5px" onclick="cotarRotaEspecifica('LATAM','BEL','MCP','2027-01-16','2027-01-23')">Ver na LATAM →</button>
+            <button class="btn-cia" style="background:#0284c7;padding:8px 14px;font-size:12.5px" onclick="cotarRotaEspecifica('Aviasales','BEL','MCP','2027-01-16','2027-01-23')">Menores Preços (Aviasales) →</button>
           </div>
         </div>
       </div>
@@ -1517,6 +1519,8 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
       url = 'https://www.voeazul.com.br/';
     } else if(cia === 'LATAM'){
       url = 'https://www.latamairlines.com/br/pt/ofertas-voos';
+    } else if(cia === 'Aviasales'){
+      url = 'https://www.aviasales.com/?marker=812990';
     } else {
       url = 'https://www.decolar.com/passagens-aereas/';
     }
@@ -1539,6 +1543,7 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
   vincularBtnCia('btnCotarAzul', 'Azul');
   vincularBtnCia('btnCotarLatam', 'LATAM');
   vincularBtnCia('btnCotarDecolar', 'Decolar');
+  vincularBtnCia('btnCotarAviasales', 'Aviasales');
 
   // Alternar Tema Claro / Escuro
   var btnTema = document.getElementById('btn-tema');
