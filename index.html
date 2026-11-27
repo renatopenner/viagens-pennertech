@@ -166,8 +166,14 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
           <input class="booking-input" id="vooVolta" type="date" value="2027-01-23" title="Data de Volta">
         </form>
 
+        <div style="margin-bottom:14px">
+          <button class="btn-cia" id="btnCotarTodas" type="button" style="width:100%;padding:14px 22px;background:linear-gradient(135deg,#059669,#0284c7);font-size:15px;font-weight:800;letter-spacing:.02em;box-shadow:0 4px 14px rgba(5,150,105,.28)">
+            ⚡ PESQUISAR EM TODAS AS COMPANHIAS (GOL, LATAM, AZUL, DECOLAR & MAIS) →
+          </button>
+        </div>
+
         <div class="voos-acoes">
-          <span style="font-size:13px;font-weight:700;color:var(--texto);margin-right:6px">Pesquisar direto na companhia:</span>
+          <span style="font-size:13px;font-weight:700;color:var(--texto);margin-right:6px">Ou cotar direto na empresa:</span>
           <button class="btn-cia btn-gol" type="button" id="btnCotarGol">✈️ GOL Linhas Aéreas</button>
           <button class="btn-cia btn-azul" type="button" id="btnCotarAzul">✈️ Azul Linhas Aéreas</button>
           <button class="btn-cia btn-latam" type="button" id="btnCotarLatam">✈️ LATAM Airlines</button>
@@ -1483,6 +1489,7 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
     });
   }
 
+  vincularBtnCia('btnCotarTodas', 'Aviasales');
   vincularBtnCia('btnCotarGol', 'GOL');
   vincularBtnCia('btnCotarAzul', 'Azul');
   vincularBtnCia('btnCotarLatam', 'LATAM');
