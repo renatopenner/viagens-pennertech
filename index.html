@@ -7,14 +7,14 @@
 <meta name="build" content="2026-11-26 17:00">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Viagens, Resorts e Hotéis Recomendados — Penner Tech</title>
-<meta name="description" content="Seleção das melhores promoções e estadias em Salinópolis, Gramado, Campos do Jordão, Rio de Janeiro, São Paulo, Fortaleza e no mundo — parceria oficial Booking.com com cancelamento grátis e suporte completo.">
-<link rel="canonical" href="https://loja.pennertech.com.br/viagens.html">
+<title>PennerTech Viagens — Curadoria de Hotéis, Resorts e Passagens</title>
+<meta name="description" content="Portal oficial de viagens e turismo PennerTech: seleção das melhores hospedagens econômicas e resorts no Brasil e no mundo. Parceria oficial Booking.com com cancelamento grátis e tarifas exclusivas.">
+<link rel="canonical" href="https://viagens.pennertech.com.br/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Penner Tech">
-<meta property="og:title" content="Viagens, Resorts e Hotéis Recomendados — Penner Tech">
-<meta property="og:description" content="Seleção das melhores promoções e estadias em Salinópolis, Gramado, Campos do Jordão, Rio de Janeiro, São Paulo, Fortaleza e no mundo — parceria oficial Booking.com.">
-<meta property="og:url" content="https://loja.pennertech.com.br/viagens.html">
+<meta property="og:site_name" content="PennerTech Viagens">
+<meta property="og:title" content="PennerTech Viagens — Curadoria de Hotéis, Resorts e Passagens">
+<meta property="og:description" content="Portal oficial de viagens e turismo PennerTech: seleção das melhores hospedagens econômicas e resorts no Brasil e no mundo. Parceria oficial Booking.com.">
+<meta property="og:url" content="https://viagens.pennertech.com.br/">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#f7fafc">
 <link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png?v=9fb83174">
@@ -84,31 +84,26 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
 </script>
 </head>
 <body>
-<header><div class="wrap nav">
-  <a href="index.html" class="logo" aria-label="Penner Tech — início"><img width="1024" height="1024" src="img/marca.png?v=37f05fa5" alt=""><span><b>PENNER</b> <em>TECH</em><small>TECNOLOGIA E RECOMENDAÇÕES</small></span></a>
+<header id="inicio"><div class="wrap nav">
+  <a href="/" class="logo" aria-label="PennerTech Viagens"><img width="1024" height="1024" src="img/marca.png?v=37f05fa5" alt=""><span><b>PENNER</b> <em>VIAGENS</em><small>HOTÉIS, RESORTS & PASSAGENS</small></span></a>
   <nav class="links">
-    <a class="link " href="index.html">Início</a>
-    <a class="link on" href="viagens.html">✈️ Viagens & Hotéis</a>
-    <a class="link " href="promocoes.html">Ofertas</a>
-    <a class="link " href="notebooks.html">Notebooks</a>
-    <a class="link " href="ssd.html">SSD</a>
-    <a class="link " href="carregadores.html">Carregadores</a>
-    <a class="link " href="saude.html">Saúde</a>
-    <a class="link " href="casa.html">Casa</a>
-    <a class="link " href="auto.html">Auto</a>
-    <a class="link " href="perifericos.html">Periféricos</a>
-    <a class="link " href="sobre.html">Sobre</a>
+    <a class="link on" href="/">Início</a>
+    <a class="link" href="#destinos" onclick="var b=document.querySelector('[data-cat=salinopolis]');if(b)b.click();">🏖️ Destinos Brasil</a>
+    <a class="link" href="#exterior" onclick="var b=document.querySelector('[data-cat=mundo]');if(b)b.click();">🌍 Exterior</a>
+    <a class="link" href="#economicos" onclick="var b=document.querySelector('[data-preco-max=\'200\']');if(b)b.click();">🏷️ Até R$ 200</a>
+    <a class="link" href="#populares" onclick="var b=document.querySelector('[data-preco-min=\'195\']');if(b)b.click();">⭐ R$ 200–250</a>
+    <a class="link" href="#casal" onclick="var b=document.querySelector('[data-preco-min=\'270\']');if(b)b.click();">💑 Casal ~R$ 300</a>
+    <a class="link" href="#busca" onclick="var el=document.querySelector('.booking-input');if(el){el.focus();el.scrollIntoView({behavior:'smooth',block:'center'});}">🔍 Buscar Vagas</a>
   </nav>
   <div class="dir">
     <button id="btn-tema" class="tema" type="button" aria-label="Alternar tema claro e escuro" title="Ativar tema escuro">🌙</button>
-    <a class="link site-link" href="https://baixa.pennertech.com.br/" target="_blank" rel="noopener" title="Baixa Certa — Apps Grátis Oficiais"><img src="img/baixacerta-ico.svg" alt="" width="18" height="18"><span>Baixa Certa</span></a>
-    <a class="link site-link" href="https://baixatube.pennertech.com.br/" target="_blank" rel="noopener" title="BaixaTube Web"><img src="img/baixatube-ico.svg" alt="" width="18" height="18"><span>BaixaTube</span></a>
+    <a class="link site-link" href="https://loja.pennertech.com.br/" target="_blank" rel="noopener" title="Visitar loja de tecnologia e eletrônicos"><span style="font-weight:700">💻 Loja Tech ↗</span></a>
     <a class="link" href="https://www.youtube.com/@renatopenner" target="_blank" rel="noopener">YouTube ↗</a>
   </div>
 </div></header>
 
 <main class="wrap">
-  <div class="migalha" style="margin-top:16px"><a href="index.html">Início</a> / Viagens, Resorts e Hotéis Recomendados</div>
+  <div class="migalha" style="margin-top:16px"><span style="color:var(--acento);font-weight:700">PennerTech Viagens</span> / Curadoria Oficial de Hospedagens Econômicas & Resorts</div>
   
   <section class="hero" style="padding:28px 0 10px">
     <h1>Viagens & Hospedagens,<br><em>critério técnico nas melhores estadias.</em></h1>
