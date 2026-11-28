@@ -2232,50 +2232,132 @@ function dispararBuscaVoos() {
   executarBuscaVoosMundial(orig, d, dtIda, dtVolta);
 }
 
-function executarBuscaVoosMundial(origem, destino, dtIda, dtVolta) {
-  var cidade = extrairCidadeBase(destino);
-  var cidadeNorm = normalizarTexto(cidade);
-  var enc = encodeURIComponent(cidade);
+var MAPA_IATA_FALLBACK = {
+  'sao paulo': 'SAO', 'guarulhos': 'GRU', 'campinas': 'VCP', 'rio de janeiro': 'RIO',
+  'belem': 'BEL', 'brasilia': 'BSB', 'salvador': 'SSA', 'fortaleza': 'FOR',
+  'recife': 'REC', 'manaus': 'MAO', 'curitiba': 'CWB', 'porto alegre': 'POA',
+  'florianopolis': 'FLN', 'belo horizonte': 'BHZ', 'goiania': 'GYN', 'vitoria': 'VIX',
+  'natal': 'NAT', 'maceio': 'MCZ', 'joao pessoa': 'JPA', 'aracaju': 'AJU',
+  'sao luis': 'SLZ', 'teresina': 'THE', 'macapa': 'MCP', 'boa vista': 'BVB',
+  'porto velho': 'PVH', 'rio branco': 'RBR', 'palmas': 'PMW', 'cuiaba': 'CGB',
+  'campo grande': 'CGR', 'santarem': 'STM', 'alter do chao': 'STM', 'maraba': 'MAB',
+  'altamira': 'ATM', 'parauapebas': 'CKS', 'carajas': 'CKS', 'itaituba': 'ITB',
+  'gramado': 'POA', 'canela': 'POA', 'foz do iguacu': 'IGU', 'fernando de noronha': 'FEN',
+  'porto seguro': 'BPS', 'ilheus': 'IOS', 'navegantes': 'NVT', 'balneario camboriu': 'NVT',
+  'beto carrero': 'NVT', 'jericoacoara': 'JJD', 'bonito': 'BYO', 'caldas novas': 'CLV',
+  'campos do jordao': 'SAO', 'buzios': 'RIO', 'arraial do cabo': 'RIO', 'paraty': 'RIO',
+  'angra dos reis': 'RIO', 'porto de galinhas': 'REC', 'maragogi': 'MCZ', 'pipa': 'NAT',
+  'sinop': 'OPS', 'chapeco': 'XAP', 'londrina': 'LDB', 'maringa': 'MGF',
+  'joinville': 'JOI', 'uberlandia': 'UDI', 'ribeirao preto': 'RAO', 'sao jose do rio preto': 'SJP',
+  'petrolina': 'PNZ', 'juazeiro do norte': 'JDO', 'imperatriz': 'IMP', 'montes claros': 'MOC',
+  'roma': 'ROM', 'rome': 'ROM', 'paris': 'PAR', 'lisboa': 'LIS', 'lisbon': 'LIS',
+  'porto': 'OPO', 'londres': 'LON', 'london': 'LON', 'madri': 'MAD', 'madrid': 'MAD',
+  'barcelona': 'BCN', 'amsterda': 'AMS', 'amsterdam': 'AMS', 'milao': 'MIL', 'milan': 'MIL',
+  'veneza': 'VCE', 'florenca': 'FLR', 'berlim': 'BER', 'frankfurt': 'FRA', 'munique': 'MUC',
+  'zurique': 'ZRH', 'genebra': 'GVA', 'viena': 'VIE', 'praga': 'PRG', 'atenas': 'ATH',
+  'istambul': 'IST', 'dublin': 'DUB', 'orlando': 'ORL', 'miami': 'MIA', 'nova york': 'NYC',
+  'new york': 'NYC', 'los angeles': 'LAX', 'las vegas': 'LAS', 'chicago': 'CHI', 'boston': 'BOS',
+  'san francisco': 'SFO', 'toronto': 'YTO', 'montreal': 'YMQ', 'vancouver': 'YVR',
+  'cancun': 'CUN', 'cidade do mexico': 'MEX', 'punta cana': 'PUJ', 'panama': 'PTY',
+  'buenos aires': 'BUE', 'bariloche': 'BRC', 'mendoza': 'MDZ', 'ushuaia': 'USH',
+  'santiago': 'SCL', 'montevideu': 'MVD', 'punta del este': 'PDP', 'lima': 'LIM',
+  'cusco': 'CUZ', 'bogota': 'BOG', 'cartagena': 'CTG', 'medellin': 'MDE', 'quito': 'UIO',
+  'toquio': 'TYO', 'tokyo': 'TYO', 'seul': 'SEL', 'bangkok': 'BKK', 'singapura': 'SIN',
+  'dubai': 'DXB', 'doha': 'DOH', 'cidade do cabo': 'CPT', 'joanesburgo': 'JNB',
+  'sydney': 'SYD', 'melbourne': 'MEL', 'auckland': 'AKL'
+};
 
-  // Deep link Trip.com (Awin Oficial)
+function resolverIATA(str) {
+  if (!str) return '';
+  var m = str.match(/\(([A-Z]{3})(?:\/[A-Z]{3})?\)/);
+  if (m) return m[1];
+  var base = normalizarTexto(extrairCidadeBase(str));
+  if (typeof destinosIndex !== 'undefined' && destinosIndex[base] && destinosIndex[base].iata) {
+    return String(destinosIndex[base].iata).toUpperCase().slice(0, 3);
+  }
+  if (MAPA_IATA_FALLBACK[base]) return MAPA_IATA_FALLBACK[base];
+  return '';
+}
+
+function formatarYYYYMMDD(d) {
+  var y = d.getFullYear();
+  var m = String(d.getMonth() + 1).padStart(2, '0');
+  var day = String(d.getDate()).padStart(2, '0');
+  return y + '-' + m + '-' + day;
+}
+
+function formatarDDMM(iso) {
+  if (!iso || iso.length < 10) return '';
+  return iso.slice(8, 10) + iso.slice(5, 7);
+}
+
+function construirLinksVoos(origemStr, destinoStr, dtIda, dtVolta) {
+  var origIATA = resolverIATA(origemStr) || 'SAO';
+  var destIATA = resolverIATA(destinoStr);
+
+  // Datas válidas (se o usuário não preencheu ida, usa +30d e volta +37d para abrir resultados reais)
+  var ida = (dtIda || '').trim();
+  var volta = (dtVolta || '').trim();
+  if (!ida) {
+    var d1 = new Date();
+    d1.setDate(d1.getDate() + 30);
+    ida = formatarYYYYMMDD(d1);
+    if (!volta) {
+      var d2 = new Date();
+      d2.setDate(d2.getDate() + 37);
+      volta = formatarYYYYMMDD(d2);
+    }
+  }
+
+  // 1) Trip.com showfarefirst (Awin Oficial - 100% funcional sem 404)
   var urlTripDest = 'https://br.trip.com/flights/';
-  if (cidadeNorm === 'roma' || cidadeNorm === 'rome') {
-    urlTripDest = 'https://br.trip.com/flights/to-rome/airtickets-rom/';
-  } else if (cidadeNorm === 'paris') {
-    urlTripDest = 'https://br.trip.com/flights/to-paris/airtickets-par/';
-  } else if (cidadeNorm === 'lisboa' || cidadeNorm === 'lisbon') {
-    urlTripDest = 'https://br.trip.com/flights/to-lisbon/airtickets-lis/';
-  } else if (cidadeNorm === 'orlando') {
-    urlTripDest = 'https://br.trip.com/flights/to-orlando/airtickets-orl/';
-  } else if (cidadeNorm === 'miami') {
-    urlTripDest = 'https://br.trip.com/flights/to-miami/airtickets-mia/';
-  } else if (cidadeNorm === 'buenos aires') {
-    urlTripDest = 'https://br.trip.com/flights/to-buenos-aires/airtickets-bue/';
+  if (origIATA && destIATA && origIATA !== destIATA) {
+    urlTripDest = 'https://br.trip.com/flights/showfarefirst?dcity=' + origIATA.toLowerCase() +
+      '&acity=' + destIATA.toLowerCase() +
+      '&ddate=' + ida +
+      (volta ? '&rdate=' + volta + '&triptype=rt' : '&triptype=ow') +
+      '&class=y&quantity=1';
   }
   var urlTrip = 'https://www.awin1.com/cread.php?awinmid=' + AWIN_MID_TRIP + '&awinaffid=' + AWIN_AFFID + '&ued=' + encodeURIComponent(urlTripDest);
 
-  // Booking Flights (Travelpayouts)
-  var rawBookingFlights = 'https://www.booking.com/flights/index.pt-br.html?label=pennertech-booking&ss=' + enc;
+  // 2) Aviasales rota direta com IATA e datas (Travelpayouts Oficial)
+  var rawAviasales = 'https://www.aviasales.com/';
+  if (origIATA && destIATA && origIATA !== destIATA) {
+    var ddmmIda = formatarDDMM(ida);
+    var ddmmVolta = volta ? formatarDDMM(volta) : '';
+    rawAviasales = 'https://www.aviasales.com/search/' + origIATA + ddmmIda + destIATA + ddmmVolta + '1';
+  }
+  var urlAviasales = 'https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=4114&u=' + encodeURIComponent(rawAviasales);
+
+  // 3) Booking.com Voos Globais (Travelpayouts Oficial)
+  var rawBookingFlights = 'https://www.booking.com/flights/index.pt-br.html?label=pennertech-booking';
   var urlBookingFlights = 'https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=' + TRAVELPAYOUTS_BOOKING_P + '&u=' + encodeURIComponent(rawBookingFlights);
 
-  // Aviasales Comparador Global
-  var urlAviasales = 'https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=4114&u=' + encodeURIComponent('https://www.aviasales.com/');
-  if (dtIda) urlAviasales += '&depart_date=' + dtIda;
-  if (dtVolta) urlAviasales += '&return_date=' + dtVolta;
+  return {
+    origIATA: origIATA,
+    destIATA: destIATA,
+    urlTrip: urlTrip,
+    urlAviasales: urlAviasales,
+    urlBookingFlights: urlBookingFlights
+  };
+}
+
+function executarBuscaVoosMundial(origem, destino, dtIda, dtVolta) {
+  var links = construirLinksVoos(origem, destino, dtIda, dtVolta);
 
   // Atualizar os links rápidos no box de voos
   var lTrip = document.getElementById('linkVooTrip');
-  if (lTrip) lTrip.href = urlTrip;
+  if (lTrip) lTrip.href = links.urlTrip;
   var lBook = document.getElementById('linkVooBooking');
-  if (lBook) lBook.href = urlBookingFlights;
+  if (lBook) lBook.href = links.urlBookingFlights;
   var lAvia = document.getElementById('linkVooAviasales');
-  if (lAvia) lAvia.href = urlAviasales;
+  if (lAvia) lAvia.href = links.urlAviasales;
 
-  // Abrir o comparador oficial em nova aba (Trip.com comissionado)
-  window.open(urlTrip, '_blank');
+  // Abrir o comparador oficial em nova aba (Trip.com showfarefirst comissionado - voos reais)
+  window.open(links.urlTrip, '_blank');
 
   // Também renderiza o Hub 360 do destino na página para experiência completa
-  executarFiltroPorDestino(cidade, dtIda, dtVolta);
+  executarFiltroPorDestino(destino, dtIda, dtVolta, origem);
 }
 
 // ========================================================
@@ -2312,7 +2394,7 @@ var destinosBrasilDB = [];
 var destinosIndex = {};
 
 (function carregarCatalogoDestinos() {
-  fetch('data/destinos_brasil_200.json?v=20261128_v20')
+  fetch('data/destinos_brasil_200.json?v=20261128_v21')
     .then(function(r){ return r.json(); })
     .then(function(d){
       destinosBrasilDB = d;
@@ -2328,7 +2410,7 @@ var destinosIndex = {};
     });
 })();
 
-function executarFiltroPorDestino(destino, cin, cout) {
+function executarFiltroPorDestino(destino, cin, cout, orig) {
   var cidadeBase = extrairCidadeBase(destino);
   var cidadeBaseNorm = normalizarTexto(cidadeBase);
   var destinoNorm = normalizarTexto(destino);
@@ -2370,25 +2452,11 @@ function executarFiltroPorDestino(destino, cin, cout) {
     : ('https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=' + TRAVELPAYOUTS_BOOKING_P + '&u=' + encodeURIComponent('https://www.booking.com/searchresults.pt-br.html?ss=' + enc + (cin ? '&checkin=' + cin : '') + (cout ? '&checkout=' + cout : '')));
   var urlBooking = rawBooking;
 
-  // Trip.com Voos
-  var urlTripDest = 'https://br.trip.com/flights/';
-  if (cidadeBaseNorm === 'roma' || cidadeBaseNorm === 'rome') {
-    urlTripDest = 'https://br.trip.com/flights/to-rome/airtickets-rom/';
-  } else if (cidadeBaseNorm === 'paris') {
-    urlTripDest = 'https://br.trip.com/flights/to-paris/airtickets-par/';
-  } else if (cidadeBaseNorm === 'lisboa' || cidadeBaseNorm === 'lisbon') {
-    urlTripDest = 'https://br.trip.com/flights/to-lisbon/airtickets-lis/';
-  } else if (cidadeBaseNorm === 'orlando') {
-    urlTripDest = 'https://br.trip.com/flights/to-orlando/airtickets-orl/';
-  } else if (cidadeBaseNorm === 'miami') {
-    urlTripDest = 'https://br.trip.com/flights/to-miami/airtickets-mia/';
-  }
-  var urlVoosTrip = (destInfo && destInfo.link_voos_trip) ? destInfo.link_voos_trip : ('https://www.awin1.com/cread.php?awinmid=' + AWIN_MID_TRIP + '&awinaffid=' + AWIN_AFFID + '&ued=' + encodeURIComponent(urlTripDest));
-
-  // Comparador de Voos (Aviasales)
-  var urlVoos = (destInfo && destInfo.link_voos_aviasales) ? destInfo.link_voos_aviasales : ('https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=4114&u=' + encodeURIComponent('https://www.aviasales.com/'));
-  if (cin && urlVoos.indexOf('depart_date') === -1) urlVoos += '&depart_date=' + cin;
-  if (cout && urlVoos.indexOf('return_date') === -1) urlVoos += '&return_date=' + cout;
+  // Links Reais de Voos com Origem + Destino + Datas (Trip.com showfarefirst & Aviasales /search/IATA)
+  var origAtual = orig || (document.getElementById('origemSuperInput') && document.getElementById('origemSuperInput').value) || (document.getElementById('origemVooInput') && document.getElementById('origemVooInput').value) || 'São Paulo (SAO)';
+  var linksVoosHub = construirLinksVoos(origAtual, destino, cin, cout);
+  var urlVoosTrip = linksVoosHub.urlTrip;
+  var urlVoos = linksVoosHub.urlAviasales;
 
   // Viator Ingressos
   var urlViator = (destInfo && destInfo.link_atracoes) 
