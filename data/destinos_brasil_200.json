@@ -259,7 +259,8 @@
         "nome": "Resort & Suítes Destaque em São Paulo",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520S%25C3%25A3o%2520Paulo%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "SAO"
   },
   {
     "id": "campos-do-jordao",
@@ -1667,7 +1668,8 @@
         "nome": "Resort & Suítes Destaque em Campinas",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Campinas%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "VCP"
   },
   {
     "id": "sorocaba",
@@ -1843,7 +1845,8 @@
         "nome": "Resort & Suítes Destaque em Ribeirão Preto",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Ribeir%25C3%25A3o%2520Preto%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "RAO"
   },
   {
     "id": "sao-jose-dos-campos",
@@ -2465,7 +2468,8 @@
         "nome": "Resort & Suítes Destaque em Rio de Janeiro",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Rio%2520de%2520Janeiro%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "RIO"
   },
   {
     "id": "arraial-do-cabo",
@@ -2641,7 +2645,8 @@
         "nome": "Resort & Suítes Destaque em Armação dos Búzios",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Arma%25C3%25A7%25C3%25A3o%2520dos%2520B%25C3%25BAzios%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "BZC"
   },
   {
     "id": "cabo-frio",
@@ -2729,7 +2734,8 @@
         "nome": "Resort & Suítes Destaque em Cabo Frio",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Cabo%2520Frio%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "CFB"
   },
   {
     "id": "paraty",
@@ -4049,7 +4055,8 @@
         "nome": "Resort & Suítes Destaque em Belo Horizonte",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Belo%2520Horizonte%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "CNF"
   },
   {
     "id": "ouro-preto",
@@ -5193,7 +5200,8 @@
         "nome": "Resort & Suítes Destaque em Vitória",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Vit%25C3%25B3ria%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "VIX"
   },
   {
     "id": "vila-velha",
@@ -5281,7 +5289,8 @@
         "nome": "Resort & Suítes Destaque em Vila Velha",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Vila%2520Velha%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "VIX"
   },
   {
     "id": "guarapari",
@@ -5809,7 +5818,8 @@
         "nome": "Resort & Suítes Destaque em Porto Alegre",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Porto%2520Alegre%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "POA"
   },
   {
     "id": "torres",
@@ -6425,7 +6435,8 @@
         "nome": "Resort & Suítes Destaque em Caxias do Sul",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Caxias%2520do%2520Sul%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "CXJ"
   },
   {
     "id": "passo-fundo",
@@ -6513,7 +6524,8 @@
         "nome": "Resort & Suítes Destaque em Passo Fundo",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Passo%2520Fundo%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "PFB"
   },
   {
     "id": "pelotas",
@@ -6601,7 +6613,8 @@
         "nome": "Resort & Suítes Destaque em Pelotas",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Pelotas%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "PET"
   },
   {
     "id": "santa-maria",
@@ -6689,7 +6702,8 @@
         "nome": "Resort & Suítes Destaque em Santa Maria",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Santa%2520Maria%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "RIA"
   },
   {
     "id": "sao-miguel-das-missões",
@@ -6953,7 +6967,8 @@
         "nome": "Resort & Suítes Destaque em Florianópolis",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Florian%25C3%25B3polis%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "FLN"
   },
   {
     "id": "balneario-camboriu",
@@ -7041,7 +7056,8 @@
         "nome": "Resort & Suítes Destaque em Balneário Camboriú",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Balne%25C3%25A1rio%2520Cambori%25C3%25BA%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "NVT"
   },
   {
     "id": "penha",
@@ -7129,7 +7145,8 @@
         "nome": "Resort & Suítes Destaque em Penha",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Penha%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "NVT"
   },
   {
     "id": "bombinhas",
@@ -7393,7 +7410,8 @@
         "nome": "Resort & Suítes Destaque em Blumenau",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Blumenau%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "NVT"
   },
   {
     "id": "pomerode",
@@ -7745,7 +7763,8 @@
         "nome": "Resort & Suítes Destaque em Joinville",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Joinville%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "JOI"
   },
   {
     "id": "sao-joaquim",
@@ -8185,7 +8204,8 @@
         "nome": "Resort & Suítes Destaque em Curitiba",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Curitiba%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "CWB"
   },
   {
     "id": "foz-do-iguacu",
@@ -8273,7 +8293,8 @@
         "nome": "Resort & Suítes Destaque em Foz do Iguaçu",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Foz%2520do%2520Igua%25C3%25A7u%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "IGU"
   },
   {
     "id": "morretes",
@@ -8537,7 +8558,8 @@
         "nome": "Resort & Suítes Destaque em Londrina",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Londrina%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "LDB"
   },
   {
     "id": "maringa",
@@ -8625,7 +8647,8 @@
         "nome": "Resort & Suítes Destaque em Maringá",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Maring%25C3%25A1%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "MGF"
   },
   {
     "id": "ponta-grossa",
@@ -8713,7 +8736,8 @@
         "nome": "Resort & Suítes Destaque em Ponta Grossa",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Ponta%2520Grossa%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "PGZ"
   },
   {
     "id": "antonina",
@@ -9065,7 +9089,8 @@
         "nome": "Resort & Suítes Destaque em Salvador",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Salvador%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "SSA"
   },
   {
     "id": "porto-seguro",
@@ -9153,7 +9178,8 @@
         "nome": "Resort & Suítes Destaque em Porto Seguro",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Porto%2520Seguro%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "BPS"
   },
   {
     "id": "trancoso",
@@ -9241,7 +9267,8 @@
         "nome": "Resort & Suítes Destaque em Trancoso",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Trancoso%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "BPS"
   },
   {
     "id": "arraial-dajuda",
@@ -9329,7 +9356,8 @@
         "nome": "Resort & Suítes Destaque em Arraial d'Ajuda",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Arraial%2520d%2527Ajuda%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "BPS"
   },
   {
     "id": "morro-de-sao-paulo",
@@ -9505,7 +9533,8 @@
         "nome": "Resort & Suítes Destaque em Itacaré",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Itacar%25C3%25A9%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "IOS"
   },
   {
     "id": "ilheus",
@@ -9593,7 +9622,8 @@
         "nome": "Resort & Suítes Destaque em Ilhéus",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Ilh%25C3%25A9us%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "IOS"
   },
   {
     "id": "praia-do-forte",
@@ -10033,7 +10063,8 @@
         "nome": "Resort & Suítes Destaque em Caraíva",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Cara%25C3%25ADva%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "BPS"
   },
   {
     "id": "mata-de-sao-joao",
@@ -10209,7 +10240,8 @@
         "nome": "Resort & Suítes Destaque em Juazeiro",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Juazeiro%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "PNZ"
   },
   {
     "id": "vitoria-da-conquista",
@@ -10297,7 +10329,8 @@
         "nome": "Resort & Suítes Destaque em Vitória da Conquista",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Vit%25C3%25B3ria%2520da%2520Conquista%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "VDC"
   },
   {
     "id": "porto-de-galinhas",
@@ -10385,7 +10418,8 @@
         "nome": "Resort & Suítes Destaque em Porto de Galinhas",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Porto%2520de%2520Galinhas%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "REC"
   },
   {
     "id": "recife",
@@ -10473,7 +10507,8 @@
         "nome": "Resort & Suítes Destaque em Recife",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Recife%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "REC"
   },
   {
     "id": "fernando-de-noronha",
@@ -10561,7 +10596,8 @@
         "nome": "Resort & Suítes Destaque em Fernando de Noronha",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Fernando%2520de%2520Noronha%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "FEN"
   },
   {
     "id": "olinda",
@@ -10649,7 +10685,8 @@
         "nome": "Resort & Suítes Destaque em Olinda",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Olinda%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "REC"
   },
   {
     "id": "carneiros",
@@ -10913,7 +10950,8 @@
         "nome": "Resort & Suítes Destaque em Caruaru",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Caruaru%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "CAU"
   },
   {
     "id": "muro-alto",
@@ -11353,7 +11391,8 @@
         "nome": "Resort & Suítes Destaque em Maceió",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Macei%25C3%25B3%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "MCZ"
   },
   {
     "id": "sao-miguel-dos-milagres",
@@ -11882,7 +11921,8 @@
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Natal%26label%3Dpennertech-360"
       }
     ],
-    "foto": "img/natal-pipa-buggy-dunas-genipabu.jpg"
+    "foto": "img/natal-pipa-buggy-dunas-genipabu.jpg",
+    "iata": "NAT"
   },
   {
     "id": "sao-miguel-do-gostoso",
@@ -12329,7 +12369,8 @@
         "nome": "Resort & Suítes Destaque em Fortaleza",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Fortaleza%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "FOR"
   },
   {
     "id": "jericoacoara",
@@ -12417,7 +12458,8 @@
         "nome": "Resort & Suítes Destaque em Jericoacoara",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Jericoacoara%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "JJD"
   },
   {
     "id": "cumbuco",
@@ -12593,7 +12635,8 @@
         "nome": "Resort & Suítes Destaque em Canoa Quebrada",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Canoa%2520Quebrada%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "ARX"
   },
   {
     "id": "aquiraz",
@@ -12681,7 +12724,8 @@
         "nome": "Resort & Suítes Destaque em Aquiraz",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Aquiraz%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "FOR"
   },
   {
     "id": "morro-branco",
@@ -13033,7 +13077,8 @@
         "nome": "Resort & Suítes Destaque em João Pessoa",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Jo%25C3%25A3o%2520Pessoa%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "JPA"
   },
   {
     "id": "cabedelo",
@@ -13209,7 +13254,8 @@
         "nome": "Resort & Suítes Destaque em Campina Grande",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Campina%2520Grande%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "CPV"
   },
   {
     "id": "conde",
@@ -13385,7 +13431,8 @@
         "nome": "Resort & Suítes Destaque em Aracaju",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Aracaju%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "AJU"
   },
   {
     "id": "caninde-de-sao-francisco",
@@ -13649,7 +13696,8 @@
         "nome": "Resort & Suítes Destaque em São Luís",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520S%25C3%25A3o%2520Lu%25C3%25ADs%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "SLZ"
   },
   {
     "id": "barreirinhas",
@@ -13737,7 +13785,8 @@
         "nome": "Resort & Suítes Destaque em Barreirinhas",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Barreirinhas%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "BRB"
   },
   {
     "id": "atins",
@@ -14001,7 +14050,8 @@
         "nome": "Resort & Suítes Destaque em Teresina",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Teresina%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "THE"
   },
   {
     "id": "parnaiba",
@@ -14089,7 +14139,8 @@
         "nome": "Resort & Suítes Destaque em Parnaíba",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Parna%25C3%25ADba%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "PHB"
   },
   {
     "id": "barra-grande-do-piaui",
@@ -14265,7 +14316,8 @@
         "nome": "Resort & Suítes Destaque em São Raimundo Nonato",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520S%25C3%25A3o%2520Raimundo%2520Nonato%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "NSR"
   },
   {
     "id": "caldas-novas",
@@ -14353,7 +14405,8 @@
         "nome": "Resort & Suítes Destaque em Caldas Novas",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Caldas%2520Novas%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "CLV"
   },
   {
     "id": "rio-quente",
@@ -14441,7 +14494,8 @@
         "nome": "Resort & Suítes Destaque em Rio Quente",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Rio%2520Quente%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "CLV"
   },
   {
     "id": "pirenopolis",
@@ -14705,7 +14759,8 @@
         "nome": "Resort & Suítes Destaque em Goiânia",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Goi%25C3%25A2nia%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "GYN"
   },
   {
     "id": "bonito",
@@ -14793,7 +14848,8 @@
         "nome": "Resort & Suítes Destaque em Bonito",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Bonito%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "BYO"
   },
   {
     "id": "pantanal",
@@ -15145,7 +15201,8 @@
         "nome": "Resort & Suítes Destaque em Brasília",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Bras%25C3%25ADlia%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "BSB"
   },
   {
     "id": "belem",
@@ -15241,7 +15298,8 @@
       }
     ],
     "estado": "PA",
-    "foto": "img/belem-theatro-da-paz.jpg"
+    "foto": "img/belem-theatro-da-paz.jpg",
+    "iata": "BEL"
   },
   {
     "id": "salinopolis",
@@ -15421,7 +15479,8 @@
       }
     ],
     "estado": "PA",
-    "foto": "img/alter-do-chao-ilha-do-amor.jpg"
+    "foto": "img/alter-do-chao-ilha-do-amor.jpg",
+    "iata": "STM"
   },
   {
     "id": "ilha-de-marajo",
@@ -15599,7 +15658,8 @@
         "nome": "Resort & Suítes Destaque em Manaus",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Manaus%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "MAO"
   },
   {
     "id": "presidente-figueiredo",
@@ -15775,7 +15835,8 @@
         "nome": "Resort & Suítes Destaque em Palmas",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Palmas%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "PMW"
   },
   {
     "id": "jalapao",
@@ -15951,7 +16012,8 @@
         "nome": "Resort & Suítes Destaque em Macapá",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Macap%25C3%25A1%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "MCP"
   },
   {
     "id": "boa-vista",
@@ -16039,7 +16101,8 @@
         "nome": "Resort & Suítes Destaque em Boa Vista",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Boa%2520Vista%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "BVB"
   },
   {
     "id": "rio-branco",
@@ -16127,7 +16190,8 @@
         "nome": "Resort & Suítes Destaque em Rio Branco",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Rio%2520Branco%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "RBR"
   },
   {
     "id": "porto-velho",
@@ -16215,7 +16279,8 @@
         "nome": "Resort & Suítes Destaque em Porto Velho",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Porto%2520Velho%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "PVH"
   },
   {
     "id": "bauru",
@@ -16276,7 +16341,8 @@
         "nome": "Melhores Ofertas de Hospedagem em Bauru",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DBauru%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "JTC"
   },
   {
     "id": "piracicaba",
@@ -16825,7 +16891,8 @@
         "nome": "Melhores Ofertas de Hospedagem em Presidente Prudente",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DPresidente%2520Prudente%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "PPB"
   },
   {
     "id": "marilia",
@@ -18533,7 +18600,8 @@
         "nome": "Melhores Ofertas de Hospedagem em Juiz de Fora",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DJuiz%2520de%2520Fora%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "IZA"
   },
   {
     "id": "uberlândia",
@@ -18594,7 +18662,8 @@
         "nome": "Melhores Ofertas de Hospedagem em Uberlândia",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DUberl%25C3%25A2ndia%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "UDI"
   },
   {
     "id": "uberaba",
@@ -18716,7 +18785,8 @@
         "nome": "Melhores Ofertas de Hospedagem em Governador Valadares",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DGovernador%2520Valadares%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "GVR"
   },
   {
     "id": "ipatinga",
@@ -18777,7 +18847,8 @@
         "nome": "Melhores Ofertas de Hospedagem em Ipatinga",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DIpatinga%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "IPN"
   },
   {
     "id": "montes-claros",
@@ -18838,7 +18909,8 @@
         "nome": "Melhores Ofertas de Hospedagem em Montes Claros",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DMontes%2520Claros%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "MOC"
   },
   {
     "id": "pouso-alegre",
@@ -20485,7 +20557,8 @@
         "nome": "Melhores Ofertas de Hospedagem em Chapecó",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DChapec%25C3%25B3%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "XAP"
   },
   {
     "id": "criciuma",
@@ -21095,7 +21168,8 @@
         "nome": "Melhores Ofertas de Hospedagem em Cascavel",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DCascavel%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "iata": "CAC"
   },
   {
     "id": "toledo",
@@ -21383,6 +21457,1002 @@
         "foto": "img/alter-do-chao-ilha-do-amor.jpg",
         "badge": "Alta Gastronomia Amazônica"
       }
-    ]
+    ],
+    "iata": "STM"
+  },
+  {
+    "id": "marab-pa",
+    "nome": "Marabá",
+    "uf": "PA",
+    "cidade_uf": "Marabá, PA",
+    "regiao": "Norte",
+    "descricao": "Polo econômico do sudeste paraense, encontro dos rios Tocantins e Itacaiúnas e praias fluviais temporárias no verão.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DMarab%C3%A1%2C%20PA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Marab%C3%A1%2C%20PA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DMarab%C3%A1",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Marab%C3%A1%2C%20PA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DMarab%C3%A1",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Marab%C3%A1",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Marab%C3%A1?requestorid=6864",
+    "iata": "MAB"
+  },
+  {
+    "id": "carajs-parauapebas-pa",
+    "nome": "Carajás / Parauapebas",
+    "uf": "PA",
+    "cidade_uf": "Carajás / Parauapebas, PA",
+    "regiao": "Norte",
+    "descricao": "Coração mineral do Brasil, Floresta Nacional de Carajás, rica biodiversidade amazônica e ecoturismo.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DCaraj%C3%A1s%20/%20Parauapebas%2C%20PA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Caraj%C3%A1s%20/%20Parauapebas%2C%20PA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DCaraj%C3%A1s%20/%20Parauapebas",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Caraj%C3%A1s%20/%20Parauapebas%2C%20PA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DCaraj%C3%A1s%20/%20Parauapebas",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Caraj%C3%A1s%20/%20Parauapebas",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Caraj%C3%A1s%20/%20Parauapebas?requestorid=6864",
+    "iata": "CKS"
+  },
+  {
+    "id": "altamira-pa",
+    "nome": "Altamira",
+    "uf": "PA",
+    "cidade_uf": "Altamira, PA",
+    "regiao": "Norte",
+    "descricao": "O maior município do Brasil em extensão territorial, banhado pela imensidão do Rio Xingu e pesca esportiva de classe mundial.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DAltamira%2C%20PA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Altamira%2C%20PA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DAltamira",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Altamira%2C%20PA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DAltamira",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Altamira",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Altamira?requestorid=6864",
+    "iata": "ATM"
+  },
+  {
+    "id": "itaituba-pa",
+    "nome": "Itaituba",
+    "uf": "PA",
+    "cidade_uf": "Itaituba, PA",
+    "regiao": "Norte",
+    "descricao": "Cidade Pepita às margens do Rio Tapajós, Parque Nacional da Amazônia e passeios ecológicos pela floresta preservada.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DItaituba%2C%20PA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Itaituba%2C%20PA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DItaituba",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Itaituba%2C%20PA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DItaituba",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Itaituba",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Itaituba?requestorid=6864",
+    "iata": "ITB"
+  },
+  {
+    "id": "paragominas-pa",
+    "nome": "Paragominas",
+    "uf": "PA",
+    "cidade_uf": "Paragominas, PA",
+    "regiao": "Norte",
+    "descricao": "Modelo de município verde e polo agropecuário e florestal sustentável do nordeste do Pará.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DParagominas%2C%20PA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Paragominas%2C%20PA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DParagominas",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Paragominas%2C%20PA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DParagominas",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Paragominas",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Paragominas?requestorid=6864",
+    "iata": "JPE"
+  },
+  {
+    "id": "tucuru-pa",
+    "nome": "Tucuruí",
+    "uf": "PA",
+    "cidade_uf": "Tucuruí, PA",
+    "regiao": "Norte",
+    "descricao": "Grandiosa usina hidrelétrica no Rio Tocantins e pesca esportiva do tucunaré de renome internacional.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DTucuru%C3%AD%2C%20PA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Tucuru%C3%AD%2C%20PA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DTucuru%C3%AD",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Tucuru%C3%AD%2C%20PA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DTucuru%C3%AD",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Tucuru%C3%AD",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Tucuru%C3%AD?requestorid=6864",
+    "iata": "TUR"
+  },
+  {
+    "id": "redeno-pa",
+    "nome": "Redenção",
+    "uf": "PA",
+    "cidade_uf": "Redenção, PA",
+    "regiao": "Norte",
+    "descricao": "Polo agropecuário e de serviços do sul do Pará, porta de entrada para o ecoturismo regional.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DReden%C3%A7%C3%A3o%2C%20PA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Reden%C3%A7%C3%A3o%2C%20PA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DReden%C3%A7%C3%A3o",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Reden%C3%A7%C3%A3o%2C%20PA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DReden%C3%A7%C3%A3o",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Reden%C3%A7%C3%A3o",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Reden%C3%A7%C3%A3o?requestorid=6864",
+    "iata": "RDC"
+  },
+  {
+    "id": "mosqueiro-pa",
+    "nome": "Mosqueiro",
+    "uf": "PA",
+    "cidade_uf": "Mosqueiro, PA",
+    "regiao": "Norte",
+    "descricao": "Ilha fluvial histórica de Belém com praias de rio com ondas de água doce e casarões da era da borracha.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DMosqueiro%2C%20PA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Mosqueiro%2C%20PA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DMosqueiro",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Mosqueiro%2C%20PA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DMosqueiro",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Mosqueiro",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Mosqueiro?requestorid=6864"
+  },
+  {
+    "id": "bragana-pa",
+    "nome": "Bragança",
+    "uf": "PA",
+    "cidade_uf": "Bragança, PA",
+    "regiao": "Norte",
+    "descricao": "Histórica cidade da Pérola do Caeté, Praia de Ajuruteua, festividade centenária da Marujada e culinária típica com farinha de Bragança.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DBragan%C3%A7a%2C%20PA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Bragan%C3%A7a%2C%20PA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DBragan%C3%A7a",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Bragan%C3%A7a%2C%20PA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DBragan%C3%A7a",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Bragan%C3%A7a",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Bragan%C3%A7a?requestorid=6864"
+  },
+  {
+    "id": "parintins-am",
+    "nome": "Parintins",
+    "uf": "AM",
+    "cidade_uf": "Parintins, AM",
+    "regiao": "Norte",
+    "descricao": "Ilha da magia folclórica, sede do Festival de Parintins com o duelo lendário entre os bois Caprichoso e Garantido.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DParintins%2C%20AM%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Parintins%2C%20AM",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DParintins",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Parintins%2C%20AM",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DParintins",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Parintins",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Parintins?requestorid=6864",
+    "iata": "PIN"
+  },
+  {
+    "id": "tef-am",
+    "nome": "Tefé",
+    "uf": "AM",
+    "cidade_uf": "Tefé, AM",
+    "regiao": "Norte",
+    "descricao": "Porta de entrada para a Reserva de Desenvolvimento Sustentável Mamirauá, pioneira em ecoturismo comunitário de várzea.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DTef%C3%A9%2C%20AM%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Tef%C3%A9%2C%20AM",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DTef%C3%A9",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Tef%C3%A9%2C%20AM",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DTef%C3%A9",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Tef%C3%A9",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Tef%C3%A9?requestorid=6864",
+    "iata": "TFF"
+  },
+  {
+    "id": "tabatinga-am",
+    "nome": "Tabatinga",
+    "uf": "AM",
+    "cidade_uf": "Tabatinga, AM",
+    "regiao": "Norte",
+    "descricao": "Tríplice fronteira entre Brasil, Colômbia e Peru no Alto Solimões, com rica troca cultural e comércio fronteiriço.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DTabatinga%2C%20AM%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Tabatinga%2C%20AM",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DTabatinga",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Tabatinga%2C%20AM",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DTabatinga",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Tabatinga",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Tabatinga?requestorid=6864",
+    "iata": "TBT"
+  },
+  {
+    "id": "novo-airo-am",
+    "nome": "Novo Airão",
+    "uf": "AM",
+    "cidade_uf": "Novo Airão, AM",
+    "regiao": "Norte",
+    "descricao": "Base para o Parque Nacional de Anavilhanas, um dos maiores arquipélagos fluviais do mundo, e interação com botos-cor-de-rosa.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DNovo%20Air%C3%A3o%2C%20AM%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Novo%20Air%C3%A3o%2C%20AM",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DNovo%20Air%C3%A3o",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Novo%20Air%C3%A3o%2C%20AM",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DNovo%20Air%C3%A3o",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Novo%20Air%C3%A3o",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Novo%20Air%C3%A3o?requestorid=6864"
+  },
+  {
+    "id": "so-gabriel-da-cachoeira-am",
+    "nome": "São Gabriel da Cachoeira",
+    "uf": "AM",
+    "cidade_uf": "São Gabriel da Cachoeira, AM",
+    "regiao": "Norte",
+    "descricao": "A cidade mais indígena do Brasil, às margens do Rio Negro, com acesso ao Pico da Neblina.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DS%C3%A3o%20Gabriel%20da%20Cachoeira%2C%20AM%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=S%C3%A3o%20Gabriel%20da%20Cachoeira%2C%20AM",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DS%C3%A3o%20Gabriel%20da%20Cachoeira",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=S%C3%A3o%20Gabriel%20da%20Cachoeira%2C%20AM",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DS%C3%A3o%20Gabriel%20da%20Cachoeira",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=S%C3%A3o%20Gabriel%20da%20Cachoeira",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/S%C3%A3o%20Gabriel%20da%20Cachoeira?requestorid=6864",
+    "iata": "SJL"
+  },
+  {
+    "id": "araguana-to",
+    "nome": "Araguaína",
+    "uf": "TO",
+    "cidade_uf": "Araguaína, TO",
+    "regiao": "Norte",
+    "descricao": "Capital econômica do norte do Tocantins, polo universitário, agropecuário e de serviços.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DAragua%C3%ADna%2C%20TO%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Aragua%C3%ADna%2C%20TO",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DAragua%C3%ADna",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Aragua%C3%ADna%2C%20TO",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DAragua%C3%ADna",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Aragua%C3%ADna",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Aragua%C3%ADna?requestorid=6864",
+    "iata": "AUX"
+  },
+  {
+    "id": "cruzeiro-do-sul-ac",
+    "nome": "Cruzeiro do Sul",
+    "uf": "AC",
+    "cidade_uf": "Cruzeiro do Sul, AC",
+    "regiao": "Norte",
+    "descricao": "Segunda maior cidade do Acre, às margens do Rio Juruá e porta de entrada para o Parque Nacional da Serra do Divisor.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DCruzeiro%20do%20Sul%2C%20AC%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Cruzeiro%20do%20Sul%2C%20AC",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DCruzeiro%20do%20Sul",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Cruzeiro%20do%20Sul%2C%20AC",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DCruzeiro%20do%20Sul",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Cruzeiro%20do%20Sul",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Cruzeiro%20do%20Sul?requestorid=6864",
+    "iata": "CZS"
+  },
+  {
+    "id": "ji-paran-ro",
+    "nome": "Ji-Paraná",
+    "uf": "RO",
+    "cidade_uf": "Ji-Paraná, RO",
+    "regiao": "Norte",
+    "descricao": "Coração geográfico e econômico de Rondônia, banhada pelo Rio Machado, polo de agronegócio e eventos regionais.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DJi-Paran%C3%A1%2C%20RO%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Ji-Paran%C3%A1%2C%20RO",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DJi-Paran%C3%A1",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Ji-Paran%C3%A1%2C%20RO",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DJi-Paran%C3%A1",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Ji-Paran%C3%A1",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Ji-Paran%C3%A1?requestorid=6864",
+    "iata": "JPR"
+  },
+  {
+    "id": "cacoal-ro",
+    "nome": "Cacoal",
+    "uf": "RO",
+    "cidade_uf": "Cacoal, RO",
+    "regiao": "Norte",
+    "descricao": "Capital do Café de Rondônia, terra indígena e polo de turismo rural e gastronômico.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DCacoal%2C%20RO%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Cacoal%2C%20RO",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DCacoal",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Cacoal%2C%20RO",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DCacoal",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Cacoal",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Cacoal?requestorid=6864",
+    "iata": "OAL"
+  },
+  {
+    "id": "vilhena-ro",
+    "nome": "Vilhena",
+    "uf": "RO",
+    "cidade_uf": "Vilhena, RO",
+    "regiao": "Norte",
+    "descricao": "Portal de entrada de Rondônia, clima ameno no planalto dos Parecis e forte produção agropecuária.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DVilhena%2C%20RO%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Vilhena%2C%20RO",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DVilhena",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Vilhena%2C%20RO",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DVilhena",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Vilhena",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Vilhena?requestorid=6864",
+    "iata": "BVH"
+  },
+  {
+    "id": "monte-roraima-rr",
+    "nome": "Monte Roraima",
+    "uf": "RR",
+    "cidade_uf": "Monte Roraima, RR",
+    "regiao": "Norte",
+    "descricao": "Tepui milenar na tríplice fronteira entre Brasil, Venezuela e Guiana, um dos trekkings mais impressionantes da Terra.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DMonte%20Roraima%2C%20RR%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Monte%20Roraima%2C%20RR",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DMonte%20Roraima",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Monte%20Roraima%2C%20RR",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DMonte%20Roraima",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Monte%20Roraima",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Monte%20Roraima?requestorid=6864"
+  },
+  {
+    "id": "oiapoque-ap",
+    "nome": "Oiapoque",
+    "uf": "AP",
+    "cidade_uf": "Oiapoque, AP",
+    "regiao": "Norte",
+    "descricao": "Extremo norte do país, fronteira com a Guiana Francesa ligada pela Ponte Binacional sobre o Rio Oiapoque.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DOiapoque%2C%20AP%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Oiapoque%2C%20AP",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DOiapoque",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Oiapoque%2C%20AP",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DOiapoque",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Oiapoque",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Oiapoque?requestorid=6864"
+  },
+  {
+    "id": "imbassa-ba",
+    "nome": "Imbassaí",
+    "uf": "BA",
+    "cidade_uf": "Imbassaí, BA",
+    "regiao": "Nordeste",
+    "descricao": "Paz e natureza onde o rio encontra o mar entre dunas e coqueirais, com resorts de luxo e pousadas boutique.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DImbassa%C3%AD%2C%20BA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Imbassa%C3%AD%2C%20BA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DImbassa%C3%AD",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Imbassa%C3%AD%2C%20BA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DImbassa%C3%AD",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Imbassa%C3%AD",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Imbassa%C3%AD?requestorid=6864"
+  },
+  {
+    "id": "barra-grande-mara-ba",
+    "nome": "Barra Grande / Maraú",
+    "uf": "BA",
+    "cidade_uf": "Barra Grande / Maraú, BA",
+    "regiao": "Nordeste",
+    "descricao": "Península paradisíaca com as famosas piscinas naturais de Taipu de Fora, praias intocadas e lagoas de água doce.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DBarra%20Grande%20/%20Mara%C3%BA%2C%20BA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Barra%20Grande%20/%20Mara%C3%BA%2C%20BA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DBarra%20Grande%20/%20Mara%C3%BA",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Barra%20Grande%20/%20Mara%C3%BA%2C%20BA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DBarra%20Grande%20/%20Mara%C3%BA",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Barra%20Grande%20/%20Mara%C3%BA",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Barra%20Grande%20/%20Mara%C3%BA?requestorid=6864"
+  },
+  {
+    "id": "lenis-chapada-diamantina-ba",
+    "nome": "Lençóis / Chapada Diamantina",
+    "uf": "BA",
+    "cidade_uf": "Lençóis / Chapada Diamantina, BA",
+    "regiao": "Nordeste",
+    "descricao": "Portal da Chapada Diamantina: Morro do Pai Inácio, Cachoeira da Fumaça, Poço Azul, grutas e casario colonial do ciclo dos diamantes.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DLen%C3%A7%C3%B3is%20/%20Chapada%20Diamantina%2C%20BA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Len%C3%A7%C3%B3is%20/%20Chapada%20Diamantina%2C%20BA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DLen%C3%A7%C3%B3is%20/%20Chapada%20Diamantina",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Len%C3%A7%C3%B3is%20/%20Chapada%20Diamantina%2C%20BA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DLen%C3%A7%C3%B3is%20/%20Chapada%20Diamantina",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Len%C3%A7%C3%B3is%20/%20Chapada%20Diamantina",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Len%C3%A7%C3%B3is%20/%20Chapada%20Diamantina?requestorid=6864",
+    "iata": "LEC"
+  },
+  {
+    "id": "barreiras-ba",
+    "nome": "Barreiras",
+    "uf": "BA",
+    "cidade_uf": "Barreiras, BA",
+    "regiao": "Nordeste",
+    "descricao": "Capital do agronegócio do oeste baiano e polo de serviços às margens do Rio Grande.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DBarreiras%2C%20BA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Barreiras%2C%20BA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DBarreiras",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Barreiras%2C%20BA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DBarreiras",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Barreiras",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Barreiras?requestorid=6864",
+    "iata": "BRA"
+  },
+  {
+    "id": "paulo-afonso-ba",
+    "nome": "Paulo Afonso",
+    "uf": "BA",
+    "cidade_uf": "Paulo Afonso, BA",
+    "regiao": "Nordeste",
+    "descricao": "Grandiosa usina hidrelétrica, cânions rochosos do Rio São Francisco e pontes metálicas suspensas históricas.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DPaulo%20Afonso%2C%20BA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Paulo%20Afonso%2C%20BA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DPaulo%20Afonso",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Paulo%20Afonso%2C%20BA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DPaulo%20Afonso",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Paulo%20Afonso",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Paulo%20Afonso?requestorid=6864",
+    "iata": "PAV"
+  },
+  {
+    "id": "flecheiras-trairi-ce",
+    "nome": "Flecheiras / Trairi",
+    "uf": "CE",
+    "cidade_uf": "Flecheiras / Trairi, CE",
+    "regiao": "Nordeste",
+    "descricao": "Charme rústico, piscinas naturais que se formam na maré baixa, coqueirais e gastronomia especializada em frutos do mar.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DFlecheiras%20/%20Trairi%2C%20CE%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Flecheiras%20/%20Trairi%2C%20CE",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DFlecheiras%20/%20Trairi",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Flecheiras%20/%20Trairi%2C%20CE",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DFlecheiras%20/%20Trairi",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Flecheiras%20/%20Trairi",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Flecheiras%20/%20Trairi?requestorid=6864"
+  },
+  {
+    "id": "juazeiro-do-norte-ce",
+    "nome": "Juazeiro do Norte",
+    "uf": "CE",
+    "cidade_uf": "Juazeiro do Norte, CE",
+    "regiao": "Nordeste",
+    "descricao": "Maior centro de peregrinação religiosa do Nordeste em torno da estátua do Padre Cícero na Colina do Horto e artesanato do Cariri.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DJuazeiro%20do%20Norte%2C%20CE%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Juazeiro%20do%20Norte%2C%20CE",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DJuazeiro%20do%20Norte",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Juazeiro%20do%20Norte%2C%20CE",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DJuazeiro%20do%20Norte",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Juazeiro%20do%20Norte",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Juazeiro%20do%20Norte?requestorid=6864",
+    "iata": "JDO"
+  },
+  {
+    "id": "sobral-ce",
+    "nome": "Sobral",
+    "uf": "CE",
+    "cidade_uf": "Sobral, CE",
+    "regiao": "Nordeste",
+    "descricao": "Polo cultural e universitário tombado pelo IPHAN, famosa pelo experimento histórico de comprovação da Teoria da Relatividade de Einstein.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DSobral%2C%20CE%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Sobral%2C%20CE",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DSobral",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Sobral%2C%20CE",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DSobral",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Sobral",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Sobral?requestorid=6864",
+    "iata": "JSO"
+  },
+  {
+    "id": "praia-dos-carneiros-pe",
+    "nome": "Praia dos Carneiros",
+    "uf": "PE",
+    "cidade_uf": "Praia dos Carneiros, PE",
+    "regiao": "Nordeste",
+    "descricao": "Cenário de cartão-postal com a Igrejinha de São Benedito à beira-mar, mar verde-esmeralda límpido e piscinas naturais de corais.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DPraia%20dos%20Carneiros%2C%20PE%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Praia%20dos%20Carneiros%2C%20PE",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DPraia%20dos%20Carneiros",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Praia%20dos%20Carneiros%2C%20PE",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DPraia%20dos%20Carneiros",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Praia%20dos%20Carneiros",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Praia%20dos%20Carneiros?requestorid=6864"
+  },
+  {
+    "id": "petrolina-pe",
+    "nome": "Petrolina",
+    "uf": "PE",
+    "cidade_uf": "Petrolina, PE",
+    "regiao": "Nordeste",
+    "descricao": "Oásis do sertão pernambucano, vinícolas tropicais premiadas internacionalmente às margens do Rio São Francisco e carne de bode assada.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DPetrolina%2C%20PE%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Petrolina%2C%20PE",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DPetrolina",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Petrolina%2C%20PE",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DPetrolina",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Petrolina",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Petrolina?requestorid=6864",
+    "iata": "PNZ"
+  },
+  {
+    "id": "garanhuns-pe",
+    "nome": "Garanhuns",
+    "uf": "PE",
+    "cidade_uf": "Garanhuns, PE",
+    "regiao": "Nordeste",
+    "descricao": "A Cidade das Flores no topo do planalto da Borborema, famosa pelo Festival de Inverno (FIG) e pelo Relógio das Flores.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DGaranhuns%2C%20PE%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Garanhuns%2C%20PE",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DGaranhuns",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Garanhuns%2C%20PE",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DGaranhuns",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Garanhuns",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Garanhuns?requestorid=6864"
+  },
+  {
+    "id": "mossor-rn",
+    "nome": "Mossoró",
+    "uf": "RN",
+    "cidade_uf": "Mossoró, RN",
+    "regiao": "Nordeste",
+    "descricao": "Capital cultural do oeste potiguar, famosa pela expulsão do bando de Lampião, águas termais e o espetacular 'Chuva de Bala no País de Mossoró'.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DMossor%C3%B3%2C%20RN%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Mossor%C3%B3%2C%20RN",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DMossor%C3%B3",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Mossor%C3%B3%2C%20RN",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DMossor%C3%B3",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Mossor%C3%B3",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Mossor%C3%B3?requestorid=6864",
+    "iata": "MVF"
+  },
+  {
+    "id": "carolina-ma",
+    "nome": "Carolina",
+    "uf": "MA",
+    "cidade_uf": "Carolina, MA",
+    "regiao": "Nordeste",
+    "descricao": "Portal da Chapada das Mesas: cachoeiras do Itapecuru, Poço Azul, Cachoeira de Santa Bárbara e formações rochosas imponentes.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DCarolina%2C%20MA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Carolina%2C%20MA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DCarolina",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Carolina%2C%20MA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DCarolina",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Carolina",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Carolina?requestorid=6864",
+    "iata": "IMP"
+  },
+  {
+    "id": "imperatriz-ma",
+    "nome": "Imperatriz",
+    "uf": "MA",
+    "cidade_uf": "Imperatriz, MA",
+    "regiao": "Nordeste",
+    "descricao": "Segunda maior cidade do Maranhão, às margens do Rio Tocantins com praias de rio no verão e polo econômico.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DImperatriz%2C%20MA%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Imperatriz%2C%20MA",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DImperatriz",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Imperatriz%2C%20MA",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DImperatriz",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Imperatriz",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Imperatriz?requestorid=6864",
+    "iata": "IMP"
+  },
+  {
+    "id": "rio-verde-go",
+    "nome": "Rio Verde",
+    "uf": "GO",
+    "cidade_uf": "Rio Verde, GO",
+    "regiao": "Centro-Oeste",
+    "descricao": "Polo nacional da agricultura tecnificada e agroindústria no sudoeste goiano.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DRio%20Verde%2C%20GO%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Rio%20Verde%2C%20GO",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DRio%20Verde",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Rio%20Verde%2C%20GO",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DRio%20Verde",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Rio%20Verde",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Rio%20Verde?requestorid=6864",
+    "iata": "RVD"
+  },
+  {
+    "id": "campo-grande-ms",
+    "nome": "Campo Grande",
+    "uf": "MS",
+    "cidade_uf": "Campo Grande, MS",
+    "regiao": "Centro-Oeste",
+    "descricao": "Cidade Morena: arborizada com ipês coloridos, Parque das Nações Indígenas e ponto de partida para o Pantanal e Bonito.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DCampo%20Grande%2C%20MS%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Campo%20Grande%2C%20MS",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DCampo%20Grande",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Campo%20Grande%2C%20MS",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DCampo%20Grande",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Campo%20Grande",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Campo%20Grande?requestorid=6864",
+    "iata": "CGR"
+  },
+  {
+    "id": "corumb-pantanal-sul-ms",
+    "nome": "Corumbá / Pantanal Sul",
+    "uf": "MS",
+    "cidade_uf": "Corumbá / Pantanal Sul, MS",
+    "regiao": "Centro-Oeste",
+    "descricao": "Capital do Pantanal às margens do Rio Paraguai: safáris fotográficos terrestres e fluviais para observação de onças-pintadas e jacarés.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DCorumb%C3%A1%20/%20Pantanal%20Sul%2C%20MS%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Corumb%C3%A1%20/%20Pantanal%20Sul%2C%20MS",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DCorumb%C3%A1%20/%20Pantanal%20Sul",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Corumb%C3%A1%20/%20Pantanal%20Sul%2C%20MS",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DCorumb%C3%A1%20/%20Pantanal%20Sul",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Corumb%C3%A1%20/%20Pantanal%20Sul",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Corumb%C3%A1%20/%20Pantanal%20Sul?requestorid=6864",
+    "iata": "CMG"
+  },
+  {
+    "id": "dourados-ms",
+    "nome": "Dourados",
+    "uf": "MS",
+    "cidade_uf": "Dourados, MS",
+    "regiao": "Centro-Oeste",
+    "descricao": "Segunda maior cidade de MS, polo educacional, agropecuário e cultural do sul do estado.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DDourados%2C%20MS%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Dourados%2C%20MS",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DDourados",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Dourados%2C%20MS",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DDourados",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Dourados",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Dourados?requestorid=6864",
+    "iata": "DOU"
+  },
+  {
+    "id": "cuiab-mt",
+    "nome": "Cuiabá",
+    "uf": "MT",
+    "cidade_uf": "Cuiabá, MT",
+    "regiao": "Centro-Oeste",
+    "descricao": "Capital do calor humano e do centro geodésico da América do Sul: culinária pantaneira com peixadas e base para a Chapada e Pantanal.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DCuiab%C3%A1%2C%20MT%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Cuiab%C3%A1%2C%20MT",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DCuiab%C3%A1",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Cuiab%C3%A1%2C%20MT",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DCuiab%C3%A1",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Cuiab%C3%A1",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Cuiab%C3%A1?requestorid=6864",
+    "iata": "CGB"
+  },
+  {
+    "id": "nobres-bom-jardim-mt",
+    "nome": "Nobres / Bom Jardim",
+    "uf": "MT",
+    "cidade_uf": "Nobres / Bom Jardim, MT",
+    "regiao": "Centro-Oeste",
+    "descricao": "Rios de águas cristalinas repletos de peixes dourados e piraputangas, flutuação no Rio Salobra e Lagoa das Araras.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DNobres%20/%20Bom%20Jardim%2C%20MT%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Nobres%20/%20Bom%20Jardim%2C%20MT",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DNobres%20/%20Bom%20Jardim",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Nobres%20/%20Bom%20Jardim%2C%20MT",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DNobres%20/%20Bom%20Jardim",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Nobres%20/%20Bom%20Jardim",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Nobres%20/%20Bom%20Jardim?requestorid=6864"
+  },
+  {
+    "id": "sinop-mt",
+    "nome": "Sinop",
+    "uf": "MT",
+    "cidade_uf": "Sinop, MT",
+    "regiao": "Centro-Oeste",
+    "descricao": "Capital do Norte do Mato Grosso, polo agroindustrial pujante em rápido crescimento com lagoas e parques ecológicos.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DSinop%2C%20MT%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Sinop%2C%20MT",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DSinop",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Sinop%2C%20MT",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DSinop",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Sinop",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Sinop?requestorid=6864",
+    "iata": "OPS"
+  },
+  {
+    "id": "rondonpolis-mt",
+    "nome": "Rondonópolis",
+    "uf": "MT",
+    "cidade_uf": "Rondonópolis, MT",
+    "regiao": "Centro-Oeste",
+    "descricao": "Maior entroncamento rodoferroviário do agronegócio do Centro-Oeste e polo de confecções.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DRondon%C3%B3polis%2C%20MT%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Rondon%C3%B3polis%2C%20MT",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DRondon%C3%B3polis",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Rondon%C3%B3polis%2C%20MT",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DRondon%C3%B3polis",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Rondon%C3%B3polis",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Rondon%C3%B3polis?requestorid=6864",
+    "iata": "ROO"
+  },
+  {
+    "id": "sorriso-mt",
+    "nome": "Sorriso",
+    "uf": "MT",
+    "cidade_uf": "Sorriso, MT",
+    "regiao": "Centro-Oeste",
+    "descricao": "Capital Nacional do Agronegócio e maior produtora individual de soja do planeta.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DSorriso%2C%20MT%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Sorriso%2C%20MT",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DSorriso",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Sorriso%2C%20MT",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DSorriso",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Sorriso",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Sorriso?requestorid=6864",
+    "iata": "SMT"
+  },
+  {
+    "id": "alta-floresta-mt",
+    "nome": "Alta Floresta",
+    "uf": "MT",
+    "cidade_uf": "Alta Floresta, MT",
+    "regiao": "Centro-Oeste",
+    "descricao": "Meca mundial para observação de aves raras (birdwatching) na transição da floresta amazônica.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DAlta%20Floresta%2C%20MT%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Alta%20Floresta%2C%20MT",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DAlta%20Floresta",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Alta%20Floresta%2C%20MT",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DAlta%20Floresta",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Alta%20Floresta",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Alta%20Floresta?requestorid=6864",
+    "iata": "AFL"
+  },
+  {
+    "id": "so-jos-do-rio-preto-sp",
+    "nome": "São José do Rio Preto",
+    "uf": "SP",
+    "cidade_uf": "São José do Rio Preto, SP",
+    "regiao": "Sudeste",
+    "descricao": "Polo de saúde e serviços do noroeste paulista com a famosa Represa Municipal repleta de capivaras mansas.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DS%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%2C%20SP%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%2C%20SP",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DS%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%2C%20SP",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DS%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto?requestorid=6864",
+    "iata": "SJP"
+  },
+  {
+    "id": "angra-dos-reis-ilha-grande-rj",
+    "nome": "Angra dos Reis / Ilha Grande",
+    "uf": "RJ",
+    "cidade_uf": "Angra dos Reis / Ilha Grande, RJ",
+    "regiao": "Sudeste",
+    "descricao": "Baía paradisíaca com 365 ilhas e praias lendárias como Lopes Mendes, Lagoa Azul e Lagoa Verde.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DAngra%20dos%20Reis%20/%20Ilha%20Grande%2C%20RJ%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Angra%20dos%20Reis%20/%20Ilha%20Grande%2C%20RJ",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DAngra%20dos%20Reis%20/%20Ilha%20Grande",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Angra%20dos%20Reis%20/%20Ilha%20Grande%2C%20RJ",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DAngra%20dos%20Reis%20/%20Ilha%20Grande",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Angra%20dos%20Reis%20/%20Ilha%20Grande",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Angra%20dos%20Reis%20/%20Ilha%20Grande?requestorid=6864"
+  },
+  {
+    "id": "urubici-serra-do-rio-do-rastro-sc",
+    "nome": "Urubici / Serra do Rio do Rastro",
+    "uf": "SC",
+    "cidade_uf": "Urubici / Serra do Rio do Rastro, SC",
+    "regiao": "Sul",
+    "descricao": "Coração da serra catarinense com geadas, neve eventual no inverno, Morro da Igreja, Pedra Furada e cânions monumentais.",
+    "imagem": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+    "preco_diaria_estimada": "Econômico a Médio (R$ 110 a R$ 320)",
+    "link_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DUrubici%20/%20Serra%20do%20Rio%20do%20Rastro%2C%20SC%26label%3Dpennertech-360",
+    "link_voos": "https://www.aviasales.com/search?marker=812990&destination_name=Urubici%20/%20Serra%20do%20Rio%20do%20Rastro%2C%20SC",
+    "link_voos_trip": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A//br.trip.com/flights/",
+    "link_voos_booking": "https://tp.media/r?marker=812990&p=4115&u=https%3A//www.booking.com/flights/index.pt-br.html%3Flabel%3Dpennertech-booking%26ss%3DUrubici%20/%20Serra%20do%20Rio%20do%20Rastro",
+    "link_voos_aviasales": "https://www.aviasales.com/search?marker=812990&destination_name=Urubici%20/%20Serra%20do%20Rio%20do%20Rastro%2C%20SC",
+    "link_atracoes": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DUrubici%20/%20Serra%20do%20Rio%20do%20Rastro",
+    "link_gastronomia": "https://www.thefork.com.br/search?text=Urubici%20/%20Serra%20do%20Rio%20do%20Rastro",
+    "link_esim": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987&ued=https%3A%2F%2Fesimprime.com%2F",
+    "link_seguro": "https://www.awin1.com/cread.php?awinmid=120992&awinaffid=3169987&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F",
+    "link_carros": "https://www.rentcars.com/pt-br/cidades/Urubici%20/%20Serra%20do%20Rio%20do%20Rastro?requestorid=6864"
   }
 ]
