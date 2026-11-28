@@ -20,56 +20,525 @@
 <link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png?v=9fb83174">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png?v=c11102d6">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=8f32fdca">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=4cf08b7c">
 <style>
-.hotel-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--card-borda);border-radius:16px;overflow:hidden;box-shadow:var(--sombra);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
-.hotel-card:hover{transform:translateY(-3px);border-color:var(--acento);box-shadow:var(--sombra-hover)}
-.hotel-thumb{position:relative;width:100%;height:220px;overflow:hidden;background:linear-gradient(135deg,var(--thumb1),var(--thumb2))}
-.hotel-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s ease}
-.hotel-card:hover .hotel-thumb img{transform:scale(1.04)}
-.badge-dest{position:absolute;top:12px;left:12px;background:rgba(2,132,199,.92);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:999px;letter-spacing:.03em;text-transform:uppercase}
-.badge-nota{position:absolute;top:12px;right:12px;background:rgba(15,23,42,.88);backdrop-filter:blur(6px);color:#38bdf8;font-size:12.5px;font-weight:800;padding:5px 9px;border-radius:8px;display:flex;align-items:center;gap:4px}
-.hotel-body{padding:18px 20px;display:flex;flex-direction:column;flex:1}
-.hotel-loc{font-size:12px;font-weight:700;color:var(--acento);text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
-.hotel-title{font-size:18px;font-weight:800;color:var(--texto);line-height:1.25;margin-bottom:8px}
-.hotel-feats{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
-.hotel-tag{font-size:11px;font-weight:600;padding:3px 8px;border-radius:6px;background:var(--bg2);color:var(--texto-corpo);border:1px solid var(--borda-suave)}
-.hotel-desc{font-size:13.5px;color:var(--texto-corpo);line-height:1.45;margin-bottom:16px;flex:1}
-.hotel-footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--linha);padding-top:14px;margin-top:auto}
-.hotel-preco-box{display:flex;flex-direction:column}
-.hotel-preco-box small{font-size:11px;color:var(--texto-sub)}
-.hotel-preco-box b{font-size:18px;color:var(--verde);font-weight:800}
-.hotel-btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;background:var(--btn);color:var(--btn-texto);font-size:13.5px;font-weight:700;border-radius:10px;transition:background .15s,transform .15s}
-.hotel-btn:hover{background:var(--btn-hover);color:#fff;transform:translateY(-1px)}
-.booking-search-box{background:linear-gradient(135deg,rgba(2,132,199,.08),rgba(3,105,161,.04));border:1px solid var(--borda-suave);border-radius:20px;padding:26px 28px;margin:28px 0 36px}
-.booking-search-box h3{font-size:20px;font-weight:800;color:var(--texto);margin-bottom:8px;display:flex;align-items:center;gap:8px}
-.booking-search-box p{font-size:14px;color:var(--texto-corpo);margin-bottom:18px}
-.booking-form{display:grid;grid-template-columns:1fr 140px 140px auto;gap:10px}
-@media (max-width:840px){.booking-form{grid-template-columns:1fr 1fr;}.booking-form button{grid-column:span 2;}}
-@media (max-width:540px){.booking-form{grid-template-columns:1fr;}.booking-form button{grid-column:span 1;}}
-.booking-input{background:var(--card);border:1px solid var(--borda-suave);color:var(--texto);padding:12px 14px;border-radius:10px;font-size:14px;width:100%}
-.booking-submit{background:#003580;color:#fff;border:none;font-weight:700;font-size:14px;padding:12px 22px;border-radius:10px;cursor:pointer;transition:background .15s}
-.booking-submit:hover{background:#00224f}
-.selo-garantia{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--card-borda);padding:14px 20px;border-radius:12px;margin:20px 0;font-size:13px;color:var(--texto-corpo)}
-.selo-garantia span{display:flex;align-items:center;gap:6px;font-weight:600}
-.tabs-busca{display:flex;gap:10px;margin-bottom:16px}
-.tab-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-size:14.5px;font-weight:800;border:1.5px solid var(--borda-suave);background:var(--card);color:var(--texto);cursor:pointer;transition:all .2s ease}
-.tab-btn.ativo{background:var(--acento);color:#fff;border-color:var(--acento);box-shadow:0 4px 12px rgba(2,132,199,.25)}
-.painel-busca{display:none}
-.painel-busca.ativo{display:block}
-.voos-search-box{background:linear-gradient(135deg,rgba(16,185,129,.07),rgba(2,132,199,.05));border:1px solid rgba(16,185,129,.25);border-radius:20px;padding:26px 28px;margin:10px 0 36px}
-.voos-search-box h3{font-size:20px;font-weight:800;color:var(--texto);margin-bottom:8px;display:flex;align-items:center;gap:8px}
-.voos-form{display:grid;grid-template-columns:1.2fr 1.2fr 140px 140px;gap:10px;margin-bottom:16px}
-@media (max-width:840px){.voos-form{grid-template-columns:1fr 1fr;}}
-@media (max-width:540px){.voos-form{grid-template-columns:1fr;}}
-.voos-acoes{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.btn-cia{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:10px;font-size:13.5px;font-weight:800;color:#fff;border:none;cursor:pointer;transition:transform .15s,filter .15s;text-decoration:none}
-.btn-cia:hover{transform:translateY(-2px);filter:brightness(1.08);color:#fff}
-.btn-gol{background:#ff6700}
-.btn-azul{background:#004b87}
-.btn-latam{background:#e30613}
-.btn-decolar{background:#5f27cd}
-.destaque-rota{background:var(--card);border:1px solid rgba(16,185,129,.35);padding:14px 18px;border-radius:12px;margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+/* ========================================================
+   TEMA & PALETA: MODELO 1 - LUXE EXPLORER (Airbnb Style)
+   ======================================================== */
+:root {
+  --bg: #faf8f5;
+  --bg2: #f4efe8;
+  --card: #ffffff;
+  --card-borda: rgba(0, 0, 0, 0.06);
+  --texto: #1c1917;
+  --texto-corpo: #44403c;
+  --texto-sub: #78716c;
+  --acento: #b45309;
+  --acento-rgb: 180, 83, 9;
+  --verde: #047857;
+  --btn: #b45309;
+  --btn-hover: #92400e;
+  --btn-texto: #ffffff;
+  --linha: #f0ede8;
+  --borda-suave: #e7e5e4;
+  --sombra: 0 12px 32px -6px rgba(0, 0, 0, 0.05);
+  --sombra-hover: 0 20px 44px -10px rgba(0, 0, 0, 0.1);
+}
+[data-tema="escuro"] {
+  --bg: #141210;
+  --bg2: #1c1917;
+  --card: #211e1b;
+  --card-borda: rgba(255, 255, 255, 0.08);
+  --texto: #fbfaf9;
+  --texto-corpo: #d6d3d1;
+  --texto-sub: #a8a29e;
+  --acento: #f59e0b;
+  --acento-rgb: 245, 158, 11;
+  --verde: #10b981;
+  --btn: #d97706;
+  --btn-hover: #b45309;
+  --btn-texto: #ffffff;
+  --linha: rgba(255, 255, 255, 0.08);
+  --borda-suave: rgba(255, 255, 255, 0.12);
+  --sombra: 0 12px 32px -6px rgba(0, 0, 0, 0.45);
+  --sombra-hover: 0 20px 44px -10px rgba(0, 0, 0, 0.65);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  background: var(--bg) !important;
+  color: var(--texto) !important;
+}
+
+h1, h2, h3, .hotel-title, .hero h1, .luxe-title {
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-weight: 400 !important;
+  letter-spacing: -0.01em;
+}
+.hero h1 em, h1 em, h2 em {
+  font-style: italic !important;
+}
+
+/* CARDS DE HOTÉIS LUXE EXPLORER */
+.hotel-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  transition: transform .28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .28s ease, border-color .25s ease;
+}
+.hotel-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(var(--acento-rgb), .35);
+  box-shadow: var(--sombra-hover);
+}
+.hotel-thumb {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  background: var(--bg2);
+}
+.hotel-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .45s ease;
+}
+.hotel-card:hover .hotel-thumb img {
+  transform: scale(1.05);
+}
+.badge-dest {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #1c1917;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  letter-spacing: .02em;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+[data-tema="escuro"] .badge-dest {
+  background: rgba(33, 30, 27, 0.92);
+  color: #fbfaf9;
+}
+.badge-nota {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(28, 25, 23, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #fbbf24;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 5px 11px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.hotel-body {
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.hotel-loc {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--acento);
+  letter-spacing: .02em;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.hotel-title {
+  font-size: 21px !important;
+  font-weight: 500 !important;
+  color: var(--texto) !important;
+  line-height: 1.3 !important;
+  margin-bottom: 8px;
+}
+.hotel-feats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 14px;
+}
+.hotel-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--bg2);
+  color: var(--texto-corpo);
+  border: 1px solid var(--borda-suave);
+}
+.hotel-desc {
+  font-size: 13.5px;
+  color: var(--texto-corpo);
+  line-height: 1.55;
+  margin-bottom: 18px;
+  flex: 1;
+}
+.hotel-footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-top: 1px solid var(--linha);
+  padding-top: 16px;
+  margin-top: auto;
+}
+.hotel-preco-box {
+  display: flex;
+  flex-direction: column;
+}
+.hotel-preco-box small {
+  font-size: 11.5px;
+  color: var(--texto-sub);
+  margin-bottom: 2px;
+}
+.hotel-preco-box b {
+  font-size: 22px;
+  color: var(--texto);
+  font-weight: 800;
+  font-family: 'Newsreader', Georgia, serif;
+}
+.hotel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  background: var(--btn);
+  color: var(--btn-texto) !important;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all .2s ease;
+  box-shadow: 0 4px 14px rgba(var(--acento-rgb), 0.25);
+}
+.hotel-btn:hover {
+  background: var(--btn-hover);
+  color: #fff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(var(--acento-rgb), 0.35);
+}
+
+/* HERO EDITORIAL LUXE */
+.hero {
+  text-align: center;
+  padding: 48px 16px 20px !important;
+}
+.hero h1 {
+  font-size: 46px !important;
+  line-height: 1.15 !important;
+  color: var(--texto) !important;
+  max-width: 860px;
+  margin: 0 auto 16px !important;
+}
+.hero .lead {
+  font-size: 16px !important;
+  color: var(--texto-sub) !important;
+  max-width: 660px;
+  margin: 0 auto 28px !important;
+  line-height: 1.6 !important;
+}
+
+/* SELO DE GARANTIA & QUALIDADE */
+.selo-garantia {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 18px 0 26px;
+  font-size: 12.5px;
+  color: var(--texto-sub);
+}
+.selo-garantia span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+/* ABAS DE BUSCA (HOTÉIS x VOOS) */
+.tabs-busca {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px auto 22px;
+  max-width: 640px;
+}
+.tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 700;
+  border: 1px solid var(--card-borda);
+  background: var(--card);
+  color: var(--texto-sub);
+  cursor: pointer;
+  transition: all .2s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+.tab-btn:hover {
+  color: var(--texto);
+  border-color: var(--acento);
+}
+.tab-btn.ativo {
+  background: var(--acento);
+  color: #fff;
+  border-color: var(--acento);
+  box-shadow: 0 4px 14px rgba(var(--acento-rgb), .3);
+}
+.painel-busca { display: none; }
+.painel-busca.ativo { display: block; }
+
+/* ILHA FLUTUANTE DE BUSCA BOOKING (AIRBNB LUXE STYLE) */
+.booking-search-box {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 999px;
+  box-shadow: 0 16px 44px -10px rgba(0, 0, 0, 0.08);
+  padding: 8px 12px;
+  max-width: 900px;
+  margin: 0 auto 36px;
+  transition: box-shadow .2s ease, border-color .2s ease;
+}
+[data-tema="escuro"] .booking-search-box {
+  box-shadow: 0 16px 44px -10px rgba(0, 0, 0, 0.5);
+}
+.booking-search-box:hover {
+  box-shadow: 0 20px 52px -10px rgba(0, 0, 0, 0.12);
+  border-color: rgba(var(--acento-rgb), .3);
+}
+.booking-form {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+}
+.booking-input {
+  border: none !important;
+  background: transparent !important;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--texto);
+  padding: 10px 18px;
+  outline: none;
+}
+.booking-input:first-child {
+  flex: 2.2;
+  border-right: 1px solid var(--linha) !important;
+}
+.booking-input[type="date"] {
+  flex: 1.1;
+  border-right: 1px solid var(--linha) !important;
+}
+.booking-submit {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 50%;
+  background: var(--acento);
+  color: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform .15s, background .15s;
+  padding: 0;
+  margin-left: 6px;
+  box-shadow: 0 4px 12px rgba(var(--acento-rgb), .35);
+}
+.booking-submit:hover {
+  transform: scale(1.06);
+  background: var(--btn-hover);
+}
+
+@media (max-width: 768px) {
+  .booking-search-box {
+    border-radius: 20px;
+    padding: 16px;
+  }
+  .booking-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .booking-input:first-child, .booking-input[type="date"] {
+    border-right: none !important;
+    border-bottom: 1px solid var(--linha) !important;
+    width: 100%;
+    padding: 8px 10px;
+  }
+  .booking-submit {
+    width: 100%;
+    border-radius: 12px;
+    height: 44px;
+    margin-left: 0;
+    margin-top: 6px;
+  }
+}
+
+/* MÓDULO DE PASSAGENS AÉREAS LUXE */
+.voos-search-box {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 24px;
+  padding: 28px 32px;
+  margin: 0 auto 36px;
+  max-width: 900px;
+  box-shadow: 0 16px 44px -10px rgba(0, 0, 0, 0.08);
+}
+.voos-search-box h3 {
+  font-size: 24px !important;
+  font-weight: 500 !important;
+  color: var(--texto);
+  margin-bottom: 6px;
+}
+.voos-search-box p {
+  font-size: 14px;
+  color: var(--texto-sub);
+  margin-bottom: 18px;
+}
+.voos-form {
+  display: grid;
+  grid-template-columns: 1.2fr 1.2fr 140px 140px;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.voos-input {
+  background: var(--bg2);
+  border: 1px solid var(--borda-suave);
+  color: var(--texto);
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  outline: none;
+}
+.voos-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.btn-cia {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #fff !important;
+  border: none;
+  cursor: pointer;
+  transition: transform .15s, filter .15s;
+  text-decoration: none;
+}
+.btn-cia:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+.btn-gol { background: #ff6700; }
+.btn-azul { background: #004b87; }
+.btn-latam { background: #e30613; }
+.btn-decolar { background: #5f27cd; }
+.btn-todas-cias {
+  background: linear-gradient(135deg, #059669 0%, #0284c7 100%);
+  box-shadow: 0 4px 16px rgba(5, 150, 105, 0.3);
+}
+.destaque-rota {
+  background: var(--bg2);
+  border: 1px solid var(--borda-suave);
+  padding: 16px 20px;
+  border-radius: 16px;
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* FILTROS & CHIPS EM PÍLULA */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+  justify-content: center;
+}
+.chip {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  color: var(--texto-sub);
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .2s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+.chip:hover {
+  border-color: var(--acento);
+  color: var(--texto);
+}
+.chip.on {
+  background: var(--acento);
+  color: #fff !important;
+  border-color: var(--acento);
+  box-shadow: 0 4px 14px rgba(var(--acento-rgb), .3);
+}
+
+.busca input {
+  max-width: 600px;
+  margin: 12px auto 0;
+  display: block;
+  border-radius: 999px;
+  border: 1px solid var(--borda-suave);
+  padding: 12px 24px;
+  background: var(--card);
+  color: var(--texto);
+  font-size: 14px;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+.busca input:focus {
+  border-color: var(--acento);
+}
 </style>
 <script>
 addEventListener('load',function(){try{var u='https://renatopennersoares1783016458000.0871043.meusitehostgator.com.br/c.php?p='+encodeURIComponent(location.pathname)+'&o='+encodeURIComponent(location.hostname);
@@ -124,6 +593,9 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
   <div class="migalha" style="margin-top:16px"><span style="color:var(--acento);font-weight:700">PennerTech Viagens</span> / Curadoria Oficial de Hospedagens Econômicas & Resorts</div>
   
   <section class="hero" style="padding:28px 0 10px">
+    <div class="luxe-badge-wrap" style="text-align:center;margin-bottom:12px">
+      <span class="luxe-badge" style="display:inline-block;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--acento);font-weight:700">✦ Curadoria Autêntica de Viagens</span>
+    </div>
     <h1>Viagens & Hospedagens,<br><em>critério técnico nas melhores estadias.</em></h1>
     <p class="lead">Curadoria de resorts, hotéis e pousadas testados e bem avaliados no Brasil e no mundo — parceria oficial com a <strong>Booking.com</strong> com cancelamento grátis e tarifas exclusivas.</p>
     
@@ -149,7 +621,7 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
           <input class="booking-input" type="text" name="ss" placeholder="Cidade, resort, praia ou hotel (ex: Salinópolis, Gramado, Orlando...)" required>
           <input class="booking-input" type="date" name="checkin" title="Check-in" placeholder="Check-in">
           <input class="booking-input" type="date" name="checkout" title="Check-out" placeholder="Check-out">
-          <button class="booking-submit" type="submit">Buscar Vagas no Booking →</button>
+          <button class="booking-submit" type="submit" title="Buscar Vagas no Booking.com">🔍</button>
         </form>
       </div>
     </div>
