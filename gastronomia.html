@@ -1581,8 +1581,9 @@ function normalizarTexto(txt) {
 }
 
 function extrairCidadeBase(str) {
-  var s = (str || '').split('(')[0].split(',')[0].trim();
-  return s;
+  if (!str) return '';
+  var s = str.split('(')[0].split(',')[0].replace(/[^\w\s\u00C0-\u00FF-]/g, '').trim();
+  return s || str.trim();
 }
 
 function dispararBuscaVoos() {
@@ -1664,7 +1665,7 @@ var destinosBrasilDB = [];
 var destinosIndex = {};
 
 (function carregarCatalogoDestinos() {
-  fetch('data/destinos_brasil_200.json?v=20261128_v17')
+  fetch('data/destinos_brasil_200.json?v=20261128_v18')
     .then(function(r){ return r.json(); })
     .then(function(d){
       destinosBrasilDB = d;
@@ -1769,25 +1770,28 @@ function executarFiltroPorDestino(destino, cin, cout) {
 
   var htmlBanner = '';
   if (destInfo) {
-    var bgImg = destInfo.imagem || 'img/coliseu-roma-italia.jpg';
+    var destTitulo = (destInfo && (destInfo.cidade_uf || destInfo.nome)) || cidadeBase;
+    var destNomeCurto = (destInfo && (destInfo.nome || destInfo.cidade_uf)) || cidadeBase;
+    var bgImg = (destInfo && (destInfo.imagem || destInfo.foto)) || 'img/coliseu-roma-italia.jpg';
+    var precoDiaria = (destInfo && (destInfo.preco_diaria_estimada || destInfo.diaria_media)) || 'Econômica';
     htmlBanner += '<div class="hub360-container">';
     htmlBanner += '  <div class="hub360-hero" style="background-image:url(' + bgImg + ')">';
     htmlBanner += '    <div class="hub360-hero-content">';
     htmlBanner += '      <div class="hub360-badges">';
     htmlBanner += '        <span class="hub360-badge">📍 ' + (destInfo.regiao || 'Destino Mundial') + '</span>';
-    htmlBanner += '        <span class="hub360-badge hub360-badge-price">Diária Média: ' + (destInfo.preco_diaria_estimada || 'Econômica') + '</span>';
+    htmlBanner += '        <span class="hub360-badge hub360-badge-price">Diária Média: ' + precoDiaria + '</span>';
     htmlBanner += '      </div>';
-    htmlBanner += '      <h3 class="hub360-title">Hub 360° PennerTech: ' + destInfo.cidade_uf + '</h3>';
-    htmlBanner += '      <p class="hub360-desc">' + destInfo.descricao + '</p>';
+    htmlBanner += '      <h3 class="hub360-title">Hub 360° PennerTech: ' + destTitulo + '</h3>';
+    htmlBanner += '      <p class="hub360-desc">' + (destInfo.descricao || '') + '</p>';
     htmlBanner += '    </div>';
     htmlBanner += '  </div>';
     htmlBanner += '  <div class="hub360-body">';
     htmlBanner += '    <div class="hub360-top-bar">';
-    htmlBanner += '      <h4>⚡ Cotações Oficiais & Menores Tarifas em ' + destInfo.nome + ':</h4>';
+    htmlBanner += '      <h4>⚡ Cotações Oficiais & Menores Tarifas em ' + destNomeCurto + ':</h4>';
     htmlBanner += '      <button type="button" onclick="limparFiltroCidade()" class="btn-limpar-filtro">✕ Ver todos os destinos</button>';
     htmlBanner += '    </div>';
     htmlBanner += '    <div class="hub360-actions-grid">';
-    htmlBanner += '      <a href="' + urlVoosTrip + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao" style="background:linear-gradient(135deg,#0086F6,#0066cc);color:#fff;font-weight:700">✈️ Passagens (' + destInfo.nome + ') no Trip.com →</a>';
+    htmlBanner += '      <a href="' + urlVoosTrip + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao" style="background:linear-gradient(135deg,#0086F6,#0066cc);color:#fff;font-weight:700">✈️ Passagens (' + destNomeCurto + ') no Trip.com →</a>';
     htmlBanner += '      <a href="' + urlVoos + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">✈️ Comparar Voos em 700+ Cias (Aviasales) →</a>';
     htmlBanner += '      <a href="' + urlBooking + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao btn-booking-destaque">🏨 Hospedagens no Booking.com →</a>';
     htmlBanner += '      <a href="' + urlViator + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎟️ Passeios & Ingressos no Viator →</a>';
