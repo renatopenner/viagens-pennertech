@@ -1135,9 +1135,12 @@ input[type="date"]::-webkit-calendar-picker-indicator:hover {
     <p class="luxe-sub">Resorts de praia, chalés alpinos e pousadas testadas no Brasil — parceria oficial Booking.com com cancelamento grátis.</p>
 
     <!-- 2 MODOS DE BUSCA PRINCIPAIS (SEM BOTÃO DUPLICADO) -->
-    <div class="botoes-modos-box">
+        <div class="botoes-modos-box">
       <button type="button" class="btn-modo-pill ativo" id="btnModoSuper" onclick="alternarModo('super')">
         🌐 Super Busca 360° por Destino
+      </button>
+      <button type="button" class="btn-modo-pill" id="btnModoVoos" onclick="alternarModo('voos')" style="background:linear-gradient(135deg,#0284c7 0%,#0369a1 100%);color:#fff;border-color:#0284c7">
+        ✈️ Passagens Aéreas no Mundo Inteiro
       </button>
       <button type="button" class="btn-modo-pill" id="btnModoCat" onclick="alternarModo('cat')">
         🎯 Busca Direta por Categoria ▾
@@ -1196,6 +1199,54 @@ input[type="date"]::-webkit-calendar-picker-indicator:hover {
       </div>
     </div>
 
+    <!-- MODO NOVO: BUSCA DE PASSAGENS AÉREAS NO MUNDO INTEIRO -->
+    <div id="painelVoos" class="luxe-search-container" style="display:none">
+      <form class="luxe-search-bar" onsubmit="dispararBuscaVoos(); return false;">
+        <div class="search-col search-col-autocomplete" style="flex:1.4">
+          <label>Origem (Sua Cidade / Aeroporto)</label>
+          <input type="text" id="origemVooInput" placeholder="De onde você sai? (ex: São Paulo, Rio, Belém...)" value="São Paulo (SAO)" autocomplete="off">
+          <div id="sugestoesOrigemVoo" class="sugestoes-box" style="display:none"></div>
+        </div>
+        <div class="search-col search-col-autocomplete" style="flex:1.8">
+          <label>Destino no Mundo (Para onde voar)</label>
+          <input type="text" id="destVooInput" placeholder="Para onde você quer voar? (ex: Roma, Paris, Orlando...)" autocomplete="off" required>
+          <div id="sugestoesDestVoo" class="sugestoes-box" style="display:none"></div>
+        </div>
+        <div class="search-col" style="flex:1.1">
+          <label>Data de Ida</label>
+          <input type="date" id="dataIdaVoo">
+        </div>
+        <div class="search-col" style="flex:1.1">
+          <label>Data de Volta (Opcional)</label>
+          <input type="date" id="dataVoltaVoo">
+        </div>
+        <button type="submit" class="btn-luxe-submit" title="Buscar Passagens Oficiais com Menor Tarifa">
+          <svg viewBox="0 0 24 24" style="stroke:none;fill:currentColor;width:18px;height:18px"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+          <span>Buscar Voos ✈️</span>
+        </button>
+      </form>
+
+      <!-- Painel de Comparadores Oficiais de Voos -->
+      <div id="boxOpcoesVoos" class="res360-popup" style="margin-top:16px;background:var(--card);border:1px solid var(--card-borda);border-radius:18px;padding:20px 24px;box-shadow:0 12px 30px rgba(0,0,0,0.06)">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+          <h4 style="font-family:'Newsreader',serif;font-size:18px;margin:0;color:var(--texto)">✈️ Comparador de Passagens Aéreas no Mundo Inteiro:</h4>
+          <span style="font-size:12px;font-weight:700;color:var(--acento);background:rgba(var(--acento-rgb),0.1);padding:4px 10px;border-radius:999px">Parcerias Oficiais PennerTech</span>
+        </div>
+        <div class="res360-grid">
+          <a id="linkVooTrip" href="https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A%2F%2Fbr.trip.com%2Fflights%2F" target="_blank" rel="noopener sponsored" class="res360-item" style="border-left:4px solid #0086F6">
+            <span>✈️</span> <div><b>Trip.com Passagens Aéreas</b><br><small style="color:var(--texto-sub)">Tarifas reduzidas mundiais (Awin Parceiro Oficial)</small></div>
+          </a>
+          <a id="linkVooBooking" href="https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fflights%2Findex.pt-br.html%3Flabel%3Dpennertech-booking" target="_blank" rel="noopener sponsored" class="res360-item" style="border-left:4px solid #003580">
+            <span>🌍</span> <div><b>Booking.com Voos Globais</b><br><small style="color:var(--texto-sub)">Pesquisa em todas as cias com desconto Genius</small></div>
+          </a>
+          <a id="linkVooAviasales" href="https://www.aviasales.com/search?marker=812990" target="_blank" rel="noopener sponsored" class="res360-item" style="border-left:4px solid #FF6D00">
+            <span>⚡</span> <div><b>Comparador Global Aviasales</b><br><small style="color:var(--texto-sub)">Varredura em tempo real em 700+ companhias aéreas</small></div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+
     <!-- MODO 2: BUSCA POR CATEGORIA COM DROPDOWN -->
     <div id="painelCat" class="luxe-search-container" style="display:none">
       <form class="luxe-search-bar" onsubmit="dispararBuscaCat(); return false;">
@@ -1229,7 +1280,10 @@ input[type="date"]::-webkit-calendar-picker-indicator:hover {
 
       <!-- NAVEGAÇÃO DOS PILARES: HOSPEDAGEM, ATRAÇÕES, GASTRONOMIA E ALUGUEL DE CARROS -->
       <!-- NAVEGAÇÃO DOS PILARES -->
-    <div class="pilares-navegacao-wrap">
+        <div class="pilares-navegacao-wrap">
+      <button type="button" class="pilar-nav-link" onclick="alternarModo('voos'); document.getElementById('destVooInput').focus(); window.scrollTo({top: 180, behavior:'smooth'});" style="background:rgba(2,132,199,0.12);color:#0284c7;border-color:rgba(2,132,199,0.3);font-weight:800">
+        ✈️ Passagens Aéreas
+      </button>
       <a href="index.html" class="pilar-nav-link">
         🏠 Início
       </a>
@@ -2105,36 +2159,120 @@ input[type="date"]::-webkit-calendar-picker-indicator:hover {
 </footer>
 
 <script>
-// CONTROLE DOS 2 MODOS DE BUSCA (SUPER 360 & SUBOPÇÕES)
+// CONTROLE DOS 3 MODOS DE BUSCA (SUPER 360, PASSAGENS NO MUNDO & CATEGORIA)
 function alternarModo(modo) {
   var bSuper = document.getElementById('btnModoSuper');
+  var bVoos = document.getElementById('btnModoVoos');
   var bCat = document.getElementById('btnModoCat');
   var pSuper = document.getElementById('painelSuper');
+  var pVoos = document.getElementById('painelVoos');
   var pCat = document.getElementById('painelCat');
 
+  if (bSuper) bSuper.classList.remove('ativo');
+  if (bVoos) bVoos.classList.remove('ativo');
+  if (bCat) bCat.classList.remove('ativo');
+
+  if (pSuper) pSuper.style.display = 'none';
+  if (pVoos) pVoos.style.display = 'none';
+  if (pCat) pCat.style.display = 'none';
+
   if (modo === 'super') {
-    bSuper.classList.add('ativo');
-    bCat.classList.remove('ativo');
-    pSuper.style.display = 'block';
-    pCat.style.display = 'none';
-    document.getElementById('destSuperInput').focus();
+    if (bSuper) bSuper.classList.add('ativo');
+    if (pSuper) pSuper.style.display = 'block';
+    var inp = document.getElementById('destSuperInput');
+    if (inp) inp.focus();
+  } else if (modo === 'voos') {
+    if (bVoos) bVoos.classList.add('ativo');
+    if (pVoos) pVoos.style.display = 'block';
+    var inpV = document.getElementById('destVooInput');
+    if (inpV) inpV.focus();
   } else {
-    bCat.classList.add('ativo');
-    bSuper.classList.remove('ativo');
-    pSuper.style.display = 'none';
-    pCat.style.display = 'block';
-    document.getElementById('inputDestCat').focus();
+    if (bCat) bCat.classList.add('ativo');
+    if (pCat) pCat.style.display = 'block';
+    var inpC = document.getElementById('inputDestCat');
+    if (inpC) inpC.focus();
   }
 }
 
+// ========================================================
+// GERADOR INTELIGENTE DE LINKS DE PASSAGENS AÉREAS NO MUNDO
+// ========================================================
+var AWIN_AFFID = '3169987';
+var AWIN_MID_TRIP = '119147';
+var TRAVELPAYOUTS_MARKER = '812990';
+var TRAVELPAYOUTS_BOOKING_P = '4115';
+
+function normalizarTexto(txt) {
+  return (txt || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+}
+
+function extrairCidadeBase(str) {
+  var s = (str || '').split('(')[0].split(',')[0].trim();
+  return s;
+}
+
+function dispararBuscaVoos() {
+  var dInp = document.getElementById('destVooInput');
+  var d = (dInp ? dInp.value : '').trim();
+  if (!d) return;
+
+  var oInp = document.getElementById('origemVooInput');
+  var orig = (oInp ? oInp.value : '').trim() || 'São Paulo';
+  var dtIda = document.getElementById('dataIdaVoo') ? document.getElementById('dataIdaVoo').value : '';
+  var dtVolta = document.getElementById('dataVoltaVoo') ? document.getElementById('dataVoltaVoo').value : '';
+
+  executarBuscaVoosMundial(orig, d, dtIda, dtVolta);
+}
+
+function executarBuscaVoosMundial(origem, destino, dtIda, dtVolta) {
+  var cidade = extrairCidadeBase(destino);
+  var cidadeNorm = normalizarTexto(cidade);
+  var enc = encodeURIComponent(cidade);
+
+  // Deep link Trip.com (Awin Oficial)
+  var urlTripDest = 'https://br.trip.com/flights/';
+  if (cidadeNorm === 'roma' || cidadeNorm === 'rome') {
+    urlTripDest = 'https://br.trip.com/flights/to-rome/airtickets-rom/';
+  } else if (cidadeNorm === 'paris') {
+    urlTripDest = 'https://br.trip.com/flights/to-paris/airtickets-par/';
+  } else if (cidadeNorm === 'lisboa' || cidadeNorm === 'lisbon') {
+    urlTripDest = 'https://br.trip.com/flights/to-lisbon/airtickets-lis/';
+  } else if (cidadeNorm === 'orlando') {
+    urlTripDest = 'https://br.trip.com/flights/to-orlando/airtickets-orl/';
+  } else if (cidadeNorm === 'miami') {
+    urlTripDest = 'https://br.trip.com/flights/to-miami/airtickets-mia/';
+  } else if (cidadeNorm === 'buenos aires') {
+    urlTripDest = 'https://br.trip.com/flights/to-buenos-aires/airtickets-bue/';
+  }
+  var urlTrip = 'https://www.awin1.com/cread.php?awinmid=' + AWIN_MID_TRIP + '&awinaffid=' + AWIN_AFFID + '&ued=' + encodeURIComponent(urlTripDest);
+
+  // Booking Flights (Travelpayouts)
+  var rawBookingFlights = 'https://www.booking.com/flights/index.pt-br.html?label=pennertech-booking&ss=' + enc;
+  var urlBookingFlights = 'https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=' + TRAVELPAYOUTS_BOOKING_P + '&u=' + encodeURIComponent(rawBookingFlights);
+
+  // Aviasales Comparador Global
+  var urlAviasales = 'https://www.aviasales.com/search?marker=' + TRAVELPAYOUTS_MARKER + '&destination_name=' + enc;
+  if (dtIda) urlAviasales += '&depart_date=' + dtIda;
+  if (dtVolta) urlAviasales += '&return_date=' + dtVolta;
+
+  // Atualizar os links rápidos no box de voos
+  var lTrip = document.getElementById('linkVooTrip');
+  if (lTrip) lTrip.href = urlTrip;
+  var lBook = document.getElementById('linkVooBooking');
+  if (lBook) lBook.href = urlBookingFlights;
+  var lAvia = document.getElementById('linkVooAviasales');
+  if (lAvia) lAvia.href = urlAviasales;
+
+  // Abrir o comparador oficial em nova aba (Trip.com comissionado)
+  window.open(urlTrip, '_blank');
+
+  // Também renderiza o Hub 360 do destino na página para experiência completa
+  executarFiltroPorDestino(cidade, dtIda, dtVolta);
+}
 
 // ========================================================
 // SUPER BUSCA 360° POR CIDADE / DESTINO (FILTRA A PÁGINA)
 // ========================================================
-function normalizarTexto(txt) {
-  return (txt || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-}
-
 function dispararSuper360() {
   var d = (document.getElementById('destSuperInput').value || '').trim();
   if (!d) return;
@@ -2146,13 +2284,13 @@ function dispararSuper360() {
 }
 
 // ========================================================
-// CATÁLOGO E HUB 360° DE 265 DESTINOS DO BRASIL (ON-DEMAND)
+// CATÁLOGO E HUB 360° DE DESTINOS BRASIL & MUNDIAIS
 // ========================================================
 var destinosBrasilDB = [];
 var destinosIndex = {};
 
 (function carregarCatalogoDestinos() {
-  fetch('data/destinos_brasil_200.json?v=20261128_v14')
+  fetch('data/destinos_brasil_200.json?v=20261128_v15')
     .then(function(r){ return r.json(); })
     .then(function(d){
       destinosBrasilDB = d;
@@ -2168,17 +2306,12 @@ var destinosIndex = {};
     });
 })();
 
-function extrairCidadeBase(str) {
-  var s = (str || '').split(',')[0].trim();
-  return s;
-}
-
 function executarFiltroPorDestino(destino, cin, cout) {
   var cidadeBase = extrairCidadeBase(destino);
   var cidadeBaseNorm = normalizarTexto(cidadeBase);
   var destinoNorm = normalizarTexto(destino);
 
-  // Busca dados completos no catálogo de 265 destinos do Brasil
+  // Busca dados completos no catálogo
   var destInfo = destinosIndex[destinoNorm] || destinosIndex[cidadeBaseNorm] || null;
   if (!destInfo && destinosBrasilDB.length > 0) {
     destInfo = destinosBrasilDB.find(function(item){
@@ -2207,23 +2340,48 @@ function executarFiltroPorDestino(destino, cin, cout) {
     }
   });
 
-  var enc = encodeURIComponent(destino);
+  var enc = encodeURIComponent(cidadeBase);
+
+  // Links Comissionados Inteligentes (Brasil ou Qualquer Lugar do Mundo)
   var rawBooking = (destInfo && destInfo.link_booking) 
     ? (destInfo.link_booking + (cin ? '&checkin=' + cin : '') + (cout ? '&checkout=' + cout : ''))
-    : ('https://tp.media/r?marker=812990&p=4115&u=' + encodeURIComponent('https://www.booking.com/searchresults.pt-br.html?ss=' + enc + (cin ? '&checkin=' + cin : '') + (cout ? '&checkout=' + cout : '')));
+    : ('https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=' + TRAVELPAYOUTS_BOOKING_P + '&u=' + encodeURIComponent('https://www.booking.com/searchresults.pt-br.html?ss=' + enc + (cin ? '&checkin=' + cin : '') + (cout ? '&checkout=' + cout : '')));
   var urlBooking = rawBooking;
 
-  var urlVoos = (destInfo && destInfo.link_voos) ? destInfo.link_voos : ('https://www.aviasales.com/search?marker=812990&destination_name=' + enc);
+  // Trip.com Voos
+  var urlTripDest = 'https://br.trip.com/flights/';
+  if (cidadeBaseNorm === 'roma' || cidadeBaseNorm === 'rome') {
+    urlTripDest = 'https://br.trip.com/flights/to-rome/airtickets-rom/';
+  } else if (cidadeBaseNorm === 'paris') {
+    urlTripDest = 'https://br.trip.com/flights/to-paris/airtickets-par/';
+  } else if (cidadeBaseNorm === 'lisboa' || cidadeBaseNorm === 'lisbon') {
+    urlTripDest = 'https://br.trip.com/flights/to-lisbon/airtickets-lis/';
+  } else if (cidadeBaseNorm === 'orlando') {
+    urlTripDest = 'https://br.trip.com/flights/to-orlando/airtickets-orl/';
+  } else if (cidadeBaseNorm === 'miami') {
+    urlTripDest = 'https://br.trip.com/flights/to-miami/airtickets-mia/';
+  }
+  var urlVoosTrip = (destInfo && destInfo.link_voos_trip) ? destInfo.link_voos_trip : ('https://www.awin1.com/cread.php?awinmid=' + AWIN_MID_TRIP + '&awinaffid=' + AWIN_AFFID + '&ued=' + encodeURIComponent(urlTripDest));
+
+  // Comparador de Voos (Aviasales)
+  var urlVoos = (destInfo && destInfo.link_voos_aviasales) ? destInfo.link_voos_aviasales : ('https://www.aviasales.com/search?marker=' + TRAVELPAYOUTS_MARKER + '&destination_name=' + enc);
   if (cin && urlVoos.indexOf('depart_date') === -1) urlVoos += '&depart_date=' + cin;
   if (cout && urlVoos.indexOf('return_date') === -1) urlVoos += '&return_date=' + cout;
 
+  // Viator Ingressos
   var urlViator = (destInfo && destInfo.link_atracoes) 
     ? destInfo.link_atracoes 
-    : ('https://tp.media/r?marker=812990&p=3249&u=' + encodeURIComponent('https://www.viator.com/searchResults/all?text=' + destino));
+    : ('https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=3249&u=' + encodeURIComponent('https://www.viator.com/searchResults/all?text=' + cidadeBase));
 
+  // Gastronomia
   var urlGastro = (destInfo && destInfo.link_gastronomia) 
     ? destInfo.link_gastronomia 
-    : ('https://www.primeiramesa.com.br/busca?q=' + enc);
+    : ('https://www.thefork.com.br/search?text=' + enc);
+
+  // eSIM e Seguro Viagem
+  var urlEsim = (destInfo && destInfo.link_esim) ? destInfo.link_esim : ('https://www.awin1.com/cread.php?awinmid=131908&awinaffid=' + AWIN_AFFID + '&ued=https%3A%2F%2Fesimprime.com%2F');
+  var urlSeguro = (destInfo && destInfo.link_seguro) ? destInfo.link_seguro : ('https://www.awin1.com/cread.php?awinmid=120992&awinaffid=' + AWIN_AFFID + '&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F');
+  var urlCarros = (destInfo && destInfo.link_carros) ? destInfo.link_carros : ('https://www.rentcars.com/pt-br/cidades/' + enc + '?requestorid=6864');
 
   var bannerBox = document.getElementById('bannerResultadoCidade');
   if (!bannerBox) {
@@ -2231,17 +2389,18 @@ function executarFiltroPorDestino(destino, cin, cout) {
     bannerBox.id = 'bannerResultadoCidade';
     bannerBox.className = 'banner-cidade-wrap';
     var grid = document.getElementById('gridHoteis');
-    grid.parentNode.insertBefore(bannerBox, grid);
+    if (grid) grid.parentNode.insertBefore(bannerBox, grid);
+    else document.body.appendChild(bannerBox);
   }
 
   var htmlBanner = '';
   if (destInfo) {
-    var bgImg = destInfo.imagem || 'https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80';
+    var bgImg = destInfo.imagem || 'img/coliseu-roma-italia.jpg';
     htmlBanner += '<div class="hub360-container">';
     htmlBanner += '  <div class="hub360-hero" style="background-image:url(' + bgImg + ')">';
     htmlBanner += '    <div class="hub360-hero-content">';
     htmlBanner += '      <div class="hub360-badges">';
-    htmlBanner += '        <span class="hub360-badge">📍 ' + (destInfo.regiao || 'Brasil') + '</span>';
+    htmlBanner += '        <span class="hub360-badge">📍 ' + (destInfo.regiao || 'Destino Mundial') + '</span>';
     htmlBanner += '        <span class="hub360-badge hub360-badge-price">Diária Média: ' + (destInfo.preco_diaria_estimada || 'Econômica') + '</span>';
     htmlBanner += '      </div>';
     htmlBanner += '      <h3 class="hub360-title">Hub 360° PennerTech: ' + destInfo.cidade_uf + '</h3>';
@@ -2250,16 +2409,18 @@ function executarFiltroPorDestino(destino, cin, cout) {
     htmlBanner += '  </div>';
     htmlBanner += '  <div class="hub360-body">';
     htmlBanner += '    <div class="hub360-top-bar">';
-    htmlBanner += '      <h4>⚡ Cotações Oficiais & Descontos em ' + destInfo.nome + ':</h4>';
+    htmlBanner += '      <h4>⚡ Cotações Oficiais & Menores Tarifas em ' + destInfo.nome + ':</h4>';
     htmlBanner += '      <button type="button" onclick="limparFiltroCidade()" class="btn-limpar-filtro">✕ Ver todos os destinos</button>';
     htmlBanner += '    </div>';
     htmlBanner += '    <div class="hub360-actions-grid">';
+    htmlBanner += '      <a href="' + urlVoosTrip + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao" style="background:linear-gradient(135deg,#0086F6,#0066cc);color:#fff;font-weight:700">✈️ Passagens (' + destInfo.nome + ') no Trip.com →</a>';
+    htmlBanner += '      <a href="' + urlVoos + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">✈️ Comparar Voos em 700+ Cias (Aviasales) →</a>';
     htmlBanner += '      <a href="' + urlBooking + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao btn-booking-destaque">🏨 Hospedagens no Booking.com →</a>';
-    htmlBanner += '      <a href="' + urlVoos + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">✈️ Passagens Aéreas (' + destInfo.nome + ') →</a>';
-    htmlBanner += '      <a href="https://www.decolar.com/pacotes/" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎒 Pacotes Voo + Hotel →</a>';
     htmlBanner += '      <a href="' + urlViator + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎟️ Passeios & Ingressos no Viator →</a>';
-    htmlBanner += '      <a href="' + urlGastro + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🍽️ Descontos em Restaurantes →</a>';
-    htmlBanner += '      <a href="https://www.rentcars.com/pt-br/cidades/' + enc + '?requestorid=6864" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🚗 Aluguel de Carros (Localiza, Movida & Unidas) →</a>';
+    htmlBanner += '      <a href="https://www.decolar.com/pacotes/" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎒 Pacotes Voo + Hotel →</a>';
+    htmlBanner += '      <a href="' + urlCarros + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🚗 Aluguel de Carros →</a>';
+    htmlBanner += '      <a href="' + urlEsim + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">📶 Chip eSIM 5G Internacional →</a>';
+    htmlBanner += '      <a href="' + urlSeguro + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🛡️ Seguro Viagem Oficial →</a>';
     htmlBanner += '    </div>';
 
     // Sub-bloco de Atrações com Fotos Reais
@@ -2268,7 +2429,7 @@ function executarFiltroPorDestino(destino, cin, cout) {
       htmlBanner += '      <div class="hub360-subsecao-titulo">🎟️ Principais Atrações & Ingressos Oficiais em ' + destInfo.nome + '</div>';
       htmlBanner += '      <div class="hub360-cards-row">';
       destInfo.atracoes.forEach(function(atr){
-        var fotoAtr = atr.foto || 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80';
+        var fotoAtr = atr.foto || 'img/coliseu-roma-italia.jpg';
         var descAtr = atr.desc || ('Ingresso e passeio oficial com confirmação imediata em ' + destInfo.nome + '.');
         htmlBanner += '        <article class="hub360-card-item">';
         htmlBanner += '          <div class="hub360-card-thumb">';
@@ -2297,7 +2458,7 @@ function executarFiltroPorDestino(destino, cin, cout) {
       destInfo.gastronomia.forEach(function(gastr){
         var fotoGastr = gastr.foto || 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80';
         var badgeGastr = gastr.badge || 'Desconto na Conta';
-        var descGastr = gastr.desc || ('Restaurante e culinária de alta gastronomia com economia real em ' + destInfo.nome + '.');
+        var descGastr = gastr.desc || ('Restaurante e culinária autêntica com economia real em ' + destInfo.nome + '.');
         htmlBanner += '        <article class="hub360-card-item">';
         htmlBanner += '          <div class="hub360-card-thumb">';
         htmlBanner += '            <span class="hub360-card-pill hub360-pill-gastro">🍽️ ' + badgeGastr + '</span>';
@@ -2307,8 +2468,8 @@ function executarFiltroPorDestino(destino, cin, cout) {
         htmlBanner += '            <h5 class="hub360-card-title">' + gastr.nome + '</h5>';
         htmlBanner += '            <p class="hub360-card-desc">' + descGastr + '</p>';
         htmlBanner += '            <div class="hub360-card-footer">';
-        htmlBanner += '              <span class="hub360-card-tag">Reserva com Desconto</span>';
-        htmlBanner += '              <a href="' + gastr.link + '" target="_blank" rel="noopener sponsored" class="hub360-card-btn hub360-btn-gastro">Garantir Desconto →</a>';
+        htmlBanner += '              <span class="hub360-card-tag">Reserva Recomendada</span>';
+        htmlBanner += '              <a href="' + gastr.link + '" target="_blank" rel="noopener sponsored" class="hub360-card-btn hub360-btn-gastro">Ver Restaurante →</a>';
         htmlBanner += '            </div>';
         htmlBanner += '          </div>';
         htmlBanner += '        </article>';
@@ -2319,32 +2480,34 @@ function executarFiltroPorDestino(destino, cin, cout) {
 
     if (totalEncontrados > 0) {
       htmlBanner += '    <div class="hub360-subsecao" style="margin-top:28px">';
-      htmlBanner += '      <div class="hub360-subsecao-titulo">🏨 Hospedagens Selecionadas pela Curadoria Fixa em ' + destInfo.nome + ' (' + totalEncontrados + ' opções abaixo)</div>';
+      htmlBanner += '      <div class="hub360-subsecao-titulo">🏨 Hospedagens Selecionadas em ' + destInfo.nome + ' (' + totalEncontrados + ' opções abaixo)</div>';
       htmlBanner += '    </div>';
     }
 
     htmlBanner += '  </div>';
     htmlBanner += '</div>';
   } else {
-    // Banner fallback
+    // Banner fallback para qualquer cidade do mundo
     htmlBanner = '<div class="banner-cidade-box">';
     htmlBanner += '<div class="banner-cidade-topo">';
     htmlBanner += '  <div>';
-    htmlBanner += '    <h3>📍 Resultados para: <em>' + destino + '</em></h3>';
+    htmlBanner += '    <h3>📍 Super Cotação 360°: <em>' + cidadeBase + '</em></h3>';
     if (totalEncontrados > 0) {
-      htmlBanner += '    <p class="banner-cidade-sub">Exibindo <strong>' + totalEncontrados + ' hospedagens selecionadas</strong> em ' + destino + (cin ? ' para ' + cin : '') + '.</p>';
+      htmlBanner += '    <p class="banner-cidade-sub">Exibindo <strong>' + totalEncontrados + ' opções selecionadas</strong> em ' + cidadeBase + '.</p>';
     } else {
-      htmlBanner += '    <p class="banner-cidade-sub">Consulte todas as opções de hotéis, voos e passeios para ' + destino + ' nos canais oficiais abaixo:</p>';
+      htmlBanner += '    <p class="banner-cidade-sub">Consulte passagens aéreas com menor tarifa, hotéis e passeios oficiais para ' + cidadeBase + ' nos canais abaixo:</p>';
     }
     htmlBanner += '  </div>';
     htmlBanner += '  <button type="button" onclick="limparFiltroCidade()" class="btn-limpar-filtro">✕ Ver todos os destinos</button>';
     htmlBanner += '</div>';
     htmlBanner += '<div class="banner-cidade-links">';
-    htmlBanner += '  <a href="' + urlBooking + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao btn-booking-destaque">🏨 Ver todas as vagas no Booking.com →</a>';
-    htmlBanner += '  <a href="' + urlVoos + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">✈️ Passagens Aéreas (' + destino + ') →</a>';
-    htmlBanner += '  <a href="https://www.decolar.com/pacotes/" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎒 Pacotes Voo + Hotel →</a>';
-    htmlBanner += '  <a href="' + urlViator + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎟️ Passeios & Ingressos →</a>';
-    htmlBanner += '  <a href="' + urlGastro + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🍽️ Descontos em Restaurantes →</a>';
+    htmlBanner += '  <a href="' + urlVoosTrip + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao" style="background:linear-gradient(135deg,#0086F6,#0066cc);color:#fff;font-weight:700">✈️ Passagens Aéreas no Trip.com →</a>';
+    htmlBanner += '  <a href="' + urlVoos + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">✈️ Comparar Voos em 700+ Cias (Aviasales) →</a>';
+    htmlBanner += '  <a href="' + urlBooking + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao btn-booking-destaque">🏨 Hospedagens no Booking.com →</a>';
+    htmlBanner += '  <a href="' + urlViator + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎟️ Passeios & Ingressos no Viator →</a>';
+    htmlBanner += '  <a href="' + urlEsim + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">📶 Chip eSIM 5G Internacional →</a>';
+    htmlBanner += '  <a href="' + urlSeguro + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🛡️ Seguro Viagem Oficial →</a>';
+    htmlBanner += '  <a href="' + urlCarros + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🚗 Aluguel de Carros →</a>';
     htmlBanner += '</div>';
     htmlBanner += '</div>';
   }
@@ -2352,14 +2515,11 @@ function executarFiltroPorDestino(destino, cin, cout) {
   bannerBox.innerHTML = htmlBanner;
   bannerBox.style.display = 'block';
 
-  // Fechar o popup antigo se existir
   var p360 = document.getElementById('popup360');
   if (p360) p360.style.display = 'none';
 
-  // Desmarcar pílulas de categorias
   document.querySelectorAll('.chip-luxe').forEach(function(b){ b.classList.remove('on'); });
 
-  // Rolar suavemente com compensação do cabeçalho fixo
   var yOffset = -85;
   var yPos = bannerBox.getBoundingClientRect().top + window.pageYOffset + yOffset;
   window.scrollTo({ top: yPos, behavior: 'smooth' });
@@ -2369,26 +2529,14 @@ function limparFiltroCidade() {
   var bannerBox = document.getElementById('bannerResultadoCidade');
   if (bannerBox) bannerBox.style.display = 'none';
 
-  // Restaurar todos os cards
   document.querySelectorAll('.hotel-card').forEach(function(card){
     card.style.display = 'flex';
   });
 
-  // Marcar botão "Todos"
   var btnTodos = document.querySelector('.chip-luxe[data-cat="todos"]');
   if (btnTodos) btnTodos.classList.add('on');
 }
-
-
-function atualizarHintCat() {
-  var v = document.getElementById('selectSubOpcao').value;
-  var l = document.getElementById('lblDestCat');
-  var i = document.getElementById('inputDestCat');
-
-  if (v === 'hoteis') {
-    l.textContent = 'Destino ou Hotel';
-    i.placeholder = 'Digite a cidade, resort ou praia (Booking)...';
-  } else if (v === 'passagens') {
+ else if (v === 'passagens') {
     l.textContent = 'Destino do Voo';
     i.placeholder = 'Cidade ou aeroporto de destino (Todas as Cias)...';
   } else if (v === 'pacotes') {
@@ -2511,18 +2659,42 @@ document.querySelectorAll('.chip-luxe').forEach(function(btn){
 </script>
 <script>
 
-// AUTOCOMPLETE INTELIGENTE DISCRETO (FILTRA APENAS O QUE DIGITAR)
+// AUTOCOMPLETE INTELIGENTE DISCRETO (BRASIL & MUNDO)
 (function(){
-  var cidades = ["São Paulo, SP", "Campos do Jordão, SP", "Ubatuba, SP", "Ilhabela, SP", "Santos, SP", "Guarujá, SP", "São Sebastião, SP", "Brotas, SP", "Holambra, SP", "Águas de Lindóia, SP", "Cunha, SP", "Santo Antônio do Pinhal, SP", "Serra Negra, SP", "Atibaia, SP", "Socorro, SP", "Olímpia, SP", "Campinas, SP", "Sorocaba, SP", "Ribeirão Preto, SP", "São José dos Campos, SP", "Bertioga, SP", "Caraguatatuba, SP", "Maresias, SP", "Paranapiacaba, SP", "Joanópolis, SP", "Rio de Janeiro, RJ", "Arraial do Cabo, RJ", "Armação dos Búzios, RJ", "Cabo Frio, RJ", "Paraty, RJ", "Petrópolis, RJ", "Angra dos Reis, RJ", "Ilha Grande, RJ", "Teresópolis, RJ", "Visconde de Mauá, RJ", "Penedo, RJ", "Nova Friburgo, RJ", "Niterói, RJ", "Saquarema, RJ", "Itatiaia, RJ", "Maricá, RJ", "Rio das Ostras, RJ", "Vassouras, RJ", "Belo Horizonte, MG", "Ouro Preto, MG", "Tiradentes, MG", "Capitólio, MG", "Monte Verde, MG", "Diamantina, MG", "Poços de Caldas, MG", "São Thomé das Letras, MG", "São João del Rei, MG", "Mariana, MG", "Serra do Cipó, MG", "Lavras Novas, MG", "Caxambu, MG", "Vitória, ES", "Vila Velha, ES", "Guarapari, ES", "Domingos Martins, ES", "Gramado, RS", "Canela, RS", "Bento Gonçalves, RS", "Porto Alegre, RS", "Torres, RS", "Garibaldi, RS", "Carlos Barbosa, RS", "Cambará do Sul, RS", "Três Coroas, RS", "Nova Petrópolis, RS", "Caxias do Sul, RS", "Passo Fundo, RS", "Pelotas, RS", "Santa Maria, RS", "São Miguel das Missões, RS", "Bagé, RS", "Florianópolis, SC", "Balneário Camboriú, SC", "Penha, SC", "Bombinhas, SC", "Urubici, SC", "Blumenau, SC", "Pomerode, SC", "Garopaba, SC", "Imbituba, SC", "Joinville, SC", "São Joaquim, SC", "Laguna, SC", "Itapema, SC", "Guarda do Embaú, SC", "Curitiba, PR", "Foz do Iguaçu, PR", "Morretes, PR", "Ilha do Mel, PR", "Londrina, PR", "Maringá, PR", "Ponta Grossa, PR", "Antonina, PR", "Paranaguá, PR", "Tibagi, PR", "Salvador, BA", "Porto Seguro, BA", "Trancoso, BA", "Arraial d'Ajuda, RJ", "Morro de São Paulo, BA", "Itacaré, BA", "Ilhéus, BA", "Praia do Forte, BA", "Lençóis, BA", "Boipeba, BA", "Barra Grande, BA", "Caraíva, BA", "Mata de São João, BA", "Juazeiro, BA", "Vitória da Conquista, BA", "Porto de Galinhas, PE", "Recife, PE", "Fernando de Noronha, PE", "Olinda, PE", "Carneiros, PE", "Gravatá, PE", "Caruaru, PE", "Muro Alto, PE", "Cabo de Santo Agostinho, PE", "Triunfo, PE", "Maragogi, AL", "Maceió, AL", "São Miguel dos Milagres, AL", "Japaratinga, AL", "Marechal Deodoro, AL", "Piranhas, AL", "Praia da Pipa, RN", "Natal, RN", "São Miguel do Gostoso, RN", "Genipabu, RN", "Maracajaú, RN", "Galinhos, RN", "Fortaleza, CE", "Jericoacoara, CE", "Cumbuco, CE", "Canoa Quebrada, CE", "Aquiraz, CE", "Morro Branco, CE", "Guaramiranga, CE", "Flecheiras, CE", "João Pessoa, PB", "Cabedelo, PB", "Campina Grande, PB", "Conde, PB", "Aracaju, SE", "Canindé de São Francisco, SE", "São Cristóvão, SE", "São Luís, MA", "Barreirinhas, MA", "Atins, MA", "Santo Amaro do Maranhão, MA", "Teresina, PI", "Parnaíba, PI", "Barra Grande do Piauí, PI", "São Raimundo Nonato, PI", "Caldas Novas, GO", "Rio Quente, GO", "Pirenópolis, GO", "Chapada dos Veadeiros, GO", "Goiânia, GO", "Bonito, MS", "Pantanal, MS", "Chapada dos Guimarães, MT", "Nobres, MT", "Brasília, DF", "Belém, PA", "Salinópolis, PA", "Alter do Chão, PA", "Ilha de Marajó, PA", "Manaus, AM", "Presidente Figueiredo, AM", "Palmas, TO", "Jalapão, TO", "Macapá, AP", "Boa Vista, RR", "Rio Branco, AC", "Porto Velho, RO", "Bauru, SP", "Piracicaba, SP", "Franca, SP", "Botucatu, SP", "Itu, SP", "Itanhaém, SP", "Peruíbe, SP", "Barretos, SP", "Jundiaí, SP", "Presidente Prudente, SP", "Marília, SP", "Araçatuba, SP", "São Carlos, SP", "Americana, SP", "Araraquara, SP", "Guaratinguetá, SP", "Aparecida, SP", "Eldorado, SP", "Iporanga, SP", "Cananéia, SP", "Iguape, SP", "Ilha Comprida, SP", "Mogi das Cruzes, SP", "Indaiatuba, SP", "Barueri, SP", "Resende, RJ", "Mangaratiba, RJ", "Volta Redonda, RJ", "Barra do Piraí, RJ", "Valença, RJ", "Conservatória, RJ", "Macaé, RJ", "Sana, RJ", "Casimiro de Abreu, RJ", "Guapimirim, RJ", "Cachoeiras de Macacu, RJ", "Rio Bonito, RJ", "Juiz de Fora, MG", "Uberlândia, MG", "Uberaba, MG", "Governador Valadares, MG", "Ipatinga, MG", "Montes Claros, MG", "Pouso Alegre, MG", "Varginha, MG", "Itajubá, MG", "São Lourenço, MG", "Baependi, MG", "Conceição do Ibitipoca, MG", "Santana dos Montes, MG", "Cordisburgo, MG", "Sete Lagoas, MG", "Caeté, MG", "Sabará, MG", "Congonhas, MG", "Barbacena, MG", "Anchieta, ES", "Iriri, ES", "Conceição da Barra, ES", "Itaúnas, ES", "Santa Teresa, ES", "Venda Nova do Imigrante, ES", "Linhares, ES", "Colatina, ES", "Cachoeiro de Itapemirim, ES", "Erechim, RS", "Novo Hamburgo, RS", "Gramado Xavier, RS", "Lages, SC", "Chapecó, SC", "Criciúma, SC", "São Bento do Sul, SC", "Treze Tílias, SC", "Piratuba, SC", "Guaratuba, PR", "Matinhos, PR", "Caiobá, PR", "Guarapuava, PR", "Prudentópolis, PR", "Cascavel, PR", "Toledo, PR", "Umuarama, PR", "Campo Mourão, PR"];
+  var cidades = [
+    // Principais Destinos Internacionais do Mundo
+    "Roma (FCO), Itália 🇮🇹", "Paris (CDG), França 🇫🇷", "Lisboa (LIS), Portugal 🇵🇹", "Porto (OPO), Portugal 🇵🇹",
+    "Madri (MAD), Espanha 🇪🇸", "Barcelona (BCN), Espanha 🇪🇸", "Londres (LHR), Reino Unido 🇬🇧", "Amsterdã (AMS), Holanda 🇳🇱",
+    "Milão (MXP), Itália 🇮🇹", "Florença (FLR), Itália 🇮🇹", "Veneza (VCE), Itália 🇮🇹", "Orlando (MCO), EUA 🇺🇸",
+    "Miami (MIA), EUA 🇺🇸", "Nova York (JFK), EUA 🇺🇸", "Los Angeles (LAX), EUA 🇺🇸", "Las Vegas (LAS), EUA 🇺🇸",
+    "Buenos Aires (EZE), Argentina 🇦🇷", "Bariloche (BRC), Argentina 🇦🇷", "Mendoza (MDZ), Argentina 🇦🇷",
+    "Santiago (SCL), Chile 🇨🇱", "Montevidéu (MVD), Uruguai 🇺🇾", "Punta del Este (PDP), Uruguai 🇺🇾",
+    "Cusco / Machu Picchu (CUZ), Peru 🇵🇪", "Lima (LIM), Peru 🇵🇪", "Salar de Uyuni, Bolívia 🇧🇴",
+    "Cartagena das Índias (CTG), Colômbia 🇨🇴", "Bogotá (BOG), Colômbia 🇨🇴", "Cancún (CUN), México 🇲🇽",
+    "Tóquio (NRT), Japão 🇯🇵", "Dubai (DXB), Emirados Árabes 🇦🇪", "Bangkok (BKK), Tailândia 🇹🇭", "Berlim (BER), Alemanha 🇩🇪",
+
+    // Capitais e Destinos do Brasil
+    "São Paulo, SP", "Campos do Jordão, SP", "Ubatuba, SP", "Ilhabela, SP", "Santos, SP", "Guarujá, SP", "São Sebastião, SP", "Brotas, SP", "Holambra, SP", "Águas de Lindóia, SP", "Cunha, SP", "Santo Antônio do Pinhal, SP", "Serra Negra, SP", "Atibaia, SP", "Socorro, SP", "Olímpia, SP", "Campinas, SP", "Sorocaba, SP", "Ribeirão Preto, SP", "São José dos Campos, SP", "Bertioga, SP", "Caraguatatuba, SP", "Maresias, SP", "Paranapiacaba, SP", "Joanópolis, SP", "Rio de Janeiro, RJ", "Arraial do Cabo, RJ", "Armação dos Búzios, RJ", "Cabo Frio, RJ", "Paraty, RJ", "Petrópolis, RJ", "Angra dos Reis, RJ", "Ilha Grande, RJ", "Teresópolis, RJ", "Visconde de Mauá, RJ", "Penedo, RJ", "Nova Friburgo, RJ", "Niterói, RJ", "Saquarema, RJ", "Itatiaia, RJ", "Maricá, RJ", "Rio das Ostras, RJ", "Vassouras, RJ", "Belo Horizonte, MG", "Ouro Preto, MG", "Tiradentes, MG", "Capitólio, MG", "Monte Verde, MG", "Diamantina, MG", "Poços de Caldas, MG", "São Thomé das Letras, MG", "São João del Rei, MG", "Mariana, MG", "Serra do Cipó, MG", "Lavras Novas, MG", "Caxambu, MG", "Vitória, ES", "Vila Velha, ES", "Guarapari, ES", "Domingos Martins, ES", "Gramado, RS", "Canela, RS", "Bento Gonçalves, RS", "Porto Alegre, RS", "Torres, RS", "Garibaldi, RS", "Carlos Barbosa, RS", "Cambará do Sul, RS", "Três Coroas, RS", "Nova Petrópolis, RS", "Caxias do Sul, RS", "Passo Fundo, RS", "Pelotas, RS", "Santa Maria, RS", "São Miguel das Missões, RS", "Bagé, RS", "Florianópolis, SC", "Balneário Camboriú, SC", "Penha, SC", "Bombinhas, SC", "Urubici, SC", "Blumenau, SC", "Pomerode, SC", "Garopaba, SC", "Imbituba, SC", "Joinville, SC", "São Joaquim, SC", "Laguna, SC", "Itapema, SC", "Guarda do Embaú, SC", "Curitiba, PR", "Foz do Iguaçu, PR", "Morretes, PR", "Ilha do Mel, PR", "Londrina, PR", "Maringá, PR", "Ponta Grossa, PR", "Antonina, PR", "Paranaguá, PR", "Tibagi, PR", "Salvador, BA", "Porto Seguro, BA", "Trancoso, BA", "Arraial d'Ajuda, RJ", "Morro de São Paulo, BA", "Itacaré, BA", "Ilhéus, BA", "Praia do Forte, BA", "Lençóis, BA", "Boipeba, BA", "Barra Grande, BA", "Caraíva, BA", "Mata de São João, BA", "Juazeiro, BA", "Vitória da Conquista, BA", "Porto de Galinhas, PE", "Recife, PE", "Fernando de Noronha, PE", "Olinda, PE", "Carneiros, PE", "Gravatá, PE", "Caruaru, PE", "Muro Alto, PE", "Cabo de Santo Agostinho, PE", "Triunfo, PE", "Maragogi, AL", "Maceió, AL", "São Miguel dos Milagres, AL", "Japaratinga, AL", "Marechal Deodoro, AL", "Piranhas, AL", "Praia da Pipa, RN", "Natal, RN", "São Miguel do Gostoso, RN", "Genipabu, RN", "Maracajaú, RN", "Galinhos, RN", "Fortaleza, CE", "Jericoacoara, CE", "Cumbuco, CE", "Canoa Quebrada, CE", "Aquiraz, CE", "Morro Branco, CE", "Guaramiranga, CE", "Flecheiras, CE", "João Pessoa, PB", "Cabedelo, PB", "Campina Grande, PB", "Conde, PB", "Aracaju, SE", "Canindé de São Francisco, SE", "São Cristóvão, SE", "São Luís, MA", "Barreirinhas, MA", "Atins, MA", "Santo Amaro do Maranhão, MA", "Teresina, PI", "Parnaíba, PI", "Barra Grande do Piauí, PI", "São Raimundo Nonato, PI", "Caldas Novas, GO", "Rio Quente, GO", "Pirenópolis, GO", "Chapada dos Veadeiros, GO", "Goiânia, GO", "Bonito, MS", "Pantanal, MS", "Chapada dos Guimarães, MT", "Nobres, MT", "Brasília, DF", "Belém, PA", "Salinópolis, PA", "Alter do Chão, PA", "Ilha de Marajó, PA", "Manaus, AM", "Presidente Figueiredo, AM", "Palmas, TO", "Jalapão, TO", "Macapá, AP", "Boa Vista, RR", "Rio Branco, AC", "Porto Velho, RO"
+  ];
+
+  var aeroportosOrigem = [
+    "São Paulo (GRU / CGH / VCP)", "Rio de Janeiro (GIG / SDU)", "Brasília (BSB)",
+    "Belo Horizonte (CNF)", "Porto Alegre (POA)", "Curitiba (CWB)", "Florianópolis (FLN)",
+    "Salvador (SSA)", "Recife (REC)", "Fortaleza (FOR)", "Belém (BEL)", "Manaus (MAO)",
+    "Goiânia (GYN)", "Vitória (VIX)", "Natal (NAT)", "Maceió (MCZ)", "João Pessoa (JPA)",
+    "Cuiabá (CGB)", "Campo Grande (CGR)", "São Luís (SLZ)", "Teresina (THE)"
+  ];
 
   function normalizar(txt) {
-    return (txt || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    return (txt || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   }
 
-  function setupAutocomplete(inputId, boxId, nextFocusId) {
+  function setupAutocomplete(inputId, boxId, nextFocusId, dataset) {
     var inp = document.getElementById(inputId);
     var box = document.getElementById(boxId);
     if (!inp || !box) return;
+
+    var lista = dataset || cidades;
 
     inp.addEventListener('input', function(){
       var q = inp.value.trim();
@@ -2534,9 +2706,9 @@ document.querySelectorAll('.chip-luxe').forEach(function(btn){
         return;
       }
 
-      var matches = cidades.filter(function(c){
+      var matches = lista.filter(function(c){
         return normalizar(c).indexOf(qNorm) !== -1;
-      }).slice(0, 5); // No maximo 5 sugestoes
+      }).slice(0, 6);
 
       if (matches.length === 0) {
         box.innerHTML = '';
@@ -2548,7 +2720,8 @@ document.querySelectorAll('.chip-luxe').forEach(function(btn){
       matches.forEach(function(c){
         var item = document.createElement('div');
         item.className = 'sugestao-item';
-        item.innerHTML = '<span>📍</span> ' + c;
+        var icon = c.indexOf('✈️') !== -1 ? '✈️' : (c.indexOf('🇮🇹') !== -1 || c.indexOf('🇫🇷') !== -1 || c.indexOf('🇵🇹') !== -1 || c.indexOf('🇺🇸') !== -1 ? '🌍' : '📍');
+        item.innerHTML = '<span>' + icon + '</span> ' + c;
         item.addEventListener('mousedown', function(e){
           e.preventDefault();
           inp.value = c;
@@ -2575,10 +2748,11 @@ document.querySelectorAll('.chip-luxe').forEach(function(btn){
     });
   }
 
-  setupAutocomplete('destSuperInput', 'sugestoesSuper', 'dataCheckinSuper');
-  setupAutocomplete('inputDestCat', 'sugestoesCat', 'inputDataCat');
+  setupAutocomplete('destSuperInput', 'sugestoesSuper', 'dataCheckinSuper', cidades);
+  setupAutocomplete('destVooInput', 'sugestoesDestVoo', 'dataIdaVoo', cidades);
+  setupAutocomplete('origemVooInput', 'sugestoesOrigemVoo', 'destVooInput', aeroportosOrigem);
+  setupAutocomplete('inputDestCat', 'sugestoesCat', 'inputDataCat', cidades);
 })();
-
 </script>
 
 <script>
