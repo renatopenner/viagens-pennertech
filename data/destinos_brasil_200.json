@@ -14976,19 +14976,19 @@
       {
         "nome": "Mercado Ver-o-Peso e Complexo Feliz Lusitânia",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DMercado%2520Ver-o-Peso%2520e%2520Complexo%2520Feliz%2520Lusit%25C3%25A2nia%2520Bel%25C3%25A9m",
-        "foto": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/belem-ver-o-peso.jpg",
         "desc": "Passeio imperdível em Belém com reserva online e ingressos oficiais no Viator."
       },
       {
         "nome": "Estação das Docas e Passeios no Rio Guamá",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DEsta%25C3%25A7%25C3%25A3o%2520das%2520Docas%2520e%2520Passeios%2520no%2520Rio%2520Guam%25C3%25A1%2520Bel%25C3%25A9m",
-        "foto": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/belem-estacao-das-docas.jpg",
         "desc": "Passeio imperdível em Belém com reserva online e ingressos oficiais no Viator."
       },
       {
         "nome": "Basílica Santuário de Nossa Senhora de Nazaré",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DBas%25C3%25ADlica%2520Santu%25C3%25A1rio%2520de%2520Nossa%2520Senhora%2520de%2520Nazar%25C3%25A9%2520Bel%25C3%25A9m",
-        "foto": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/belem-basilica-nazare.jpg",
         "desc": "Passeio imperdível em Belém com reserva online e ingressos oficiais no Viator."
       }
     ],
@@ -15045,7 +15045,9 @@
         "nome": "Resort & Suítes Destaque em Belém",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Bel%25C3%25A9m%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "estado": "PA",
+    "foto": "img/belem-theatro-da-paz.jpg"
   },
   {
     "id": "salinopolis",
@@ -15064,7 +15066,7 @@
       {
         "nome": "Praia do Atalaia (Entrada de Carros na Areia)",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DPraia%2520do%2520Atalaia%2520%2528Entrada%2520de%2520Carros%2520na%2520Areia%2529%2520Salin%25C3%25B3polis",
-        "foto": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/salinas-praia-atalaia.jpg",
         "desc": "Passeio imperdível em Salinópolis com reserva online e ingressos oficiais no Viator."
       },
       {
@@ -15133,7 +15135,9 @@
         "nome": "Resort & Suítes Destaque em Salinópolis",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Salin%25C3%25B3polis%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "estado": "PA",
+    "foto": "img/salinas-praia-atalaia.jpg"
   },
   {
     "id": "alter-do-chao",
@@ -15152,7 +15156,7 @@
       {
         "nome": "Ilha do Amor e Praia do Tapajós",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DIlha%2520do%2520Amor%2520e%2520Praia%2520do%2520Tapaj%25C3%25B3s%2520Alter%2520do%2520Ch%25C3%25A3o",
-        "foto": "https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/alter-do-chao-ilha-do-amor.jpg",
         "desc": "Passeio imperdível em Alter do Chão com reserva online e ingressos oficiais no Viator."
       },
       {
@@ -15221,7 +15225,9 @@
         "nome": "Resort & Suítes Destaque em Alter do Chão",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Alter%2520do%2520Ch%25C3%25A3o%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "estado": "PA",
+    "foto": "img/alter-do-chao-ilha-do-amor.jpg"
   },
   {
     "id": "ilha-de-marajo",
@@ -15240,13 +15246,13 @@
       {
         "nome": "Fazendas de Búfalos em Soure e Salvaterra",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DFazendas%2520de%2520B%25C3%25BAfalos%2520em%2520Soure%2520e%2520Salvaterra%2520Ilha%2520de%2520Maraj%25C3%25B3",
-        "foto": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/marajo-bufalos.jpg",
         "desc": "Passeio imperdível em Ilha de Marajó com reserva online e ingressos oficiais no Viator."
       },
       {
         "nome": "Praia do Pesqueiro e Praia de Barra Velha",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DPraia%2520do%2520Pesqueiro%2520e%2520Praia%2520de%2520Barra%2520Velha%2520Ilha%2520de%2520Maraj%25C3%25B3",
-        "foto": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/marajo-praia-pesqueiro.jpg",
         "desc": "Passeio imperdível em Ilha de Marajó com reserva online e ingressos oficiais no Viator."
       },
       {
@@ -15309,7 +15315,9 @@
         "nome": "Resort & Suítes Destaque em Ilha de Marajó",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Ilha%2520de%2520Maraj%25C3%25B3%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "estado": "PA",
+    "foto": "img/marajo-bufalos.jpg"
   },
   {
     "id": "manaus",
@@ -21075,6 +21083,111 @@
       {
         "nome": "Melhores Ofertas de Hospedagem em Campo Mourão",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DCampo%2520Mour%25C3%25A3o%26label%3Dpennertech-360"
+      }
+    ]
+  },
+  {
+    "id": "braganca-pa",
+    "nome": "Bragança & Ajuruteua",
+    "estado": "PA",
+    "regiao": "Norte",
+    "diaria_media": "R$ 130 - R$ 220",
+    "descricao": "A Pérola do Caeté: tradição da Marujada de São Benedito, farinha d'água artesanal e a paradisíaca Praia de Ajuruteua no oceano atlântico.",
+    "foto": "img/salinas-praia-atalaia.jpg",
+    "atracoes": [
+      {
+        "nome": "Praia de Ajuruteua e Dunas do Atlântico",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DBraganca%2BAjuruteua",
+        "foto": "img/salinas-praia-atalaia.jpg",
+        "badge": "Praia Oceânica"
+      },
+      {
+        "nome": "Centro Histórico de Bragança e Orla do Rio Caeté",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DBraganca%2BPara",
+        "foto": "img/belem-theatro-da-paz.jpg",
+        "badge": "Cultura e História"
+      },
+      {
+        "nome": "Rota das Casas de Farinha Artesanais",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DFarinha%2BBraganca%2BPara",
+        "foto": "img/belem-ver-o-peso.jpg",
+        "badge": "Tradição Paraense"
+      }
+    ],
+    "gastronomia": [
+      {
+        "nome": "Restaurantes da Orla do Caeté (Filhote com Farinha de Bragança)",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DComer%2BBraganca%2BPara",
+        "foto": "img/belem-estacao-das-docas.jpg",
+        "badge": "Culinária Autêntica"
+      },
+      {
+        "nome": "Barracas Rústicas da Praia de Ajuruteua (Caranguejada e Pescada Amarela)",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DAjuruteua%2BPara",
+        "foto": "img/salinas-praia-atalaia.jpg",
+        "badge": "Frutos do Mar Frescos"
+      }
+    ]
+  },
+  {
+    "id": "mosqueiro-cotijuba-pa",
+    "nome": "Ilha de Mosqueiro & Cotijuba",
+    "estado": "PA",
+    "regiao": "Norte",
+    "diaria_media": "R$ 110 - R$ 200",
+    "descricao": "As famosas praias fluviais com ondas de água doce na Baía de Marajó: Praia do Farol, Chapéu Virado e refúgio ecológico em Cotijuba.",
+    "foto": "img/belem-estacao-das-docas.jpg",
+    "atracoes": [
+      {
+        "nome": "Praia do Farol e Praia do Chapéu Virado (Mosqueiro)",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DIlha%2Bde%2BMosqueiro",
+        "foto": "img/salinas-praia-atalaia.jpg",
+        "badge": "Praias de Água Doce com Onda"
+      },
+      {
+        "nome": "Travessia Ecológica e Praias Selvagens de Cotijuba",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DIlha%2Bde%2BCotijuba",
+        "foto": "img/alter-do-chao-ilha-do-amor.jpg",
+        "badge": "Ecoturismo Fluvial"
+      }
+    ],
+    "gastronomia": [
+      {
+        "nome": "Barracas da Orla do Farol (Peixe Frito na Hora com Açaí)",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DMosqueiro%2BComer",
+        "foto": "img/belem-ver-o-peso.jpg",
+        "badge": "Açaí Raiz & Peixe"
+      }
+    ]
+  },
+  {
+    "id": "santarem-pa",
+    "nome": "Santarém",
+    "estado": "PA",
+    "regiao": "Norte",
+    "diaria_media": "R$ 150 - R$ 290",
+    "descricao": "Encontro das águas límpidas do Rio Tapajós com as águas barrentas do Rio Amazonas, centro histórico charmoso e Casa do Saulo.",
+    "foto": "img/alter-do-chao-ilha-do-amor.jpg",
+    "atracoes": [
+      {
+        "nome": "Mirante do Encontro das Águas Tapajós e Amazonas",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DSantarem%2BEncontro%2Bdas%2BAguas",
+        "foto": "img/alter-do-chao-ilha-do-amor.jpg",
+        "badge": "Fenômeno Natural"
+      },
+      {
+        "nome": "Orla Fluvial de Santarém e Centro de Artesanato Cristo Rei",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DSantarem%2BPasseios",
+        "foto": "img/belem-theatro-da-paz.jpg",
+        "badge": "Arte Tapajônica"
+      }
+    ],
+    "gastronomia": [
+      {
+        "nome": "Restaurante Casa do Saulo (Referência Gastronômica Nacional)",
+        "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DCasa%2Bdo%2BSaulo%2BTapajos",
+        "foto": "img/alter-do-chao-ilha-do-amor.jpg",
+        "badge": "Alta Gastronomia Amazônica"
       }
     ]
   }
