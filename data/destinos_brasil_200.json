@@ -11556,7 +11556,7 @@
       {
         "nome": "Passeio de Buggy até Sibaúma e Lagoas",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DPasseio%2520de%2520Buggy%2520at%25C3%25A9%2520Siba%25C3%25BAma%2520e%2520Lagoas%2520Praia%2520da%2520Pipa",
-        "foto": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/natal-pipa-buggy-dunas-genipabu.jpg",
         "desc": "Passeio imperdível em Praia da Pipa com reserva online e ingressos oficiais no Viator."
       }
     ],
@@ -11638,7 +11638,7 @@
       {
         "nome": "Passeio de Buggy em Genipabu com Emoção",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DPasseio%2520de%2520Buggy%2520em%2520Genipabu%2520com%2520Emo%25C3%25A7%25C3%25A3o%2520Natal",
-        "foto": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/natal-pipa-buggy-dunas-genipabu.jpg",
         "desc": "Passeio imperdível em Natal com reserva online e ingressos oficiais no Viator."
       },
       {
@@ -11701,7 +11701,8 @@
         "nome": "Resort & Suítes Destaque em Natal",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Natal%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "foto": "img/natal-pipa-buggy-dunas-genipabu.jpg"
   },
   {
     "id": "sao-miguel-do-gostoso",
@@ -11808,19 +11809,19 @@
       {
         "nome": "Dunas Móveis de Genipabu de Buggy",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DDunas%2520M%25C3%25B3veis%2520de%2520Genipabu%2520de%2520Buggy%2520Genipabu",
-        "foto": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/natal-pipa-buggy-dunas-genipabu.jpg",
         "desc": "Passeio imperdível em Genipabu com reserva online e ingressos oficiais no Viator."
       },
       {
         "nome": "Lagoa de Genipabu e Lagoa de Pitangui",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DLagoa%2520de%2520Genipabu%2520e%2520Lagoa%2520de%2520Pitangui%2520Genipabu",
-        "foto": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/natal-pipa-passeio-buggy.jpg",
         "desc": "Passeio imperdível em Genipabu com reserva online e ingressos oficiais no Viator."
       },
       {
         "nome": "Esquibunda e Tirolesa na Lagoa",
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DEsquibunda%2520e%2520Tirolesa%2520na%2520Lagoa%2520Genipabu",
-        "foto": "https://images.unsplash.com/photo-1543051932-6ef9fecfbc80?auto=format&fit=crop&w=800&q=80",
+        "foto": "img/natal-pipa-passeio-buggy.jpg",
         "desc": "Passeio imperdível em Genipabu com reserva online e ingressos oficiais no Viator."
       }
     ],
@@ -11877,7 +11878,8 @@
         "nome": "Resort & Suítes Destaque em Genipabu",
         "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3Dresort%2520Genipabu%26label%3Dpennertech-360"
       }
-    ]
+    ],
+    "foto": "img/natal-pipa-buggy-dunas-genipabu.jpg"
   },
   {
     "id": "maracajau",
