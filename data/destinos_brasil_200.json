@@ -30,6 +30,18 @@
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DBairro%2520da%2520Liberdade%2520e%2520Mercad%25C3%25A3o%2520S%25C3%25A3o%2520Paulo",
         "foto": "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80",
         "desc": "Passeio imperdível em São Paulo com reserva online e ingressos oficiais no Viator."
+      },
+      {
+        "nome": "Aquário de São Paulo",
+        "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fattractions%2Fsearchresults.pt-br.html%3Fquery%3DAquario%2Bde%2BSao%2BPaulo",
+        "foto": "https://images.unsplash.com/photo-1520645521318-f03a712f0e67?auto=format&fit=crop&w=800&q=80",
+        "desc": "O único com ursos polares no Brasil, além de pinguins, cangurus, coalas, tubarões e setores temáticos."
+      },
+      {
+        "nome": "Zoológico de São Paulo (Zoo SP)",
+        "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fattractions%2Fsearchresults.pt-br.html%3Fquery%3DZoologico%2Bde%2BSao%2BPaulo",
+        "foto": "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?auto=format&fit=crop&w=800&q=80",
+        "desc": "Um dos maiores zoológicos do mundo em 800 mil m² de Mata Atlântica com mais de 3.000 animais e safári."
       }
     ],
     "gastronomia": [
@@ -2230,6 +2242,12 @@
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DPraias%2520de%2520Ipanema%252C%2520Leblon%2520e%2520Copacabana%2520Rio%2520de%2520Janeiro",
         "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Ipanema_and_Leblon_as_seen_from_Morro_Dois_Irm%C3%A3os%2C_with_Lagoa_and_Cantagalo_in_the_background%2C_Rio_de_Janeiro%2C_Brazil.jpg/960px-Ipanema_and_Leblon_as_seen_from_Morro_Dois_Irm%C3%A3os%2C_with_Lagoa_and_Cantagalo_in_the_background%2C_Rio_de_Janeiro%2C_Brazil.jpg",
         "desc": "Passeio imperdível em Rio de Janeiro com reserva online e ingressos oficiais no Viator."
+      },
+      {
+        "nome": "AquaRio (Aquário Marinho do Rio)",
+        "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fattractions%2Fsearchresults.pt-br.html%3Fquery%3DAquaRio%2BRio%2Bde%2BJaneiro",
+        "foto": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
+        "desc": "O maior aquário marinho da América do Sul com túnel subaquático de 20 metros cercado por tubarões e raias."
       }
     ],
     "gastronomia": [
@@ -12088,6 +12106,12 @@
         "link": "https://tp.media/r?marker=812990&p=3249&u=https%3A%2F%2Fwww.viator.com%2FsearchResults%2Fall%3Ftext%3DPraia%2520do%2520Futuro%2520e%2520Megabarracas%2520Fortaleza",
         "foto": "https://images.unsplash.com/photo-1471922694855-fa5947aac670?auto=format&fit=crop&w=800&q=80",
         "desc": "Passeio imperdível em Fortaleza com reserva online e ingressos oficiais no Viator."
+      },
+      {
+        "nome": "Beach Park (Parque Aquático)",
+        "link": "https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DBeach%252BPark%252BFortaleza%26label%3Dpennertech-booking",
+        "foto": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=800&q=80",
+        "desc": "O melhor parque aquático das Américas com toboáguas radicais (Insano de 41m) e piscinas à beira-mar."
       }
     ],
     "gastronomia": [
