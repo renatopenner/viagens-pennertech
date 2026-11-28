@@ -2418,7 +2418,16 @@ function limparFiltroCidade() {
   var btnTodos = document.querySelector('.chip-luxe[data-cat="todos"]');
   if (btnTodos) btnTodos.classList.add('on');
 }
- else if (v === 'passagens') {
+function atualizarHintCat() {
+  var v = document.getElementById('selectSubOpcao').value;
+  var l = document.getElementById('lblDestCat');
+  var i = document.getElementById('inputDestCat');
+
+  if (v === 'hoteis') {
+    l.textContent = 'Destino ou Hotel';
+    i.placeholder = 'Digite a cidade, resort ou praia (Booking)...';
+  } else if (v === 'passagens') {
+
     l.textContent = 'Destino do Voo';
     i.placeholder = 'Cidade ou aeroporto de destino (Todas as Cias)...';
   } else if (v === 'pacotes') {
