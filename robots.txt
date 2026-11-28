@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://viagens.pennertech.com.br/sitemap.xml
