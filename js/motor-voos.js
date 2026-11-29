@@ -23,7 +23,7 @@
     marker: '812990',
     pAviasales: '4114',
     pBooking: '4115',
-    pViator: '3249'
+    viatorMid: '10476'
   };
 
   var PRECOS = null;          // { rotas: { "BEL-FCO": {...} } }
@@ -80,7 +80,7 @@
   }
   function linkAtracoes(nome) {
     return 'https://tp.media/r?marker=' + AFF.marker + '&p=' + AFF.pViator +
-      '&u=' + enc('https://www.viator.com/searchProducts?text=' + nome);
+      '&ued=' + enc('https://www.viator.com/pt-BR/searchResults/all?text=' + nome);
   }
   function linkEsim() {
     return 'https://www.awin1.com/cread.php?awinmid=' + AFF.esimMid + '&awinaffid=' + AFF.awin +

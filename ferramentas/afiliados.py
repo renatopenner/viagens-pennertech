@@ -12,10 +12,13 @@ AWIN_AFFID = "3169987"
 AWIN_TRIP = "119147"
 AWIN_ESIM = "131908"
 AWIN_SEGURO = "120992"
+AWIN_VIATOR = "10476"     # Viator ES & LATAM — o p=3249 do Travelpayouts esta morto (404)
+AWIN_RENTCARS = "114348"
+AWIN_LOCALIZA = "106065"
+AWIN_UNIDAS = "70066"
 MARKER = "812990"
 P_BOOKING = "4115"
 P_AVIASALES = "4114"
-P_VIATOR = "3249"
 
 
 def _awin(mid, target):
@@ -59,9 +62,11 @@ def booking_hotel(destino_nome, checkin=None, checkout=None, adultos=2, quartos=
     return _tp(P_BOOKING, raw)
 
 
-def viator(caminho):
-    """Atrações/ingressos (Viator via Travelpayouts). caminho ex.: 'Rome/d511-ttd'."""
-    return _tp(P_VIATOR, "https://www.viator.com/" + caminho.lstrip("/"))
+def viator(caminho=""):
+    """Atrações/ingressos no Viator (Awin 10476).
+    caminho ex.: 'pt-BR/Rome/d511-ttd' ou 'pt-BR/searchResults/all?text=food+tour'."""
+    alvo = "https://www.viator.com/" + caminho.lstrip("/") if caminho else "https://www.viator.com/pt-BR/"
+    return _awin(AWIN_VIATOR, alvo)
 
 
 def esim(regiao="europe"):
@@ -72,10 +77,18 @@ def seguro():
     return _awin(AWIN_SEGURO, "https://www.melhorseguro.com.br/")
 
 
-def carros(caminho):
-    if not caminho:
-        return "https://www.rentcars.com/pt-br/"
-    return "https://www.rentcars.com/" + caminho.lstrip("/")
+def carros(caminho=""):
+    """Aluguel de carros: comparador Rentcars (Awin 114348)."""
+    alvo = "https://www.rentcars.com/pt-br/" + caminho.lstrip("/")
+    return _awin(AWIN_RENTCARS, alvo)
+
+
+def localiza():
+    return _awin(AWIN_LOCALIZA, "https://www.localiza.com/brasil/pt-br")
+
+
+def unidas():
+    return _awin(AWIN_UNIDAS, "https://www.unidas.com.br/")
 
 
 if __name__ == "__main__":
