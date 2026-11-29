@@ -1,0 +1,26 @@
+{
+  "name": "pennertech-alertas",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-11-01",
+  "observability": {
+    "enabled": true
+  },
+  "kv_namespaces": [
+    {
+      "binding": "ALERTAS",
+      "id": "3abcc0218f5c4b9b9766ea415172ebb2"
+    }
+  ],
+  "vars": {
+    "P_AVIASALES": "4114",
+    "REMETENTE": "PennerTech Viagens <alertas@pennertech.com.br>",
+    "RESPONDER_PARA": "contato@pennertech.com.br",
+    "SITE": "https://viagens.pennertech.com.br",
+    "TP_MARKER": "812990"
+  },
+  "triggers": {
+    "crons": [
+      "10 9 * * *"
+    ]
+  }
+}
