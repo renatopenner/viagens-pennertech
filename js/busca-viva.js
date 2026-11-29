@@ -90,6 +90,10 @@
     + '#bvPassagens .ptv-mais-tit,#bvPassagens .ptv-servicos{display:none!important}'
     + '#secRotasHome{display:none!important}'
     + '.bv-topnav{order:9;position:relative;z-index:6;background:var(--bg,#fff);box-shadow:0 1px 0 rgba(15,23,42,.04);width:100%;display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:14px;padding:10px 0 2px;border-top:1px solid var(--card-borda,#e5ebf2)}'
+    + 'header .dir{order:3!important;margin-left:auto!important;display:flex!important;align-items:center!important;gap:8px!important;position:static!important}'
+    + 'header #btn-tema{width:34px;height:34px;padding:0;border-radius:50%;border:1px solid rgba(15,23,42,.12);background:var(--card,#fff);color:inherit;font-size:15px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 1px 2px rgba(15,23,42,.06)}'
+    + 'header #btn-tema:hover{border-color:var(--marca,#b45309)}'
+    + '.bv-topnav .bv-cnt{font-style:normal;opacity:.6;font-weight:700}'
     + '.bv-topnav a,.bv-topnav button{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid var(--card-borda,#e5ebf2);background:var(--bg2,#f8fafc);color:var(--texto,#0f172a);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;font-family:inherit;text-decoration:none;cursor:pointer;transition:.15s}'
     + '.bv-topnav a:hover,.bv-topnav button:hover{border-color:var(--acento,#0284c7);color:var(--acento,#0284c7)}'
     + '.bv-topnav a.ativo,.bv-topnav a[aria-current=page]{background:var(--acento,#0284c7);border-color:var(--acento,#0284c7);color:#fff}'
@@ -113,17 +117,18 @@
     + '.bv-cal-vazio{font-size:12px;color:var(--texto-sub,#64748b)}'
     + '@media(max-width:820px){'
     + 'header .wrap.nav{padding:10px 14px!important;flex-wrap:wrap!important;gap:0!important;align-items:center!important}'
-    + 'header .logo{flex:1 1 auto!important;min-width:0;flex-direction:column!important;align-items:flex-start!important;gap:3px!important}'
+    + 'header .logo{order:1!important;flex:1 1 auto!important;min-width:0;flex-direction:column!important;align-items:flex-start!important;gap:3px!important}'
     + 'header .logo img{width:30px!important;height:30px!important}'
     + 'header .logo span{display:block!important;line-height:1!important}'
-    + 'header .logo b,header .logo em{font-size:10.5px!important;letter-spacing:.06em!important}'
+    + 'header .logo b,header .logo em{font-size:10px!important;letter-spacing:.04em!important}'
     + 'header .logo small{display:none!important}'
-    + 'header .dir{flex:0 0 auto!important;gap:6px!important;margin-left:auto!important;order:0!important}'
+    + 'header .dir{order:2!important;flex:0 0 auto!important;gap:6px!important;margin-left:auto!important}'
     + 'header .dir .site-link,header .dir a.link{display:none!important}'
     + 'header #btn-tema{width:36px!important;height:36px!important;font-size:15px!important;border-radius:50%!important;padding:0!important}'
     + 'header .bv-topnav{order:9!important;flex:0 0 100%!important;width:auto!important;margin:10px -14px 0!important;padding:10px 14px 4px!important;gap:6px!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none!important;box-shadow:none!important;border-top:1px solid var(--linha,#eee7dc)!important;border-radius:0!important}'
     + 'header .bv-topnav::-webkit-scrollbar{display:none!important}'
     + 'header .bv-topnav a{flex:0 0 auto!important;font-size:11.5px!important;padding:6px 11px!important;gap:4px!important;background:var(--card,#fff)!important;background-image:none!important;border:1px solid var(--linha,#e8e2d9)!important;border-radius:999px!important;color:var(--texto,#1c1917)!important;font-weight:700!important;box-shadow:none!important}'
+    + 'header .bv-topnav .bv-cnt{display:none!important}'
     + 'header .bv-topnav a.ativo,header .bv-topnav a[aria-current=page]{background:var(--marca,#b45309)!important;background-image:none!important;border-color:transparent!important;color:#fff!important}'
     + 'body .luxe-hero{padding:22px 16px 8px!important}'
     + 'body .luxe-title{font-size:26px!important;line-height:1.25!important;letter-spacing:-.01em!important;margin-bottom:8px!important}'
@@ -260,6 +265,26 @@
     }
   }
 
+
+  /* tema claro/escuro (o botão do header não tinha handler nestas páginas) */
+  (function tema() {
+    var btn = document.getElementById('btn-tema');
+    if (!btn) return;
+    function ler() {
+      var c = document.cookie.match(/(?:^|;\s*)pt_tema=(claro|escuro)/);
+      return c ? c[1] : (document.documentElement.getAttribute('data-tema') || 'claro');
+    }
+    function aplicar(t) {
+      document.documentElement.setAttribute('data-tema', t);
+      document.cookie = 'pt_tema=' + t + '; path=/; max-age=31536000';
+      btn.textContent = t === 'escuro' ? '☀️' : '🌙';
+      btn.title = t === 'escuro' ? 'Ativar tema claro' : 'Ativar tema escuro';
+    }
+    aplicar(ler());
+    btn.addEventListener('click', function () {
+      aplicar(document.documentElement.getAttribute('data-tema') === 'escuro' ? 'claro' : 'escuro');
+    });
+  })();
 
   /* botão de alerta em cada oferta: leva ao formulário já com data e preço-alvo */
   function ligarAlertas() {
@@ -544,8 +569,8 @@
   var MENU = [
     { t: '✈️ Passagens Aéreas', href: '#busca', busca: true },
     { t: '🏠 Início', href: 'index.html' },
-    { t: '🏨 Hospedagens (43)', href: 'hospedagens.html' },
-    { t: '🎟️ Atrações & Ingressos (32)', href: 'atracoes.html' },
+    { t: '🏨 Hospedagens <i class="bv-cnt">(43)</i>', href: 'hospedagens.html' },
+    { t: '🎟️ Atrações & Ingressos <i class="bv-cnt">(32)</i>', href: 'atracoes.html' },
     { t: '🍽️ Gastronomia & Experiências', href: 'gastronomia.html' },
     { t: '🚗 Aluguel de Carros', href: 'index.html#secaoCarros' }
   ];
