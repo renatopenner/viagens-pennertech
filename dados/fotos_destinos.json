@@ -2,10 +2,10 @@
  "Buenos Aires": {
   "ok": true,
   "arquivo": "img/dest/buenos-aires.jpg",
-  "pagina": "Buenos Aires",
-  "idioma": "pt",
+  "pagina": "File:Avenida 9 de Julio - Obelisco - Buenos Aires.jpg",
+  "idioma": "commons",
   "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Puerto_Madero%2C_Buenos_Aires_%2840689219792%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
-  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "credito": "Wikimedia Commons",
   "baixado_em": "2026-11-29T12:47"
  },
  "Miami": {
@@ -2895,5 +2895,152 @@
   "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Urubici.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
   "credito": "Wikimedia Commons / Wikipédia (pt)",
   "baixado_em": "2026-11-29T12:52"
+ },
+ "Amsterdã": {
+  "arquivo": "img/dest/amsterda.jpg",
+  "pagina": "File:Amsterdam Canal Night View Dancing Houses 2026.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Barcelona": {
+  "arquivo": "img/dest/barcelona.jpg",
+  "pagina": "File:Barcelona - La Sagrada Família - Nativity Façade - Legendary Rendering of Amazement at Jesus' Teaching as Youngster - Jesus as Carpenter's Apprentice in Nazareth.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Bogotá": {
+  "arquivo": "img/dest/bogota.jpg",
+  "pagina": "File:Monserrate y centro de Bogota.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Cancún": {
+  "arquivo": "img/dest/cancun.jpg",
+  "pagina": "File:Aerial cancun beach - Luftbild (20045211881).jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Cusco": {
+  "arquivo": "img/dest/cusco.jpg",
+  "pagina": "File:Catedral, Plaza de Armas, Cusco, Perú, 2015-07-31, DD 57.JPG",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Dubai": {
+  "arquivo": "img/dest/dubai.jpg",
+  "pagina": "File:Burj Dubai skyline (4220501733).jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Dublin": {
+  "arquivo": "img/dest/dublin.jpg",
+  "pagina": "File:Dublin - Ha'penny Bridge - 110725.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Frankfurt": {
+  "arquivo": "img/dest/frankfurt.jpg",
+  "pagina": "File:Blick vom Kaiserdom über Frankfurt zur Skyline.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Istambul": {
+  "arquivo": "img/dest/istambul.jpg",
+  "pagina": "File:Istanbul, Türkiye , Suleymaniye Mosque ( Ank Kumar, Infosys Limited ) 01.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Lima": {
+  "arquivo": "img/dest/lima.jpg",
+  "pagina": "File:(CCC No. 25. 1927) - La Plaza de Armas de Lima Hace 126 Años.png",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Londres": {
+  "arquivo": "img/dest/londres.jpg",
+  "pagina": "File:HMS Belfast and Tower Bridge before sunrise.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Madri": {
+  "arquivo": "img/dest/madri.jpg",
+  "pagina": "File:Gran Via - Madrid - 52108703031.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Milão": {
+  "arquivo": "img/dest/milao.jpg",
+  "pagina": "File:Duomo di Milano (Milan Cathedral).jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Montevidéu": {
+  "arquivo": "img/dest/montevideu.jpg",
+  "pagina": "File:Rambla - beach - Strand - Montevideo - Uruguay (34470771543).jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Nova York": {
+  "arquivo": "img/dest/nova-york.jpg",
+  "pagina": "File:Brooklyn Bridge and the Lower Manhattan skyline from Pebble Beach, New York.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Porto": {
+  "arquivo": "img/dest/porto.jpg",
+  "pagina": "File:Cais da Ribeira in Porto (1).jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Punta Cana": {
+  "arquivo": "img/dest/punta-cana.jpg",
+  "pagina": "File:2023 - Playa Bavaro Punta Cana - 01.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Tóquio": {
+  "arquivo": "img/dest/toquio.jpg",
+  "pagina": "File:Shibuya Crossing, Aerial.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Veneza": {
+  "arquivo": "img/dest/veneza.jpg",
+  "pagina": "File:Campo Erbaria Fabbriche Vecchie di Rialto Venezia.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Zurique": {
+  "arquivo": "img/dest/zurique.jpg",
+  "pagina": "File:Grossmunster Zurich (Ank Kumar, Infosys) 01.jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
+ },
+ "Santiago": {
+  "arquivo": "img/dest/santiago.jpg",
+  "pagina": "File:2017 Santiago de Chile - Cerro de Santa Lucía - Vista Panorámica hacia el oriente (Gran Torre de Santiago).jpg",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "commons"
  }
 }
