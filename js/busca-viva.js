@@ -237,6 +237,26 @@
   }
   function brlCurto(v) { return v ? 'R$ ' + String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : ''; }
 
+  function semAc(s) {
+    return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+  }
+  /* o coletor guarda a rota pelo aeroporto (BEL-GRU); a busca traz a cidade (SAO).
+     então tenta o código exato e cai para o nome do destino. */
+  function acharRota(rotas, oi, di, nomeDest) {
+    if (!oi) return null;
+    var exata = rotas[oi + '-' + di];
+    if (exata && exata.ofertas && exata.ofertas.length) return exata;
+    var alvo = semAc(nomeDest), achou = null;
+    for (var k in rotas) {
+      var r = rotas[k];
+      if (!r || r.o !== oi || !r.ofertas || !r.ofertas.length) continue;
+      if (r.d === di || semAc(r.nome) === alvo) {
+        if (!achou || r.ofertas.length > achou.ofertas.length) achou = r;
+      }
+    }
+    return achou || exata || null;
+  }
+
   function precoPorDia(ofertas) {
     var mapa = {};
     for (var i = 0; i < ofertas.length; i++) {
@@ -250,7 +270,7 @@
     var oi = iata(origem), di = iata(destino);
     var chave = oi + '-' + di;
     carregarPrecos(function (rotas) {
-      var rota = rotas[chave] || null;
+      var rota = acharRota(rotas, oi, di, cidade(destino));
       var alvo = document.querySelector('#bvPassagens .ptv-datas');
       var velho = document.getElementById('bvCalendario');
       if (velho) velho.parentNode.removeChild(velho);
@@ -268,7 +288,7 @@
       var meses = [];
       for (var k in mapa) { var m = mmKey(k); if (meses.indexOf(m) === -1) meses.push(m); }
       meses.sort();
-      CAL_ESTADO.meses = meses; CAL_ESTADO.mapa = mapa; CAL_ESTADO.rota = chave;
+      CAL_ESTADO.meses = meses; CAL_ESTADO.mapa = mapa; CAL_ESTADO.rota = (rota.o && rota.d) ? rota.o + '-' + rota.d : chave;
       CAL_ESTADO.idd = idaAtual || (meses.length ? meses[0] + '-01' : '');
       if (!CAL_ESTADO.mes || meses.indexOf(CAL_ESTADO.mes) === -1) {
         var mm = mmKey(idaAtual || '');
