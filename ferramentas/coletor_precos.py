@@ -219,6 +219,16 @@ def atualizado_recente(rota, horas=VALIDADE_HORAS):
 
 def salvar(dados):
     os.makedirs(os.path.dirname(SAIDA), exist_ok=True)
+    # backup: evita perder o histórico se uma execução começar de um arquivo vazio/corrompido
+    try:
+        if os.path.exists(SAIDA):
+            antigo = json.load(open(SAIDA, encoding="utf-8"))
+            novos_preco = sum(1 for v in dados.get("rotas", {}).values() if v.get("menor"))
+            velhos_preco = sum(1 for v in antigo.get("rotas", {}).values() if v.get("menor"))
+            if velhos_preco >= novos_preco:
+                json.dump(antigo, open(SAIDA + ".bak", "w", encoding="utf-8"), ensure_ascii=False)
+    except Exception:
+        pass
     tmp = SAIDA + ".tmp"
     json.dump(dados, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.replace(tmp, SAIDA)
@@ -241,12 +251,22 @@ def main():
     print("origens=%s  destinos=%d  meses=%s" % (origens, len(destinos), ",".join(meses)), flush=True)
 
     dados = {"gerado_em": None, "rotas": {}}
-    if os.path.exists(SAIDA):
+    copia = SAIDA + ".bak"
+    melhor = None
+    for fonte in (SAIDA, copia):
+        if not os.path.exists(fonte):
+            continue
         try:
-            dados = json.load(open(SAIDA, encoding="utf-8"))
-            dados.setdefault("rotas", {})
+            cand = json.load(open(fonte, encoding="utf-8"))
+            if len(cand.get("rotas") or {}) > len(dados.get("rotas") or {}):
+                melhor = cand
         except Exception:
-            pass
+            continue
+    if melhor:
+        dados = melhor
+        dados.setdefault("rotas", {})
+        if dados["rotas"]:
+            print("base: %d rotas ja registradas" % len(dados["rotas"]), flush=True)
 
     novas_pendentes = []
     for orig in origens:
