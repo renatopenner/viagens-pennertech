@@ -304,7 +304,7 @@
       '<button type="submit">Criar alerta</button></div>' +
       '<div class="ptv-alerta-msg" role="status"></div></form>';
 
-    html += '<div style="margin-top:18px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--texto-sub,#5b7286)">Complete a viagem</div>';
+    html += '<div class="ptv-mais-tit" style="margin-top:18px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--texto-sub,#5b7286)">Complete a viagem</div>';
     html += blocoServicos(destNome, ida, volta);
     html += '<div class="ptv-nota">O PennerTech Viagens recebe comissão dos parceiros quando você reserva por estes links, ' +
       'sem custo extra para você. Não emitimos passagens: a compra é concluída no site do parceiro.</div>';
