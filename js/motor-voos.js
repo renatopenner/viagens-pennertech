@@ -1,237 +1,359 @@
-/**
- * PennerTech Motor de Busca de Passagens (Frontend)
- * Conecta o painel #painelVoos ao Cloudflare Worker (https://api.pennertech.com.br/voos/buscar)
- * com alternância em 1 clique para o Modelo Clássico (v21) e fallback automático.
- */
+/* ============================================================
+   PennerTech Viagens — motor de busca (modelo v23, "consultor")
+   ------------------------------------------------------------
+   O que mudou em relação ao v22:
+   - Não exibe preço de fonte diferente do botão que ele abre.
+     Toda tarifa mostrada tem o link da MESMA oferta (Aviasales).
+   - Sem chamada de API no navegador: lê dados/precos.json (coletado
+     pelo sistema próprio) e monta os links comissionados na hora.
+   - Hotéis, ingressos, eSIM e seguro passam a ser o segundo bloco,
+     porque é onde está a maior comissão.
+   - Evento GA4 "clique_afiliado" em todo botão, para medir receita.
+   - Modo "clássico" continua disponível no toggle (rollback na mão).
+   ============================================================ */
 (function () {
-  var API_BASE = 'https://api.pennertech.com.br';
-  var STORAGE_KEY = 'pennertech_modo_motor_voos'; // 'motor' | 'classico'
+  'use strict';
 
-  function getModoAtual() {
-    try {
-      return localStorage.getItem(STORAGE_KEY) || 'motor';
-    } catch (e) {
-      return 'motor';
-    }
+  var STORAGE_KEY = 'pennertech_modo_motor_voos'; // 'guiado' | 'classico'
+  var AFF = {
+    awin: '3169987',
+    tripMid: '119147',
+    esimMid: '131908',
+    seguroMid: '120992',
+    marker: '812990',
+    pAviasales: '4114',
+    pBooking: '4115',
+    pViator: '3249'
+  };
+
+  var PRECOS = null;          // { rotas: { "BEL-FCO": {...} } }
+  var PUBLICADAS = null;      // { rotas: [ {o,d,arquivo,menor,...} ] }
+  var carregando = false;
+
+  // ---------- utilidades ----------
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
   }
-
-  function setModoAtual(modo) {
-    try {
-      localStorage.setItem(STORAGE_KEY, modo);
-    } catch (e) {}
-    atualizarToggleUI();
+  function brl(v) {
+    if (!v && v !== 0) return '—';
+    return 'R$ ' + Number(v).toLocaleString('pt-BR');
   }
-
-  function formatarBRL(valor) {
-    try {
-      return Number(valor).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
-    } catch (e) {
-      return 'R$ ' + valor;
-    }
-  }
-
-  function formatarDuracao(min) {
-    if (!min || min <= 0) return '';
-    var h = Math.floor(min / 60);
-    var m = min % 60;
-    return h + 'h' + (m < 10 ? '0' : '') + m;
-  }
-
-  function formatarDataBR(iso) {
+  function dataBR(iso) {
     if (!iso || iso.length < 10) return '';
-    return iso.slice(8, 10) + '/' + iso.slice(5, 7) + '/' + iso.slice(0, 4);
+    return iso.slice(8, 10) + '/' + iso.slice(5, 7);
+  }
+  function ymd(d) {
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
+  function maisDias(n) {
+    var d = new Date();
+    d.setDate(d.getDate() + n);
+    return d;
   }
 
+  // ---------- links de afiliado (espelho de ferramentas/afiliados.py) ----------
+  function enc(u) { return encodeURIComponent(u); }
+
+  function linkTrip(o, d, ida, volta) {
+    var alvo = 'https://br.trip.com/flights/showfarefirst?dcity=' + o.toLowerCase() +
+      '&acity=' + d.toLowerCase() + '&ddate=' + ida +
+      (volta ? '&rdate=' + volta + '&triptype=rt' : '&triptype=ow') + '&class=y&quantity=1';
+    return 'https://www.awin1.com/cread.php?awinmid=' + AFF.tripMid + '&awinaffid=' + AFF.awin + '&ued=' + enc(alvo);
+  }
+  function linkAviasalesRota(o, d, ida, volta) {
+    var di = ida.slice(8, 10) + ida.slice(5, 7);
+    var alvo = volta
+      ? 'https://br.aviasales.com/search/' + o + di + d + volta.slice(8, 10) + volta.slice(5, 7) + '1'
+      : 'https://br.aviasales.com/search/' + o + di + d + '1';
+    return 'https://tp.media/r?marker=' + AFF.marker + '&p=' + AFF.pAviasales + '&u=' + enc(alvo);
+  }
+  function linkTarifa(linkAviasales) {
+    return 'https://tp.media/r?marker=' + AFF.marker + '&p=' + AFF.pAviasales + '&u=' + enc(linkAviasales);
+  }
+  function linkHotel(nome, checkin, checkout) {
+    var alvo = 'https://www.booking.com/searchresults.pt-br.html?ss=' + enc(nome) +
+      (checkin ? '&checkin=' + checkin : '') + (checkout ? '&checkout=' + checkout : '') +
+      '&group_adults=2&no_rooms=1&group_children=0&label=pennertech-voos';
+    return 'https://tp.media/r?marker=' + AFF.marker + '&p=' + AFF.pBooking + '&u=' + enc(alvo);
+  }
+  function linkAtracoes(nome) {
+    return 'https://tp.media/r?marker=' + AFF.marker + '&p=' + AFF.pViator +
+      '&u=' + enc('https://www.viator.com/searchProducts?text=' + nome);
+  }
+  function linkEsim() {
+    return 'https://www.awin1.com/cread.php?awinmid=' + AFF.esimMid + '&awinaffid=' + AFF.awin +
+      '&ued=' + enc('https://esimprime.com/europe');
+  }
+  function linkSeguro() {
+    return 'https://www.awin1.com/cread.php?awinmid=' + AFF.seguroMid + '&awinaffid=' + AFF.awin +
+      '&ued=' + enc('https://www.melhorseguro.com.br/');
+  }
+
+  // ---------- rastreamento ----------
+  function trilha(parceiro, rota, extra) {
+    try {
+      var dados = { parceiro: parceiro, rota: rota || '', origem_pagina: 'painel_voos' };
+      if (extra) for (var k in extra) dados[k] = extra[k];
+      if (window.gtag) window.gtag('event', 'clique_afiliado', dados);
+      else if (window.dataLayer) window.dataLayer.push({ event: 'clique_afiliado', dados: dados });
+    } catch (e) { /* silencioso: nunca quebrar o clique */ }
+  }
+
+  // ---------- dados ----------
+  function carregarDados(cb) {
+    if (PRECOS || carregando) { cb && cb(); return; }
+    carregando = true;
+    var pend = 2;
+    function fim() { pend--; if (pend <= 0) { carregando = false; cb && cb(); } }
+    fetch('dados/precos.json?v=20261129_v23')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { PRECOS = j || { rotas: {} }; })
+      .catch(function () { PRECOS = { rotas: {} }; })
+      .then(fim);
+    fetch('dados/rotas_publicadas.json?v=20261129_v23')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { PUBLICADAS = j || { rotas: [] }; })
+      .catch(function () { PUBLICADAS = { rotas: [] }; })
+      .then(fim);
+  }
+
+  function rotaDe(o, d) {
+    if (!PRECOS || !PRECOS.rotas) return null;
+    return PRECOS.rotas[o + '-' + d] || null;
+  }
+  function paginaDe(o, d) {
+    if (!PUBLICADAS || !PUBLICADAS.rotas) return null;
+    for (var i = 0; i < PUBLICADAS.rotas.length; i++) {
+      var p = PUBLICADAS.rotas[i];
+      if (p.o === o && p.d === d) return p;
+    }
+    return null;
+  }
+
+  // ---------- modo ----------
+  function getModo() {
+    try { return localStorage.getItem(STORAGE_KEY) === 'classico' ? 'classico' : 'guiado'; }
+    catch (e) { return 'guiado'; }
+  }
+  function setModo(m) { try { localStorage.setItem(STORAGE_KEY, m); } catch (e) {} }
+
+  // ---------- UI ----------
   function injetarEstilos() {
-    if (document.getElementById('pennertech-motor-voos-css')) return;
+    if (document.getElementById('ptv-css-v23')) return;
     var st = document.createElement('style');
-    st.id = 'pennertech-motor-voos-css';
+    st.id = 'ptv-css-v23';
     st.textContent = [
-      '.ptv-toggle-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:0 0 14px;padding:10px 14px;background:rgba(2,132,199,0.06);border:1px solid rgba(2,132,199,0.2);border-radius:12px}',
-      '.ptv-toggle-info{font-size:13px;color:var(--texto,#1e293b);font-weight:600}',
-      '.ptv-toggle-btns{display:flex;gap:6px}',
-      '.ptv-tbtn{border:1px solid rgba(2,132,199,0.35);background:#fff;color:#0369a1;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;cursor:pointer;transition:.15s}',
-      '.ptv-tbtn.ativo{background:#0284c7;color:#fff;border-color:#0284c7}',
-      '.ptv-res-wrap{margin-top:16px}',
-      '.ptv-loading{padding:24px;text-align:center;color:var(--texto-sub,#475569);font-size:14px;background:var(--card,#fff);border:1px dashed rgba(2,132,199,0.35);border-radius:16px}',
-      '.ptv-res-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px}',
-      '.ptv-res-head h4{margin:0;font-size:17px;color:var(--texto,#0f172a)}',
-      '.ptv-badge-fonte{font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.12);color:#047857}',
-      '.ptv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}',
-      '.ptv-card{background:var(--card,#fff);border:1px solid var(--card-borda,#e2e8f0);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 18px rgba(15,23,42,0.05)}',
-      '.ptv-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}',
-      '.ptv-cia{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--texto,#0f172a)}',
-      '.ptv-cia img{height:22px;max-width:72px;object-fit:contain}',
-      '.ptv-preco{font-size:20px;font-weight:800;color:#0284c7;white-space:nowrap}',
-      '.ptv-meta{font-size:12px;color:var(--texto-sub,#475569);display:flex;flex-wrap:wrap;gap:8px}',
-      '.ptv-pill{background:rgba(15,23,42,0.06);padding:3px 8px;border-radius:999px;font-weight:600}',
-      '.ptv-pill-exata{background:rgba(16,185,129,0.12);color:#047857}',
-      '.ptv-cta{display:block;text-align:center;background:linear-gradient(135deg,#0284c7,#0369a1);color:#fff!important;text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px}',
-      '.ptv-cta:hover{filter:brightness(1.06)}',
-      '.ptv-outros{display:flex;flex-wrap:wrap;gap:8px;font-size:11px;color:var(--texto-sub,#64748b)}',
-      '.ptv-outros a{color:#0369a1;text-decoration:underline;font-weight:600}',
-      '.ptv-aviso{padding:14px 16px;border-radius:14px;background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.3);color:#92400e;font-size:13px;line-height:1.45}',
-    ].join('\n');
+      '#ptvBoxV23{margin:18px 0 4px;font-family:inherit}',
+      '.ptv-barra{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}',
+      '.ptv-barra span{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--texto-sub,#5b7286);font-weight:700}',
+      '.ptv-botao-modo{cursor:pointer;border:1px solid var(--card-borda,#e5ebf2);background:var(--card,#fff);color:var(--texto-sub,#5b7286);font-size:.78rem;font-weight:700;padding:7px 12px;border-radius:999px;transition:.15s}',
+      '.ptv-botao-modo:hover{border-color:var(--acento,#0284c7);color:var(--acento,#0284c7)}',
+      '.ptv-botao-modo.ativo{background:var(--chip-on-fundo,#e0f2fe);color:var(--chip-on-texto,#075985);border-color:var(--chip-on-borda,#7dd3fc)}',
+      '.ptv-card{background:var(--card,#fff);border:1px solid var(--card-borda,#e5ebf2);border-radius:16px;padding:20px;box-shadow:var(--sombra,0 1px 2px rgba(15,23,42,.04))}',
+      '.ptv-rota{font-size:1.16rem;font-weight:800;color:var(--texto,#0f172a);letter-spacing:-.02em}',
+      '.ptv-datas{font-size:.86rem;color:var(--texto-sub,#5b7286);margin-top:2px}',
+      '.ptv-obs{font-size:.74rem;color:var(--texto-sub,#5b7286);margin-top:10px}',
+      '.ptv-mini{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:14px 0 4px}',
+      '.ptv-mini b{font-size:1.9rem;font-weight:800;color:var(--verde,#15803d);letter-spacing:-.03em;line-height:1}',
+      '.ptv-mini em{font-style:normal;font-size:.84rem;color:var(--texto-corpo,#475569)}',
+      '.ptv-acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}',
+      '.ptv-a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:11px;font-weight:700;font-size:.9rem;text-decoration:none;border:1px solid transparent}',
+      '.ptv-a-prim{background:var(--btn,#0369a1);color:var(--btn-texto,#fff)}',
+      '.ptv-a-prim:hover{background:var(--btn-hover,#075985)}',
+      '.ptv-a-sec{border-color:var(--ghost-borda,#cbd5e1);color:var(--texto,#0f172a);background:transparent}',
+      '.ptv-a-sec:hover{border-color:var(--acento,#0284c7);color:var(--acento,#0284c7)}',
+      '.ptv-tab{width:100%;border-collapse:collapse;font-size:.86rem;margin-top:10px}',
+      '.ptv-tab td{padding:7px 6px;border-top:1px solid var(--card-borda,#e5ebf2);color:var(--texto-corpo,#475569)}',
+      '.ptv-tab tr:first-child td{border-top:0}',
+      '.ptv-tab a{color:var(--acento,#0284c7);font-weight:700;text-decoration:none;white-space:nowrap}',
+      '.ptv-tab .p{font-weight:800;color:var(--verde,#15803d);white-space:nowrap}',
+      '.ptv-servicos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:10px}',
+      '.ptv-serv{display:block;text-decoration:none;background:var(--bg2,#eef3f8);border:1px solid var(--card-borda,#e5ebf2);border-radius:12px;padding:12px 14px}',
+      '.ptv-serv:hover{border-color:var(--acento,#0284c7)}',
+      '.ptv-serv b{display:block;color:var(--texto,#0f172a);font-size:.88rem;margin-bottom:2px}',
+      '.ptv-serv span{color:var(--texto-sub,#5b7286);font-size:.76rem}',
+      '.ptv-nota{font-size:.76rem;color:var(--texto-sub,#5b7286);line-height:1.55;margin-top:14px;border-top:1px solid var(--card-borda,#e5ebf2);padding-top:10px}',
+      '.ptv-link-rota{display:inline-block;margin-top:10px;font-size:.82rem;font-weight:700;color:var(--acento,#0284c7);text-decoration:none}',
+      '.rotas-home-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:10px;margin-top:12px}',
+      '.rotas-home-item{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg2,#eef3f8);border:1px solid var(--card-borda,#e5ebf2);border-radius:12px;padding:11px 14px;text-decoration:none}',
+      '.rotas-home-item:hover{border-color:var(--acento,#0284c7)}',
+      '.rotas-home-item b{color:var(--texto,#0f172a);font-size:.86rem;font-weight:600}',
+      '.rotas-home-item em{font-style:normal;color:var(--verde,#15803d);font-weight:800;font-size:.84rem;white-space:nowrap}'
+    ].join('');
     document.head.appendChild(st);
   }
 
-  function garantirContainer() {
-    var box = document.getElementById('boxOpcoesVoos');
-    if (!box) return null;
-
-    if (!document.getElementById('ptvToggleBar')) {
-      var bar = document.createElement('div');
-      bar.id = 'ptvToggleBar';
-      bar.className = 'ptv-toggle-bar';
-      bar.innerHTML =
-        '<div class="ptv-toggle-info">⚡ Modo de Busca de Passagens:</div>' +
-        '<div class="ptv-toggle-btns">' +
-        '  <button type="button" id="ptvBtnMotor" class="ptv-tbtn">🔍 Motor na Página (Menor Preço)</button>' +
-        '  <button type="button" id="ptvBtnClassico" class="ptv-tbtn">🔗 Modelo Antigo (Abrir Direto)</button>' +
-        '</div>';
-      box.insertBefore(bar, box.firstChild);
-
-      document.getElementById('ptvBtnMotor').addEventListener('click', function () {
-        setModoAtual('motor');
-      });
-      document.getElementById('ptvBtnClassico').addEventListener('click', function () {
-        setModoAtual('classico');
-        var res = document.getElementById('ptvResultadosVoos');
-        if (res) res.innerHTML = '';
-      });
-      atualizarToggleUI();
+  function container() {
+    var host = document.getElementById('boxOpcoesVoos');
+    var velho = document.getElementById('ptvBoxV23');
+    if (velho) return velho;
+    var box = document.createElement('div');
+    box.id = 'ptvBoxV23';
+    box.innerHTML = '<div class="ptv-barra"><span>Modo de busca</span>' +
+      '<button type="button" class="ptv-botao-modo" id="ptvBtnGuiado">Tarifas registradas + parceiros</button>' +
+      '<button type="button" class="ptv-botao-modo" id="ptvBtnClassico">Abrir parceiro direto</button></div>' +
+      '<div id="ptvResultadosV23"></div>';
+    if (host && host.parentNode) host.parentNode.insertBefore(box, host);
+    else {
+      var alvo = document.getElementById('busca') || document.body;
+      alvo.appendChild(box);
     }
-
-    var resBox = document.getElementById('ptvResultadosVoos');
-    if (!resBox) {
-      resBox = document.createElement('div');
-      resBox.id = 'ptvResultadosVoos';
-      resBox.className = 'ptv-res-wrap';
-      box.appendChild(resBox);
-    }
-    return resBox;
-  }
-
-  function atualizarToggleUI() {
-    var m = getModoAtual();
-    var bM = document.getElementById('ptvBtnMotor');
-    var bC = document.getElementById('ptvBtnClassico');
-    if (bM) bM.classList.toggle('ativo', m === 'motor');
-    if (bC) bC.classList.toggle('ativo', m === 'classico');
-  }
-
-  function renderOfertas(resBox, dados, fallbackLinks) {
-    if (!dados || !dados.ok || !Array.isArray(dados.ofertas) || !dados.ofertas.length) {
-      resBox.innerHTML =
-        '<div class="ptv-aviso">' +
-        '<strong>Nenhuma tarifa em cache para essa combinação exata no momento.</strong><br>' +
-        'Use os 3 comparadores oficiais acima (Trip.com, Booking Voos ou Aviasales) — os links já foram preenchidos com a sua rota e datas.' +
-        '</div>';
-      return;
-    }
-
-    var fontesAtivas = [];
-    if (dados.fontes && dados.fontes.google_flights && dados.fontes.google_flights.n > 0) fontesAtivas.push('Google Flights');
-    if (dados.fontes && dados.fontes.travelpayouts && dados.fontes.travelpayouts.n > 0) fontesAtivas.push('Aviasales/Travelpayouts');
-
-    var html = '<div class="ptv-res-head">';
-    html += '<h4>✈️ ' + dados.ofertas.length + ' ofertas encontradas (' + dados.consulta.orig + ' → ' + dados.consulta.dest + ') a partir de ' + formatarBRL(dados.menor_preco) + '</h4>';
-    html += '<span class="ptv-badge-fonte">Fontes: ' + (fontesAtivas.join(' + ') || 'Parceiros Oficiais') + (dados.cache ? ' · cache' : '') + '</span>';
-    html += '</div><div class="ptv-grid">';
-
-    dados.ofertas.forEach(function (o) {
-      var escTexto = o.escalas === 0 ? 'Voo direto' : (o.escalas === 1 ? '1 escala' : (o.escalas ? o.escalas + ' escalas' : 'Consultar escalas'));
-      var dur = formatarDuracao(o.duracao_min);
-      var datasTxt = formatarDataBR(o.data_ida) + (o.data_volta ? ' → ' + formatarDataBR(o.data_volta) : ' (só ida)');
-      var principal = (o.links && o.links[0]) || { rotulo: 'Trip.com', url: fallbackLinks.urlTrip };
-      var outros = (o.links || []).slice(1);
-
-      html += '<div class="ptv-card">';
-      html += '  <div class="ptv-card-top">';
-      html += '    <div class="ptv-cia">' + (o.logo ? '<img src="' + o.logo + '" alt="' + o.companhia + '" loading="lazy">' : '✈️') + '<span>' + o.companhia + (o.voo ? ' <small style="font-weight:500;color:#64748b">(' + o.voo + ')</small>' : '') + '</span></div>';
-      html += '    <div class="ptv-preco">' + formatarBRL(o.preco) + '</div>';
-      html += '  </div>';
-      html += '  <div class="ptv-meta">';
-      html += '    <span class="ptv-pill ' + (o.data_exata ? 'ptv-pill-exata' : '') + '">📅 ' + datasTxt + '</span>';
-      html += '    <span class="ptv-pill">🛫 ' + (o.orig_aeroporto || o.orig) + ' → ' + (o.dest_aeroporto || o.dest) + '</span>';
-      html += '    <span class="ptv-pill">' + escTexto + (dur ? ' · ' + dur : '') + '</span>';
-      html += '  </div>';
-      html += '  <a class="ptv-cta" href="' + principal.url + '" target="_blank" rel="noopener sponsored">Comprar pelo menor preço no ' + principal.rotulo + ' →</a>';
-      if (outros.length) {
-        html += '  <div class="ptv-outros">Comparar também em: ' + outros.map(function (l) {
-          return '<a href="' + l.url + '" target="_blank" rel="noopener sponsored">' + l.rotulo + '</a>';
-        }).join(' · ') + '</div>';
-      }
-      html += '</div>';
+    document.getElementById('ptvBtnGuiado').addEventListener('click', function () {
+      setModo('guiado'); atualizarModos();
     });
+    document.getElementById('ptvBtnClassico').addEventListener('click', function () {
+      setModo('classico'); atualizarModos();
+    });
+    atualizarModos();
+    return box;
+  }
 
+  function atualizarModos() {
+    var m = getModo();
+    var a = document.getElementById('ptvBtnGuiado');
+    var b = document.getElementById('ptvBtnClassico');
+    if (a) a.className = 'ptv-botao-modo' + (m === 'guiado' ? ' ativo' : '');
+    if (b) b.className = 'ptv-botao-modo' + (m === 'classico' ? ' ativo' : '');
+  }
+
+  function blocoServicos(nomeDestino, ida, volta) {
+    return '<div class="ptv-servicos">' +
+      '<a class="ptv-serv" href="' + linkHotel(nomeDestino, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="booking">' +
+      '<b>🏨 Hotéis em ' + esc(nomeDestino) + '</b><span>Booking.com · diárias comparadas</span></a>' +
+      '<a class="ptv-serv" href="' + linkAtracoes(nomeDestino) + '" target="_blank" rel="noopener sponsored" data-parceiro="viator">' +
+      '<b>🎟️ Passeios e ingressos</b><span>Viator · ' + esc(nomeDestino) + '</span></a>' +
+      '<a class="ptv-serv" href="' + linkEsim() + '" target="_blank" rel="noopener sponsored" data-parceiro="esim">' +
+      '<b>📱 Chip eSIM</b><span>Internet no destino</span></a>' +
+      '<a class="ptv-serv" href="' + linkSeguro() + '" target="_blank" rel="noopener sponsored" data-parceiro="seguro">' +
+      '<b>🛡️ Seguro viagem</b><span>Cotação em 2 minutos</span></a>' +
+      '</div>';
+  }
+
+  function renderBusca(orig, dest, destNome, ida, volta) {
+    var alvo = document.getElementById('ptvResultadosV23');
+    if (!alvo) return;
+    var rota = rotaDe(orig, dest);
+    var pagina = paginaDe(orig, dest);
+    var titulo = esc(orig) + ' → ' + esc(destNome) + ' (' + esc(dest) + ')';
+    var datas = dataBR(ida) + (volta ? ' → ' + dataBR(volta) : ' · só ida');
+    var html = '<div class="ptv-card"><div class="ptv-rota">' + titulo + '</div>' +
+      '<div class="ptv-datas">' + datas + ' · 1 passageiro · econômica</div>';
+
+    if (rota && rota.ofertas && rota.ofertas.length) {
+      var melhores = rota.ofertas.filter(function (x) { return x.preco; }).slice(0, 4);
+      var m0 = melhores[0];
+      html += '<div class="ptv-mini"><b>' + brl(m0.preco) + '</b>' +
+        '<em>menor tarifa registrada · ' + dataBR(m0.ida) + (m0.volta ? ' → ' + dataBR(m0.volta) : '') +
+        ' · ' + esc(m0.cia || '') + (m0.escalas === 0 ? ' · direto' : ' · ' + m0.escalas + ' escala(s)') + '</em></div>';
+      html += '<div class="ptv-acoes">' +
+        '<a class="ptv-a ptv-a-prim" href="' + linkTarifa(m0.link) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Ver esta tarifa no Aviasales →</a>' +
+        '<a class="ptv-a ptv-a-sec" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Mesmas datas na Trip.com</a>' +
+        '</div>';
+      html += '<table class="ptv-tab">';
+      melhores.forEach(function (o) {
+        html += '<tr><td>' + dataBR(o.ida) + (o.volta ? ' → ' + dataBR(o.volta) : ' <em style="font-style:normal;font-size:.72rem;color:var(--texto-sub)">(só ida)</em>') + '</td>' +
+          '<td>' + esc(o.cia || '') + '</td>' +
+          '<td>' + (o.escalas === 0 ? 'direto' : o.escalas + ' escala(s)') + '</td>' +
+          '<td class="p">' + brl(o.preco) + '</td>' +
+          '<td><a href="' + linkTarifa(o.link) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">ver</a></td></tr>';
+      });
+      html += '</table>';
+      if (pagina) {
+        html += '<a class="ptv-link-rota" href="rotas/' + esc(pagina.arquivo) + '">Ver a página completa desta rota (todas as datas) →</a>';
+      }
+      var at = rota.atualizado || '';
+      html += '<div class="ptv-obs">Tarifas registradas em ' + esc(at.slice(8, 10) + '/' + at.slice(5, 7)) +
+        '. Preço por pessoa, taxas incluídas; pode mudar até a compra — confirme no parceiro.</div>';
+    } else {
+      html += '<div class="ptv-obs" style="margin-top:12px">Ainda não registramos tarifas desta rota. ' +
+        'O preço atual está no site do parceiro, com estas mesmas datas já preenchidas:</div>' +
+        '<div class="ptv-acoes">' +
+        '<a class="ptv-a ptv-a-prim" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Ver preços na Trip.com →</a>' +
+        '<a class="ptv-a ptv-a-sec" href="' + linkAviasalesRota(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Comparar no Aviasales</a>' +
+        '</div>';
+    }
+
+    html += '<div style="margin-top:18px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--texto-sub,#5b7286)">Complete a viagem</div>';
+    html += blocoServicos(destNome, ida, volta);
+    html += '<div class="ptv-nota">O PennerTech Viagens recebe comissão dos parceiros quando você reserva por estes links, ' +
+      'sem custo extra para você. Não emitimos passagens: a compra é concluída no site do parceiro.</div>';
     html += '</div>';
-    resBox.innerHTML = html;
+    alvo.innerHTML = html;
+
+    var botoes = alvo.querySelectorAll('a[data-parceiro]');
+    for (var i = 0; i < botoes.length; i++) {
+      (function (a) {
+        a.addEventListener('click', function () {
+          trilha(a.getAttribute('data-parceiro'), orig + '-' + dest, { destino: destNome, ida: ida, volta: volta || '' });
+        });
+      })(botoes[i]);
+    }
+  }
+
+  function renderRotasHome() {
+    var box = document.getElementById('secRotasHome');
+    var grid = document.getElementById('rotasHomeGrid');
+    if (!box || !grid || !PUBLICADAS || !PUBLICADAS.rotas || !PUBLICADAS.rotas.length) return;
+    var top = PUBLICADAS.rotas.slice().sort(function (a, b) { return a.menor - b.menor; }).slice(0, 8);
+    grid.innerHTML = top.map(function (p) {
+      return '<a class="rotas-home-item" href="rotas/' + esc(p.arquivo) + '"><b>' +
+        esc(p.nome_o) + ' → ' + esc(p.nome_d) + '</b><em>' + brl(p.menor) + '</em></a>';
+    }).join('');
+    box.style.display = 'block';
   }
 
   function inicializar() {
     injetarEstilos();
-    garantirContainer();
-
-    // Envolve executarBuscaVoosMundial preservando o modelo clássico intacto
-    var originalExecutar = window.executarBuscaVoosMundial;
-    if (typeof originalExecutar !== 'function') return;
+    container();
+    carregarDados(renderRotasHome);
 
     window.executarBuscaVoosMundial = function (origem, destino, dtIda, dtVolta) {
-      var resBox = garantirContainer();
+      var links = (typeof window.construirLinksVoos === 'function')
+        ? window.construirLinksVoos(origem, destino, dtIda, dtVolta) : null;
+      var orig = (links && links.origIATA) || 'SAO';
+      var dest = (links && links.destIATA) || '';
 
-      // Se o usuário escolheu o Modelo Antigo (1 clique), executa o fluxo original v21
-      if (getModoAtual() === 'classico' || typeof window.construirLinksVoos !== 'function') {
-        return originalExecutar(origem, destino, dtIda, dtVolta);
-      }
-
-      // Atualiza os 3 links diretos no box (sempre prontos)
-      var links = window.construirLinksVoos(origem, destino, dtIda, dtVolta);
       var lTrip = document.getElementById('linkVooTrip');
-      if (lTrip) lTrip.href = links.urlTrip;
-      var lBook = document.getElementById('linkVooBooking');
-      if (lBook) lBook.href = links.urlBookingFlights;
+      if (lTrip && links && links.urlTrip) lTrip.href = links.urlTrip;
       var lAvia = document.getElementById('linkVooAviasales');
-      if (lAvia) lAvia.href = links.urlAviasales;
+      if (lAvia && links && links.urlAviasales) lAvia.href = links.urlAviasales;
+      var lBook = document.getElementById('linkVooBooking');
+      var nomeDestino = (destino || '').split('(')[0].split(',')[0].trim();
+      if (lBook && dest) lBook.href = linkHotel(nomeDestino, dtIda, dtVolta);
 
-      // Renderiza o Hub 360° da página
-      if (typeof window.executarFiltroPorDestino === 'function') {
-        window.executarFiltroPorDestino(destino, dtIda, dtVolta, origem);
-      }
+      container();
 
-      if (!links.origIATA || !links.destIATA || links.origIATA === links.destIATA) {
-        // Destino sem IATA conhecido -> cai para o comportamento clássico
-        window.open(links.urlTrip, '_blank');
+      if (getModo() === 'classico') {
+        if (links && links.urlTrip) window.open(links.urlTrip, '_blank');
+        if (typeof window.executarFiltroPorDestino === 'function') {
+          window.executarFiltroPorDestino(destino, dtIda, dtVolta, origem);
+        }
         return;
       }
 
-      resBox.innerHTML = '<div class="ptv-loading">🔎 Buscando os voos mais baratos de <strong>' + links.origIATA + '</strong> para <strong>' + links.destIATA + '</strong> nos parceiros oficiais...</div>';
+      var ida = (dtIda || '').trim();
+      var volta = (dtVolta || '').trim();
+      if (!ida) {
+        ida = ymd(maisDias(45));
+        volta = volta || ymd(maisDias(52));
+        var vI = document.getElementById('dataIdaVoo'); if (vI) vI.value = ida;
+        var vV = document.getElementById('dataVoltaVoo'); if (vV) vV.value = volta;
+      }
 
-      var qs = 'orig=' + encodeURIComponent(links.origIATA) + '&dest=' + encodeURIComponent(links.destIATA);
-      if (dtIda) qs += '&ida=' + encodeURIComponent(dtIda);
-      if (dtVolta) qs += '&volta=' + encodeURIComponent(dtVolta);
+      if (PRECOS) renderBusca(orig, dest, nomeDestino, ida, volta);
+      carregarDados(function () { renderBusca(orig, dest, nomeDestino, ida, volta); });
 
-      var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
-      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 9000) : null;
+      var boxR = document.getElementById('ptvBoxV23');
+      if (boxR && boxR.scrollIntoView) {
+        try { boxR.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { boxR.scrollIntoView(); }
+      }
 
-      fetch(API_BASE + '/voos/buscar?' + qs, ctrl ? { signal: ctrl.signal } : {})
-        .then(function (r) {
-          if (timer) clearTimeout(timer);
-          if (!r.ok) throw new Error('HTTP ' + r.status);
-          return r.json();
-        })
-        .then(function (dados) {
-          renderOfertas(resBox, dados, links);
-        })
-        .catch(function () {
-          if (timer) clearTimeout(timer);
-          resBox.innerHTML =
-            '<div class="ptv-aviso">' +
-            '<strong>Motor de busca ao vivo ainda em ativação (ou indisponível agora).</strong><br>' +
-            'Os 3 comparadores acima (<strong>Trip.com</strong>, <strong>Booking Voos</strong> e <strong>Aviasales</strong>) já estão atualizados com a sua rota <strong>' + links.origIATA + ' → ' + links.destIATA + '</strong>. ' +
-            '<a href="' + links.urlTrip + '" target="_blank" rel="noopener sponsored" style="color:#0369a1;font-weight:700">Abrir voos na Trip.com agora →</a>' +
-            '</div>';
-        });
+      if (typeof window.executarFiltroPorDestino === 'function') {
+        window.executarFiltroPorDestino(destino, dtIda, dtVolta, origem);
+      }
+      trilha('busca', orig + '-' + dest, { destino: nomeDestino });
     };
   }
 

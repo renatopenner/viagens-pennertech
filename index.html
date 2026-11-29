@@ -1368,20 +1368,27 @@ input[type="date"]::-webkit-calendar-picker-indicator:hover {
       <!-- Painel de Comparadores Oficiais de Voos -->
       <div id="boxOpcoesVoos" class="res360-popup" style="margin-top:16px;background:var(--card);border:1px solid var(--card-borda);border-radius:18px;padding:20px 24px;box-shadow:0 12px 30px rgba(0,0,0,0.06)">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
-          <h4 style="font-family:'Newsreader',serif;font-size:18px;margin:0;color:var(--texto)">✈️ Comparador de Passagens Aéreas no Mundo Inteiro:</h4>
+          <h4 style="font-family:'Newsreader',serif;font-size:18px;margin:0;color:var(--texto)">✈️ Buscar Passagens — tarifas registradas e parceiros:</h4>
           <span style="font-size:12px;font-weight:700;color:var(--acento);background:rgba(var(--acento-rgb),0.1);padding:4px 10px;border-radius:999px">Parcerias Oficiais PennerTech</span>
         </div>
         <div class="res360-grid">
           <a id="linkVooTrip" href="https://www.awin1.com/cread.php?awinmid=119147&awinaffid=3169987&ued=https%3A%2F%2Fbr.trip.com%2Fflights%2F" target="_blank" rel="noopener sponsored" class="res360-item" style="border-left:4px solid #0086F6">
             <span>✈️</span> <div><b>Trip.com Passagens Aéreas</b><br><small style="color:var(--texto-sub)">Tarifas reduzidas mundiais (Awin Parceiro Oficial)</small></div>
           </a>
-          <a id="linkVooBooking" href="https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fflights%2Findex.pt-br.html%3Flabel%3Dpennertech-booking" target="_blank" rel="noopener sponsored" class="res360-item" style="border-left:4px solid #003580">
-            <span>🌍</span> <div><b>Booking.com Voos Globais</b><br><small style="color:var(--texto-sub)">Pesquisa em todas as cias com desconto Genius</small></div>
+          <a id="linkVooBooking" href="https://tp.media/r?marker=812990&p=4115&u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DRoma%26label%3Dpennertech-voos" target="_blank" rel="noopener sponsored" class="res360-item" style="border-left:4px solid #003580">
+            <span>🌍</span> <div><b>Hotéis no Booking.com</b><br><small style="color:var(--texto-sub)">Diárias no destino com as suas datas</small></div>
           </a>
           <a id="linkVooAviasales" href="https://tp.media/r?marker=812990&p=4114&u=https%3A%2F%2Fwww.aviasales.com%2F" target="_blank" rel="noopener sponsored" class="res360-item" style="border-left:4px solid #FF6D00">
-            <span>⚡</span> <div><b>Comparador Global Aviasales</b><br><small style="color:var(--texto-sub)">Varredura em tempo real em 700+ companhias aéreas</small></div>
+            <span>⚡</span> <div><b>Comparador Global Aviasales</b><br><small style="color:var(--texto-sub)">Compara 700+ cias — tarifa final confirmada no parceiro</small></div>
           </a>
         </div>
+      </div>
+
+      <!-- Rotas com tarifas registradas (modelo v23) -->
+      <div id="secRotasHome" style="display:none;margin-top:18px">
+        <h4 style="font-family:'Newsreader',serif;font-size:18px;margin:0 0 10px;color:var(--texto)">📉 Tarifas que o nosso sistema registrou</h4>
+        <div id="rotasHomeGrid" class="rotas-home-grid"></div>
+        <a href="rotas/index.html" style="display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--acento);text-decoration:none">Ver todas as rotas →</a>
       </div>
     </div>
 
@@ -2513,10 +2520,11 @@ input[type="date"]::-webkit-calendar-picker-indicator:hover {
       <p style="font-weight:700;color:var(--texto);margin-bottom:6px">PENNER TECH VIAGENS — CURADORIA INDEPENDENTE</p>
       <p>Canal parceiro oficial de divulgação de hospedagens, turismo e passagens aéreas (Booking.com & Aviasales).</p>
       <p>Todas as reservas e compras são concluídas diretamente nos ambientes criptografados dos parceiros oficiais.</p>
+      <p><strong>Divulgação de afiliado:</strong> recebemos comissão quando você reserva por um link do site (Awin/Trip.com, Travelpayouts/Aviasales, Booking.com, Viator), sempre sem custo adicional para você. Não emitimos passagens nem hospedagens: o preço e a disponibilidade são os do parceiro no momento da compra.</p>
     </div>
     <div>
       <p>© 2026 Renato Penner Soares. Todos os direitos reservados.</p>
-      <p><a href="https://loja.pennertech.com.br/" target="_blank" rel="noopener">loja.pennertech.com.br</a> · <a href="https://baixa.pennertech.com.br/" target="_blank" rel="noopener">baixa.pennertech.com.br</a> · <a href="https://baixatube.pennertech.com.br/" target="_blank" rel="noopener">baixatube.pennertech.com.br</a> · <a href="https://instagram.com/pennerrenato" target="_blank" rel="noopener">@pennerrenato</a></p>
+      <p><a href="rotas/index.html">Rotas e tarifas</a> · <a href="privacidade.html">Privacidade e afiliados</a> · <a href="https://loja.pennertech.com.br/" target="_blank" rel="noopener">loja.pennertech.com.br</a> · <a href="https://baixa.pennertech.com.br/" target="_blank" rel="noopener">baixa.pennertech.com.br</a> · <a href="https://baixatube.pennertech.com.br/" target="_blank" rel="noopener">baixatube.pennertech.com.br</a> · <a href="https://instagram.com/pennerrenato" target="_blank" rel="noopener">@pennerrenato</a></p>
     </div>
 </footer>
 
@@ -2684,8 +2692,13 @@ function construirLinksVoos(origemStr, destinoStr, dtIda, dtVolta) {
   }
   var urlAviasales = 'https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=4114&u=' + encodeURIComponent(rawAviasales);
 
-  // 3) Booking.com Voos Globais (Travelpayouts Oficial)
-  var rawBookingFlights = 'https://www.booking.com/flights/index.pt-br.html?label=pennertech-booking';
+  // 3) Booking.com HOSPEDAGENS (Travelpayouts Oficial)
+  // O link de voos do Booking não aceita rota/data por parâmetro, então este atalho
+  // passou a abrir a busca de hotéis do destino com as datas da viagem (modelo v23).
+  var nomeDestinoHotel = (destinoStr || '').split('(')[0].split(',')[0].trim();
+  var rawBookingFlights = 'https://www.booking.com/searchresults.pt-br.html?ss=' + encodeURIComponent(nomeDestinoHotel) +
+    '&checkin=' + ida + (volta ? '&checkout=' + volta : '') +
+    '&group_adults=2&no_rooms=1&group_children=0&label=pennertech-voos';
   var urlBookingFlights = 'https://tp.media/r?marker=' + TRAVELPAYOUTS_MARKER + '&p=' + TRAVELPAYOUTS_BOOKING_P + '&u=' + encodeURIComponent(rawBookingFlights);
 
   return {
@@ -2862,7 +2875,7 @@ function executarFiltroPorDestino(destino, cin, cout, orig) {
     htmlBanner += '    </div>';
     htmlBanner += '    <div class="hub360-actions-grid">';
     htmlBanner += '      <a href="' + urlVoosTrip + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao" style="background:linear-gradient(135deg,#0086F6,#0066cc);color:#fff;font-weight:700">✈️ Passagens (' + destNomeCurto + ') no Trip.com →</a>';
-    htmlBanner += '      <a href="' + urlVoos + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">✈️ Comparar Voos em 700+ Cias (Aviasales) →</a>';
+    htmlBanner += '      <a href="' + urlVoos + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">✈️ Ver passagens e tarifas registradas →</a>';
     htmlBanner += '      <a href="' + urlBooking + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao btn-booking-destaque">🏨 Hospedagens no Booking.com →</a>';
     htmlBanner += '      <a href="' + urlViator + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎟️ Passeios & Ingressos no Viator →</a>';
     htmlBanner += '      <a href="https://www.decolar.com/pacotes/" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎒 Pacotes Voo + Hotel →</a>';
@@ -2944,7 +2957,7 @@ function executarFiltroPorDestino(destino, cin, cout, orig) {
     htmlBanner += '        <span class="hub360-badge hub360-badge-price">⚡ Menor Tarifa Garantida</span>';
     htmlBanner += '      </div>';
     htmlBanner += '      <h3 class="hub360-title">Hub 360° PennerTech: ' + cidadeBase + '</h3>';
-    htmlBanner += '      <p class="hub360-desc">Pesquisa em tempo real de passagens aéreas com menor tarifa, hospedagens com desconto oficial no Booking e serviços para ' + cidadeBase + '.</p>';
+    htmlBanner += '      <p class="hub360-desc">Tarifas de voo registradas pelo nosso sistema, busca direta nos parceiros, hospedagens no Booking e serviços para ' + cidadeBase + '.</p>';
     htmlBanner += '    </div>';
     htmlBanner += '  </div>';
     htmlBanner += '  <div class="hub360-body">';
@@ -2954,7 +2967,7 @@ function executarFiltroPorDestino(destino, cin, cout, orig) {
     htmlBanner += '    </div>';
     htmlBanner += '    <div class="hub360-actions-grid">';
     htmlBanner += '      <a href="' + urlVoosTrip + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao" style="background:linear-gradient(135deg,#0086F6,#0066cc);color:#fff;font-weight:700">✈️ Passagens (' + cidadeBase + ') no Trip.com →</a>';
-    htmlBanner += '      <a href="' + urlVoos + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">✈️ Comparar Voos em 700+ Cias (Aviasales) →</a>';
+    htmlBanner += '      <a href="' + urlVoos + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">✈️ Ver passagens e tarifas registradas →</a>';
     htmlBanner += '      <a href="' + urlBooking + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao btn-booking-destaque">🏨 Hospedagens em ' + cidadeBase + ' no Booking →</a>';
     htmlBanner += '      <a href="' + urlViator + '" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎟️ Passeios & Ingressos no Viator →</a>';
     htmlBanner += '      <a href="https://www.decolar.com/pacotes/" target="_blank" rel="noopener sponsored" class="banner-btn-acao">🎒 Pacotes Voo + Hotel →</a>';
@@ -3200,6 +3213,7 @@ document.querySelectorAll('.chip-luxe').forEach(function(btn){
   setupAutocomplete('inputDestCat', 'sugestoesCat', 'inputDataCat', cidades);
 })();
 </script>
-<script src="js/motor-voos.js?v=20261129_v1"></script>
+<script src="js/motor-voos.js?v=20261129_v23"></script>
+<script src="js/consentimento.js?v=20261129_v23"></script>
 </body>
 </html>
