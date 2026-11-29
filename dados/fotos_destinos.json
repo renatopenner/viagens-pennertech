@@ -1,0 +1,2899 @@
+{
+ "Buenos Aires": {
+  "ok": true,
+  "arquivo": "img/dest/buenos-aires.jpg",
+  "pagina": "Buenos Aires",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Puerto_Madero%2C_Buenos_Aires_%2840689219792%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:47"
+ },
+ "Miami": {
+  "ok": true,
+  "arquivo": "img/dest/miami.jpg",
+  "pagina": "Miami",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Miami%2C_Florida%2C_Skyline_4.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:47"
+ },
+ "Orlando": {
+  "ok": true,
+  "arquivo": "img/dest/orlando.jpg",
+  "pagina": "Orlando",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/OrlandoSkyline.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:47"
+ },
+ "Lisboa": {
+  "ok": true,
+  "arquivo": "img/dest/lisboa.jpg",
+  "pagina": "Lisboa",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:47"
+ },
+ "Paris": {
+  "ok": true,
+  "arquivo": "img/dest/paris.jpg",
+  "pagina": "File:Paris, Notre Dame -- 2014 -- 1458-65.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Paris%2C_Notre_Dame_--_2014_--_1458-65.jpg/1920px-Paris%2C_Notre_Dame_--_2014_--_1458-65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Roma": {
+  "ok": true,
+  "arquivo": "img/dest/roma.jpg",
+  "pagina": "Roma",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Trevi-Brunnen_abends.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "São Paulo": {
+  "ok": true,
+  "arquivo": "img/dest/sao-paulo.jpg",
+  "pagina": "São Paulo",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Marginal_Pinheiros_e_Jockey_Club.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Campos do Jordão": {
+  "ok": true,
+  "arquivo": "img/dest/campos-do-jordao.jpg",
+  "pagina": "Estrada de Ferro Campos do Jordão",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Estrada_de_Ferro_Campos_do_Jord%C3%A3o%2C_em_Santo_Antonio_do_Pinhal.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Ubatuba": {
+  "ok": true,
+  "arquivo": "img/dest/ubatuba.jpg",
+  "pagina": "Ubatuba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/75/Praia_Grande_Ubatuba_04.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Ilhabela": {
+  "ok": true,
+  "arquivo": "img/dest/ilhabela.jpg",
+  "pagina": "Ilhabela",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Sunset_View_-_Ilhabela.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Santos": {
+  "ok": true,
+  "arquivo": "img/dest/santos.jpg",
+  "pagina": "Santos",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Ba%C3%ADa_de_Santos.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Guarujá": {
+  "ok": true,
+  "arquivo": "img/dest/guaruja.jpg",
+  "pagina": "Guarujá",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/ROGERIO_CASSIMIRO_morro_da_caixa_dagua_GUARUJA_SP_%2827787693658%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "São Sebastião": {
+  "ok": true,
+  "arquivo": "img/dest/sao-sebastiao.jpg",
+  "pagina": "São Sebastião (São Paulo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Praia_Camburi_-_S%C3%A3o_Sebasti%C3%A3o.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Brotas": {
+  "ok": true,
+  "arquivo": "img/dest/brotas.jpg",
+  "pagina": "Brotas (São Paulo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/61/Brotas.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Holambra": {
+  "ok": true,
+  "arquivo": "img/dest/holambra.jpg",
+  "pagina": "Holambra",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Montagem_Holambra.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Águas de Lindóia": {
+  "ok": true,
+  "arquivo": "img/dest/aguas-de-lindoia.jpg",
+  "pagina": "Águas de Lindóia",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%C3%81guas_de_Lind%C3%B3ia_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Cunha": {
+  "ok": true,
+  "arquivo": "img/dest/cunha.jpg",
+  "pagina": "File:Morros em Cunha, São Paulo 1.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Morros_em_Cunha%2C_S%C3%A3o_Paulo_1.jpg/1920px-Morros_em_Cunha%2C_S%C3%A3o_Paulo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Santo Antônio do Pinhal": {
+  "ok": true,
+  "arquivo": "img/dest/santo-antônio-do-pinhal.jpg",
+  "pagina": "Santo Antônio do Pinhal",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/52/Pra%C3%A7a_do_Artes%C3%A3o_-_Santo_Ant%C3%B4nio_do_Pinhal_-_SP.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Serra Negra": {
+  "ok": true,
+  "arquivo": "img/dest/serra-negra.jpg",
+  "pagina": "Serra Negra (São Paulo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cristo_Redentor_-_Serra_Negra%2C_SP_%2851490188044%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Atibaia": {
+  "ok": true,
+  "arquivo": "img/dest/atibaia.jpg",
+  "pagina": "Atibaia",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pedra_Grande_Atibaia_-_noite.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Socorro": {
+  "ok": true,
+  "arquivo": "img/dest/socorro.jpg",
+  "pagina": "Socorro (município)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Panoramicabibliotecadesocorro.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Olímpia": {
+  "ok": true,
+  "arquivo": "img/dest/olimpia.jpg",
+  "pagina": "Olímpia (São Paulo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ol%C3%ADmpia_do_Alto.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Campinas": {
+  "ok": true,
+  "arquivo": "img/dest/campinas.jpg",
+  "pagina": "Campinas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/250717_Fotos_Centro_de_Campinas_foto_Carlos_Bassan_004_%2836029962481%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Sorocaba": {
+  "ok": true,
+  "arquivo": "img/dest/sorocaba.jpg",
+  "pagina": "Sorocaba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Rio_Sorocaba_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Ribeirão Preto": {
+  "ok": true,
+  "arquivo": "img/dest/ribeirao-preto.jpg",
+  "pagina": "Ribeirão Preto",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Teatro_Pedro_II_-_Ribeir%C3%A3o_Preto_-_20260920071456.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "São José dos Campos": {
+  "ok": true,
+  "arquivo": "img/dest/sao-jose-dos-campos.jpg",
+  "pagina": "São José dos Campos",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/At_S%C3%A3o_Jos%C3%A9_dos_Campos_2018_006.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Bertioga": {
+  "ok": true,
+  "arquivo": "img/dest/bertioga.jpg",
+  "pagina": "Bertioga",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Vista_da_Riviera.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Caraguatatuba": {
+  "ok": true,
+  "arquivo": "img/dest/caraguatatuba.jpg",
+  "pagina": "Caraguatatuba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Caraguatatuba_panorama_%28cropped%29.jpeg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Maresias": {
+  "ok": true,
+  "arquivo": "img/dest/maresias.jpg",
+  "pagina": "Maresias",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mareseis%2C_Sao_Paulo%2C_Brazil_-_panoramio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Paranapiacaba": {
+  "ok": true,
+  "arquivo": "img/dest/paranapiacaba.jpg",
+  "pagina": "Paranapiacaba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Vis%C3%A3o_Panor%C3%A2mica_da_Cidade.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Joanópolis": {
+  "ok": true,
+  "arquivo": "img/dest/joanopolis.jpg",
+  "pagina": "Joanópolis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Igreja_matriz_de_Joan%C3%B3polis.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Rio de Janeiro": {
+  "ok": true,
+  "arquivo": "img/dest/rio-de-janeiro.jpg",
+  "pagina": "Rio de Janeiro",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Cidade_Maravilhosa.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Arraial do Cabo": {
+  "ok": true,
+  "arquivo": "img/dest/arraial-do-cabo.jpg",
+  "pagina": "Arraial do Cabo",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/59/Vista_Arraial_do_Cabo.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Armação dos Búzios": {
+  "ok": true,
+  "arquivo": "img/dest/armacao-dos-buzios.jpg",
+  "pagina": "Armação dos Búzios",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Buzios_11_2006_03.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Cabo Frio": {
+  "ok": true,
+  "arquivo": "img/dest/cabo-frio.jpg",
+  "pagina": "Cabo Frio",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Cabo_Frio_%28344068854%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Paraty": {
+  "ok": true,
+  "arquivo": "img/dest/paraty.jpg",
+  "pagina": "File:Centro Histórico de Paraty, RJ - 2023-11-11 - DSC07245.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Centro_Hist%C3%B3rico_de_Paraty%2C_RJ_-_2023-11-11_-_DSC07245.jpg/1920px-Centro_Hist%C3%B3rico_de_Paraty%2C_RJ_-_2023-11-11_-_DSC07245.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Petrópolis": {
+  "ok": true,
+  "arquivo": "img/dest/petropolis.jpg",
+  "pagina": "Petrópolis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pal%C3%A1cio_Quitandinha%2C_Petropolis.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Angra dos Reis": {
+  "ok": true,
+  "arquivo": "img/dest/angra-dos-reis.jpg",
+  "pagina": "File:Praça Marechal Rondon, Parque das Palmeiras, Angra dos Reis 01.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pra%C3%A7a_Marechal_Rondon%2C_Parque_das_Palmeiras%2C_Angra_dos_Reis_01.jpg/1920px-Pra%C3%A7a_Marechal_Rondon%2C_Parque_das_Palmeiras%2C_Angra_dos_Reis_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Ilha Grande": {
+  "ok": true,
+  "arquivo": "img/dest/ilha-grande.jpg",
+  "pagina": "File:Ilha Grande RJ Brasil.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ilha_Grande_RJ_Brasil.jpg/1920px-Ilha_Grande_RJ_Brasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Teresópolis": {
+  "ok": true,
+  "arquivo": "img/dest/teresopolis.jpg",
+  "pagina": "Teresópolis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Teres%C3%B3polis_vista_parcial_do_Centro.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Visconde de Mauá": {
+  "ok": true,
+  "arquivo": "img/dest/visconde-de-maua.jpg",
+  "pagina": "Visconde de Mauá (Resende)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/23/Visconde.de.Mau%C3%A1.RJ.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Penedo": {
+  "ok": true,
+  "arquivo": "img/dest/penedo.jpg",
+  "pagina": "Penedo (Alagoas)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Penedo_-_Alagoas.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Nova Friburgo": {
+  "ok": true,
+  "arquivo": "img/dest/nova-friburgo.jpg",
+  "pagina": "Nova Friburgo",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Vista_de_Nova_Friburgo_RJ_a_partir_do_telef%C3%A9rico_do_Suspiro.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Niterói": {
+  "ok": true,
+  "arquivo": "img/dest/niteroi.jpg",
+  "pagina": "Niterói",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Pra%C3%A7a_Popular_de_Niter%C3%B3i_by_Diego_Baravelli_03.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Saquarema": {
+  "ok": true,
+  "arquivo": "img/dest/saquarema.jpg",
+  "pagina": "Saquarema",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/SAQUAREMA_09.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Itatiaia": {
+  "ok": true,
+  "arquivo": "img/dest/itatiaia.jpg",
+  "pagina": "File:Parque Nacional do Itatiaia Alessandro Augusto Alves Pinto (05).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Parque_Nacional_do_Itatiaia_Alessandro_Augusto_Alves_Pinto_%2805%29.jpg/1920px-Parque_Nacional_do_Itatiaia_Alessandro_Augusto_Alves_Pinto_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Maricá": {
+  "ok": true,
+  "arquivo": "img/dest/marica.jpg",
+  "pagina": "File:Canal de Itaipuaçu (Maricá).JPG",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/LOCALIZA%C3%87%C3%83O_MARICA.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Rio das Ostras": {
+  "ok": true,
+  "arquivo": "img/dest/rio-das-ostras.jpg",
+  "pagina": "Rio das Ostras",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Foto_de_Rio_das_Ostras.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Vassouras": {
+  "ok": true,
+  "arquivo": "img/dest/vassouras.jpg",
+  "pagina": "Vassouras",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Centro_Hist%C3%B3rico_de_Vassouras_01.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Belo Horizonte": {
+  "ok": true,
+  "arquivo": "img/dest/belo-horizonte.jpg",
+  "pagina": "Belo Horizonte",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Praca_do_Papa%2C_Belo_Horizonte_%28cropped%292.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Ouro Preto": {
+  "ok": true,
+  "arquivo": "img/dest/ouro-preto.jpg",
+  "pagina": "Ouro Preto",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ouro_Preto%2C_Brazil%2C_2011_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Tiradentes": {
+  "ok": true,
+  "arquivo": "img/dest/tiradentes.jpg",
+  "pagina": "Tiradentes (Minas Gerais)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tiradentes_-_Minas_Gerais_-_Brasil._%2815463465202%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Capitólio": {
+  "ok": true,
+  "arquivo": "img/dest/capitolio.jpg",
+  "pagina": "Capitólio (Minas Gerais)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Escarpas_do_Lago_-_panoramio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Monte Verde": {
+  "ok": true,
+  "arquivo": "img/dest/monte-verde.jpg",
+  "pagina": "Monte Verde",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Neighborhood_in_Monte_Verde.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Diamantina": {
+  "ok": true,
+  "arquivo": "img/dest/diamantina.jpg",
+  "pagina": "Diamantina",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Centro_Hist%C3%B3rico_de_Diamantina_%28Amanhecer%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Poços de Caldas": {
+  "ok": true,
+  "arquivo": "img/dest/pocos-de-caldas.jpg",
+  "pagina": "Poços de Caldas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Po%C3%A7os_de_Caldas_%288342713496%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "São Thomé das Letras": {
+  "ok": true,
+  "arquivo": "img/dest/sao-thome-das-letras.jpg",
+  "pagina": "São Thomé das Letras",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Igreja_em_s%C3%A3o_Thom%C3%A9_das_Letras.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "São João del Rei": {
+  "ok": true,
+  "arquivo": "img/dest/sao-joao-del-rei.jpg",
+  "pagina": "São João del-Rei",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Centro_Hist%C3%B3rico_S%C3%A3o_Jo%C3%A3o_del-Rei-Thais_Andressa_-_2019-12-18.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Mariana": {
+  "ok": true,
+  "arquivo": "img/dest/mariana.jpg",
+  "pagina": "Mariana",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vista_de_Mariana_MG_a_partir_da_torre_da_Igreja_de_S%C3%A3o_Pedro_dos_Cl%C3%A9rigos.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Serra do Cipó": {
+  "ok": true,
+  "arquivo": "img/dest/serra-do-cipo.jpg",
+  "pagina": "Serra do Cipó (distrito)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/MG-010_em_Cardeal_Mota%2C_Santana_do_Riacho_MG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Lavras Novas": {
+  "ok": true,
+  "arquivo": "img/dest/lavras-novas.jpg",
+  "pagina": "Lavras Novas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Lavras-novas-church.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Caxambu": {
+  "ok": true,
+  "arquivo": "img/dest/caxambu.jpg",
+  "pagina": "Caxambu",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/31/CaxambuPanorama.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Vitória": {
+  "ok": true,
+  "arquivo": "img/dest/vitoria.jpg",
+  "pagina": "Vitória (Espírito Santo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/27/-2016-11-05_ao_13-_Vit%C3%B3ria_94_Romerito_Pontes_%2830875449812%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Vila Velha": {
+  "ok": true,
+  "arquivo": "img/dest/vila-velha.jpg",
+  "pagina": "Vila Velha",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Vila_Velha_ES_a_partir_do_Convento_da_Penha.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Guarapari": {
+  "ok": true,
+  "arquivo": "img/dest/guarapari.jpg",
+  "pagina": "Guarapari",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Praia_das_Castanheiras.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Domingos Martins": {
+  "ok": true,
+  "arquivo": "img/dest/domingos-martins.jpg",
+  "pagina": "Domingos Martins",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Domingos_Martins_%2850909100878%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Gramado": {
+  "ok": true,
+  "arquivo": "img/dest/gramado.jpg",
+  "pagina": "Gramado",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Panorama_of_Centro_de_Gramado_at_night_%2824884860720%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Canela": {
+  "ok": true,
+  "arquivo": "img/dest/canela.jpg",
+  "pagina": "Canela (Rio Grande do Sul)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Fachada_do_Mundo_a_Vapor.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Bento Gonçalves": {
+  "ok": true,
+  "arquivo": "img/dest/bento-goncalves.jpg",
+  "pagina": "Bento Gonçalves (Rio Grande do Sul)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Renato_Soares_Passeios_e_experiencias_nas_Viniculas_Bento_Goncalves_RS_%2840062059665%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Porto Alegre": {
+  "ok": true,
+  "arquivo": "img/dest/porto-alegre.jpg",
+  "pagina": "Porto Alegre",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/IBPA_17398_-_Vista_a%C3%A9rea_da_Orla_Moacyr_Scliar%2C_na_capital._O_-_2018-10-02_-_Luciano_Lanes-PMPA_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Torres": {
+  "ok": true,
+  "arquivo": "img/dest/torres.jpg",
+  "pagina": "Torres (Rio Grande do Sul)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Renato_Soares_Vista_%C3%A1rea_da_cidade_de_Torres_RS_%2840892828861%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Garibaldi": {
+  "ok": true,
+  "arquivo": "img/dest/garibaldi.jpg",
+  "pagina": "Garibaldi (Rio Grande do Sul)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Centro_hs.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Carlos Barbosa": {
+  "ok": true,
+  "arquivo": "img/dest/carlos-barbosa.jpg",
+  "pagina": "Carlos Barbosa",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Trem_do_Vinho.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Cambará do Sul": {
+  "ok": true,
+  "arquivo": "img/dest/cambara-do-sul.jpg",
+  "pagina": "Cambará do Sul",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Itaimb%C3%A9zinho_Canyon_2006.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Três Coroas": {
+  "ok": true,
+  "arquivo": "img/dest/três-coroas.jpg",
+  "pagina": "Três Coroas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Prefeitura_Tres_Coroas.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:48"
+ },
+ "Nova Petrópolis": {
+  "ok": true,
+  "arquivo": "img/dest/nova-petropolis.jpg",
+  "pagina": "Nova Petrópolis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Nova_Petropolis%2C_Rio_Grande_do_Sul%2C_Brazil..jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Caxias do Sul": {
+  "ok": true,
+  "arquivo": "img/dest/caxias-do-sul.jpg",
+  "pagina": "Caxias do Sul",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Casa_de_pedra.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Passo Fundo": {
+  "ok": true,
+  "arquivo": "img/dest/passo-fundo.jpg",
+  "pagina": "Passo Fundo",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/df/Parque_da_Gare.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Pelotas": {
+  "ok": true,
+  "arquivo": "img/dest/pelotas.jpg",
+  "pagina": "Pelotas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/92/PelotasCentro.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Santa Maria": {
+  "ok": true,
+  "arquivo": "img/dest/santa-maria.jpg",
+  "pagina": "Santa Maria (Rio Grande do Sul)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/19/Montagem_Santa_Maria.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "São Miguel das Missões": {
+  "ok": true,
+  "arquivo": "img/dest/sao-miguel-das-missões.jpg",
+  "pagina": "São Miguel das Missões",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ruinas_de_Sao_Miguel_das_Missoes.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Bagé": {
+  "ok": true,
+  "arquivo": "img/dest/bage.jpg",
+  "pagina": "Bagé",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Vista_dos_cerros_de_Bag%C3%A9_-_51245306778.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Florianópolis": {
+  "ok": true,
+  "arquivo": "img/dest/florianopolis.jpg",
+  "pagina": "Florianópolis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Morro_da_Cruz%2C_Florian%C3%B3polis_-_SC%2C_Brazil_-_panoramio_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Balneário Camboriú": {
+  "ok": true,
+  "arquivo": "img/dest/balneario-camboriu.jpg",
+  "pagina": "Balneário Camboriú",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/59/Balne%C3%A1rio_Cambori%C3%BA_from_Unipraias_Park_2023-04-02.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Penha": {
+  "ok": true,
+  "arquivo": "img/dest/penha.jpg",
+  "pagina": "Igreja de Nossa Senhora da Penha (Rio de Janeiro)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Igreja_da_Penha_by_Diego_Baravelli_III.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Bombinhas": {
+  "ok": true,
+  "arquivo": "img/dest/bombinhas.jpg",
+  "pagina": "Bombinhas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/ColagemBombinhas2.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Urubici": {
+  "ok": true,
+  "arquivo": "img/dest/urubici.jpg",
+  "pagina": "Urubici",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Urubici.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Blumenau": {
+  "ok": true,
+  "arquivo": "img/dest/blumenau.jpg",
+  "pagina": "Blumenau",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Foto_a%C3%A9rea_Blumenau.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Pomerode": {
+  "ok": true,
+  "arquivo": "img/dest/pomerode.jpg",
+  "pagina": "File:Pela estradas das casas Enxaimel também tem construções recentes. Pomerode -SC - Brasil (6612224687).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Montagem_Pomerode.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Garopaba": {
+  "ok": true,
+  "arquivo": "img/dest/garopaba.jpg",
+  "pagina": "Garopaba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/46/0_04192022IMG_024626487.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Imbituba": {
+  "ok": true,
+  "arquivo": "img/dest/imbituba.jpg",
+  "pagina": "Imbituba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Porto_de_imbituba.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Joinville": {
+  "ok": true,
+  "arquivo": "img/dest/joinville.jpg",
+  "pagina": "Joinville",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Downtown_Joinville.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "São Joaquim": {
+  "ok": true,
+  "arquivo": "img/dest/sao-joaquim.jpg",
+  "pagina": "São Joaquim (Santa Catarina)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/20/S%C3%A3o_Joaquim_SC_Brasil_-_Vista_do_Centro_-_panoramio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Laguna": {
+  "ok": true,
+  "arquivo": "img/dest/laguna.jpg",
+  "pagina": "Laguna (Santa Catarina)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Museu_Anita_Garibaldi-Building-Laguna.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Itapema": {
+  "ok": true,
+  "arquivo": "img/dest/itapema.jpg",
+  "pagina": "Itapema",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Itapemas_view_2017.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Guarda do Embaú": {
+  "ok": true,
+  "arquivo": "img/dest/guarda-do-embau.jpg",
+  "pagina": "Praia da Guarda do Embaú",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Guarda_do_embau.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Curitiba": {
+  "ok": true,
+  "arquivo": "img/dest/curitiba.jpg",
+  "pagina": "Curitiba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Tangu%C3%A1_Curitiba.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Foz do Iguaçu": {
+  "ok": true,
+  "arquivo": "img/dest/foz-do-iguacu.jpg",
+  "pagina": "Foz do Iguaçu",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Foz_do_Igua%C3%A7u_-_panoramio_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Morretes": {
+  "ok": true,
+  "arquivo": "img/dest/morretes.jpg",
+  "pagina": "Morretes",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Morretes%2C_Brazil.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Ilha do Mel": {
+  "ok": true,
+  "arquivo": "img/dest/ilha-do-mel.jpg",
+  "pagina": "File:Sunset at ilha do mel.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sunset_at_ilha_do_mel.jpg/1920px-Sunset_at_ilha_do_mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Londrina": {
+  "ok": true,
+  "arquivo": "img/dest/londrina.jpg",
+  "pagina": "Londrina",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Museu_Municipal_de_Londrina_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Maringá": {
+  "ok": true,
+  "arquivo": "img/dest/maringa.jpg",
+  "pagina": "Maringá",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Maring%C3%A1_City.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Ponta Grossa": {
+  "ok": true,
+  "arquivo": "img/dest/ponta-grossa.jpg",
+  "pagina": "Ponta Grossa",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Ponta_Grossa_2019_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Antonina": {
+  "ok": true,
+  "arquivo": "img/dest/antonina.jpg",
+  "pagina": "Antonina",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Antonina_%28by_sidney.gauss%29_-_panoramio_-_Sidney_Schmeiske_Men%E2%80%A6.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Paranaguá": {
+  "ok": true,
+  "arquivo": "img/dest/paranagua.jpg",
+  "pagina": "Paranaguá",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ilha_da_Cotinga.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Tibagi": {
+  "ok": true,
+  "arquivo": "img/dest/tibagi.jpg",
+  "pagina": "Tibagi",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Paran%C3%A1_Tibagi_15.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Salvador": {
+  "ok": true,
+  "arquivo": "img/dest/salvador.jpg",
+  "pagina": "Salvador",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Salvador_BA_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Porto Seguro": {
+  "ok": true,
+  "arquivo": "img/dest/porto-seguro.jpg",
+  "pagina": "Porto Seguro",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Porto_Seguro.1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Trancoso": {
+  "ok": true,
+  "arquivo": "img/dest/trancoso.jpg",
+  "pagina": "Trancoso (Porto Seguro)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Trancoso%2C_Porto_Seguro%2C_Bahia_Brazil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Arraial d'Ajuda": {
+  "ok": true,
+  "arquivo": "img/dest/arraial-dajuda.jpg",
+  "pagina": "Arraial d'Ajuda",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Arraial_D%27Ajuda_-_Porto_Seguro-BA_-_panoramio_%282%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Morro de São Paulo": {
+  "ok": true,
+  "arquivo": "img/dest/morro-de-sao-paulo.jpg",
+  "pagina": "Fortaleza do Morro de São Paulo",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/94/FarolMorroSaoPaulo.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Itacaré": {
+  "ok": true,
+  "arquivo": "img/dest/itacare.jpg",
+  "pagina": "Itacaré",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/df/MARCIO_FILHO_ITACARE_CIDADE_ITACARE_BAHIA_%2840933336562%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Ilhéus": {
+  "ok": true,
+  "arquivo": "img/dest/ilheus.jpg",
+  "pagina": "Ilhéus",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Centro_de_Ilh%C3%A9us.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Praia do Forte": {
+  "ok": true,
+  "arquivo": "img/dest/praia-do-forte.jpg",
+  "pagina": "Praia do Forte (Mata de São João)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Praia_do_Forte-BA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Lençóis": {
+  "ok": true,
+  "arquivo": "img/dest/lencois.jpg",
+  "pagina": "Lençóis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Centro_hist%C3%B3rico_de_Len%C3%A7%C3%B3is_por_Patricia_Laraia6.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Boipeba": {
+  "ok": true,
+  "arquivo": "img/dest/boipeba.jpg",
+  "pagina": "File:Área de Proteção Ambiental Tinharé Boipeba Rafael Cristo Watanabe 02.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%C3%81rea_de_Prote%C3%A7%C3%A3o_Ambiental_Tinhar%C3%A9_Boipeba_Rafael_Cristo_Watanabe_02.jpg/1920px-%C3%81rea_de_Prote%C3%A7%C3%A3o_Ambiental_Tinhar%C3%A9_Boipeba_Rafael_Cristo_Watanabe_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Barra Grande": {
+  "ok": true,
+  "arquivo": "img/dest/barra-grande.jpg",
+  "pagina": "File:San Carlos de la Barra Fort, Isla de San Carlos, Estado Zulia, Venezuela.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/San_Carlos_de_la_Barra_Fort%2C_Isla_de_San_Carlos%2C_Estado_Zulia%2C_Venezuela.jpg/1920px-San_Carlos_de_la_Barra_Fort%2C_Isla_de_San_Carlos%2C_Estado_Zulia%2C_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Caraíva": {
+  "ok": true,
+  "arquivo": "img/dest/caraiva.jpg",
+  "pagina": "Caraíva",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Vila_de_Cara%C3%ADva.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Mata de São João": {
+  "ok": true,
+  "arquivo": "img/dest/mata-de-sao-joao.jpg",
+  "pagina": "Praia do Forte (Mata de São João)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Praia_do_Forte-BA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Juazeiro": {
+  "ok": true,
+  "arquivo": "img/dest/juazeiro.jpg",
+  "pagina": "Juazeiro (Bahia)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Vista_da_orla_de_Juazeiro.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Vitória da Conquista": {
+  "ok": true,
+  "arquivo": "img/dest/vitoria-da-conquista.jpg",
+  "pagina": "Vitória da Conquista",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Arquidiocese_de_Vit%C3%B3ria_da_Conquista.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Porto de Galinhas": {
+  "ok": true,
+  "arquivo": "img/dest/porto-de-galinhas.jpg",
+  "pagina": "Porto de Galinhas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Porto_de_Galinhas-003.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Recife": {
+  "ok": true,
+  "arquivo": "img/dest/recife.jpg",
+  "pagina": "Recife",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Antonio_Vaz_island_-_Recife%2C_Pernambuco%2C_Brazil_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Fernando de Noronha": {
+  "ok": true,
+  "arquivo": "img/dest/fernando-de-noronha.jpg",
+  "pagina": "Fernando de Noronha",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/91/EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-%28recorte%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Olinda": {
+  "ok": true,
+  "arquivo": "img/dest/olinda.jpg",
+  "pagina": "File:Olinda Carnival - Olinda - Pernambuco, Brazil.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Olinda_Carnival_-_Olinda_-_Pernambuco%2C_Brazil.jpg/1920px-Olinda_Carnival_-_Olinda_-_Pernambuco%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Carneiros": {
+  "ok": true,
+  "arquivo": "img/dest/carneiros.jpg",
+  "pagina": "Praia dos Carneiros",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/87/%C3%81rea_de_Prote%C3%A7%C3%A3o_Ambiental_Costa_dos_Corais_%28Recifes_de_corais_na_praia_dos_carneiros%2C_Pernambuco%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Gravatá": {
+  "ok": true,
+  "arquivo": "img/dest/gravata.jpg",
+  "pagina": "Gravatal",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/P%C3%B3rtico_Entrada_Gravatal.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Caruaru": {
+  "ok": true,
+  "arquivo": "img/dest/caruaru.jpg",
+  "pagina": "Caruaru",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Caruaru-Alto-do-Moura.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Muro Alto": {
+  "ok": true,
+  "arquivo": "img/dest/muro-alto.jpg",
+  "pagina": "File:BRUNO LIMA PRAIA DE MURO ALTO IPOJUCA PE (39098829100).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/BRUNO_LIMA_PRAIA_DE_MURO_ALTO_IPOJUCA_PE_%2839098829100%29.jpg/1920px-BRUNO_LIMA_PRAIA_DE_MURO_ALTO_IPOJUCA_PE_%2839098829100%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Cabo de Santo Agostinho": {
+  "ok": true,
+  "arquivo": "img/dest/cabo-de-santo-agostinho.jpg",
+  "pagina": "Cabo de Santo Agostinho",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Montagem_Cabo_de_Santo_Agostinho.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Triunfo": {
+  "ok": true,
+  "arquivo": "img/dest/triunfo.jpg",
+  "pagina": "Triunfo (Pernambuco)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Vista_do_Cine_Teatro_Guarani.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Maragogi": {
+  "ok": true,
+  "arquivo": "img/dest/maragogi.jpg",
+  "pagina": "Maragogi",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/23/Maragogi.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Maceió": {
+  "ok": true,
+  "arquivo": "img/dest/maceio.jpg",
+  "pagina": "Maceió",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ponta_Verde_Lighthouse_landscape_-_Macei%C3%B3%2C_Brazil_%28edited%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "São Miguel dos Milagres": {
+  "ok": true,
+  "arquivo": "img/dest/sao-miguel-dos-milagres.jpg",
+  "pagina": "São Miguel dos Milagres",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Saomigueldosmilagres20.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Japaratinga": {
+  "ok": true,
+  "arquivo": "img/dest/japaratinga.jpg",
+  "pagina": "File:Mirante de Japaratinga - AL.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mirante_de_Japaratinga_-_AL.jpg/1920px-Mirante_de_Japaratinga_-_AL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Marechal Deodoro": {
+  "ok": true,
+  "arquivo": "img/dest/marechal-deodoro.jpg",
+  "pagina": "Marechal Deodoro (Alagoas)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Prefeitura_de_Marechal_Deodoro_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Piranhas": {
+  "ok": true,
+  "arquivo": "img/dest/piranhas.jpg",
+  "pagina": "File:Piranhas e o Rio São Francisco.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Piranhas.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Praia da Pipa": {
+  "ok": true,
+  "arquivo": "img/dest/praia-da-pipa.jpg",
+  "pagina": "File:Praia da Pipa - Rio Grande do Norte.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Praia_da_Pipa_-_Rio_Grande_do_Norte.jpg/1920px-Praia_da_Pipa_-_Rio_Grande_do_Norte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Natal": {
+  "ok": true,
+  "arquivo": "img/dest/natal.jpg",
+  "pagina": "Natal (Rio Grande do Norte)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Natal_aerial_view.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "São Miguel do Gostoso": {
+  "ok": true,
+  "arquivo": "img/dest/sao-miguel-do-gostoso.jpg",
+  "pagina": "São Miguel do Gostoso",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Praia_de_Tourinhos_%28S%C3%A3o_Miguel_do_Gostoso%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Genipabu": {
+  "ok": true,
+  "arquivo": "img/dest/genipabu.jpg",
+  "pagina": "Parque Turístico Ecológico Dunas de Genipabu",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/be/Genipabu_RN.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Maracajaú": {
+  "ok": true,
+  "arquivo": "img/dest/maracajau.jpg",
+  "pagina": "File:Central de Vendas (Maracajaú).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Central_de_Vendas_%28Maracaja%C3%BA%29.jpg/1920px-Central_de_Vendas_%28Maracaja%C3%BA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Galinhos": {
+  "ok": true,
+  "arquivo": "img/dest/galinhos.jpg",
+  "pagina": "File:Oyster bank, Galinhos, RN, Brazil.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Oyster_bank%2C_Galinhos%2C_RN%2C_Brazil.jpg/1920px-Oyster_bank%2C_Galinhos%2C_RN%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Fortaleza": {
+  "ok": true,
+  "arquivo": "img/dest/fortaleza.jpg",
+  "pagina": "Fortaleza",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Fortaleza%2C_Brazil_%284%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Jericoacoara": {
+  "ok": true,
+  "arquivo": "img/dest/jericoacoara.jpg",
+  "pagina": "Jijoca de Jericoacoara",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Jericoacoara_-_Duna_do_Por_do_Sol_-_PARQUE_NACIONAL_DE_JERICOACOARA_-_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:49"
+ },
+ "Cumbuco": {
+  "ok": true,
+  "arquivo": "img/dest/cumbuco.jpg",
+  "pagina": "Cumbuco",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cumbuco_Beach_House.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Canoa Quebrada": {
+  "ok": true,
+  "arquivo": "img/dest/canoa-quebrada.jpg",
+  "pagina": "Canoa Quebrada",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/CE_-_Canoa_Quebrada_-_Fal%C3%A9sia.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Aquiraz": {
+  "ok": true,
+  "arquivo": "img/dest/aquiraz.jpg",
+  "pagina": "Aquiraz",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/JADEQ_BARRANOVA_AQUIRAZ_CE_%2839160430090%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Morro Branco": {
+  "ok": true,
+  "arquivo": "img/dest/morro-branco.jpg",
+  "pagina": "Morro Branco (Palmeiras)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/df/Morro_Branco.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Guaramiranga": {
+  "ok": true,
+  "arquivo": "img/dest/guaramiranga.jpg",
+  "pagina": "Pico Alto (Guaramiranga)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Guaramiranga_Pico_Alto.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Flecheiras": {
+  "ok": true,
+  "arquivo": "img/dest/flecheiras.jpg",
+  "pagina": "File:Por do Sol na Praia de Flecheiras - Out. 2018.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Por_do_Sol_na_Praia_de_Flecheiras_-_Out._2018.jpg/1920px-Por_do_Sol_na_Praia_de_Flecheiras_-_Out._2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "João Pessoa": {
+  "ok": true,
+  "arquivo": "img/dest/joao-pessoa.jpg",
+  "pagina": "João Pessoa",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jo%C3%A3o_Pessoa%2C_capital_da_Para%C3%ADba%2C_Brasil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Cabedelo": {
+  "ok": true,
+  "arquivo": "img/dest/cabedelo.jpg",
+  "pagina": "Cabedelo",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pra%C3%A7a_Get%C3%BAlio_Vargas%2C_Cabedelo_%28PB%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Campina Grande": {
+  "ok": true,
+  "arquivo": "img/dest/campina-grande.jpg",
+  "pagina": "Campina Grande",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f2/A%C3%A7ude_Velho_Campina_Grande_PB_-_40175999034.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Conde": {
+  "ok": true,
+  "arquivo": "img/dest/conde.jpg",
+  "pagina": "Conde (Paraíba)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Coqueirinho_beach_Para%C3%ADba.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Aracaju": {
+  "ok": true,
+  "arquivo": "img/dest/aracaju.jpg",
+  "pagina": "Aracaju",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ponte_tobias_barreto2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Canindé de São Francisco": {
+  "ok": true,
+  "arquivo": "img/dest/caninde-de-sao-francisco.jpg",
+  "pagina": "Canindé de São Francisco",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Canind%C3%A9_de_S%C3%A3o_Francisco_-_State_of_Sergipe%2C_Brazil_-_panoramio_%285%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "São Cristóvão": {
+  "ok": true,
+  "arquivo": "img/dest/sao-cristovao.jpg",
+  "pagina": "Paróquia São Cristóvão (São Paulo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Par%C3%B3quia_S%C3%A3o_Crist%C3%B3v%C3%A3o%2C_Sao_Paulo_city%2C_Brazil_09011_37.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "São Luís": {
+  "ok": true,
+  "arquivo": "img/dest/sao-luis.jpg",
+  "pagina": "São Luís (Maranhão)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/80/S%C3%A3o_Lu%C3%ADs_A%C3%A9rea_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Barreirinhas": {
+  "ok": true,
+  "arquivo": "img/dest/barreirinhas.jpg",
+  "pagina": "Barreirinhas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Lencois_Maranhenses_3.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Atins": {
+  "ok": true,
+  "arquivo": "img/dest/atins.jpg",
+  "pagina": "File:Atins - Lençois Maranhenses.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Atins_-_Len%C3%A7ois_Maranhenses.jpg/1920px-Atins_-_Len%C3%A7ois_Maranhenses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Santo Amaro do Maranhão": {
+  "ok": true,
+  "arquivo": "img/dest/santo-amaro-do-maranhao.jpg",
+  "pagina": "Santo Amaro do Maranhão",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Wiki9_-_Santo_Amaro_do_Maranh%C3%A3o_-_O_Para%C3%ADso.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Teresina": {
+  "ok": true,
+  "arquivo": "img/dest/teresina.jpg",
+  "pagina": "Teresina",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ponte_Estaiada_-_Teresina.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Parnaíba": {
+  "ok": true,
+  "arquivo": "img/dest/parnaiba.jpg",
+  "pagina": "Parnaíba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Por_do_sol_na_Pedra_do_Sal%2C_Parnaiba.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Barra Grande do Piauí": {
+  "ok": true,
+  "arquivo": "img/dest/barra-grande-do-piaui.jpg",
+  "pagina": "File:PI Barra Grande - Piaui.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/PI_Barra_Grande_-_Piaui.jpg/1920px-PI_Barra_Grande_-_Piaui.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "São Raimundo Nonato": {
+  "ok": true,
+  "arquivo": "img/dest/sao-raimundo-nonato.jpg",
+  "pagina": "São Raimundo Nonato",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/81/Festa_do_Branco_de_S%C3%A3o_Raimundo_Nonato.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Caldas Novas": {
+  "ok": true,
+  "arquivo": "img/dest/caldas-novas.jpg",
+  "pagina": "Caldas Novas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/da/Cachoeiracaldas.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Rio Quente": {
+  "ok": true,
+  "arquivo": "img/dest/rio-quente.jpg",
+  "pagina": "Rio Quente",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hot_Park_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Pirenópolis": {
+  "ok": true,
+  "arquivo": "img/dest/pirenopolis.jpg",
+  "pagina": "Pirenópolis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cortejo_do_imperador_da_Festa_do_Divino_em_Piren%C3%B3polis.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Chapada dos Veadeiros": {
+  "ok": true,
+  "arquivo": "img/dest/chapada-dos-veadeiros.jpg",
+  "pagina": "File:Chapada dos Veadeiros 18.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Chapada_dos_Veadeiros_18.jpg/1920px-Chapada_dos_Veadeiros_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Goiânia": {
+  "ok": true,
+  "arquivo": "img/dest/goiânia.jpg",
+  "pagina": "Aparecida de Goiânia",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Rua_Dourados%2C_St._dos_Afonsos%2C_Aparecida_de_Goi%C3%A2nia%2C_dezembro_de_2023.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Bonito": {
+  "ok": true,
+  "arquivo": "img/dest/bonito.jpg",
+  "pagina": "Bonito (Mato Grosso do Sul)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Abismo_Anhumas%2C_Bonito%2C_MS.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Pantanal": {
+  "ok": true,
+  "arquivo": "img/dest/pantanal.jpg",
+  "pagina": "Arena Pantanal",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Arena_Pantanal.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Chapada dos Guimarães": {
+  "ok": true,
+  "arquivo": "img/dest/chapada-dos-guimaraes.jpg",
+  "pagina": "Chapada dos Guimarães (Mato Grosso)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Fl%C3%A1vio_Andr%C3%A9_Vista_a%C3%A9rea_da_cidade_Chapada_dos_Guimar%C3%A3es_MT_%2840952210912%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Nobres": {
+  "ok": true,
+  "arquivo": "img/dest/nobres.jpg",
+  "pagina": "File:Arco de Nobres, Nobres-MT.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Arco_de_Nobres%2C_Nobres-MT.jpg/1920px-Arco_de_Nobres%2C_Nobres-MT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Brasília": {
+  "ok": true,
+  "arquivo": "img/dest/brasilia.jpg",
+  "pagina": "Brasília",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Planalto_Central_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Belém": {
+  "ok": true,
+  "arquivo": "img/dest/belem.jpg",
+  "pagina": "Belém (Pará)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/91/L1010748-L1010765_copie_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Salinópolis": {
+  "ok": true,
+  "arquivo": "img/dest/salinopolis.jpg",
+  "pagina": "Salinópolis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/19/Igreja_Matriz_-_panoramio_-_Guilherme_J._Corr%C3%AAa.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Alter do Chão": {
+  "ok": true,
+  "arquivo": "img/dest/alter-do-chao.jpg",
+  "pagina": "Alter do Chão (Santarém)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Alter_do_Ch%C3%A3o_486a.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Ilha de Marajó": {
+  "ok": true,
+  "arquivo": "img/dest/ilha-de-marajo.jpg",
+  "pagina": "File:Ilha de Marajó, Brazil - Brasil, Pará (27216674159).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ilha_de_Maraj%C3%B3%2C_Brazil_-_Brasil%2C_Par%C3%A1_%2827216674159%29.jpg/1920px-Ilha_de_Maraj%C3%B3%2C_Brazil_-_Brasil%2C_Par%C3%A1_%2827216674159%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Manaus": {
+  "ok": true,
+  "arquivo": "img/dest/manaus.jpg",
+  "pagina": "Manaus",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Manaus_amazonas.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Presidente Figueiredo": {
+  "ok": true,
+  "arquivo": "img/dest/presidente-figueiredo.jpg",
+  "pagina": "Presidente Figueiredo",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/COMUNIDADES_DE_PRESIDENTE_FIGUEIREDO_%28JOAO_PAULO_MACHADO%29_%2855%29_%2846279259461%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Palmas": {
+  "ok": true,
+  "arquivo": "img/dest/palmas.jpg",
+  "pagina": "Palmas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Palmas_TO_-_40212596765.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Jalapão": {
+  "ok": true,
+  "arquivo": "img/dest/jalapao.jpg",
+  "pagina": "File:Pedra Furada - Jalapão (1) (53037638613).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Parque_Estadual_do_Jalap%C3%A3o_Jo%C3%A3o_Paulo_Marques_Dandretta_%2816%29_edited.jpg/1920px-Parque_Estadual_do_Jalap%C3%A3o_Jo%C3%A3o_Paulo_Marques_Dandretta_%2816%29_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Macapá": {
+  "ok": true,
+  "arquivo": "img/dest/macapa.jpg",
+  "pagina": "File:Fortaleza de São José, Macapá AP.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Fortaleza_de_S%C3%A3o_Jos%C3%A9%2C_Macap%C3%A1_AP.jpg/1920px-Fortaleza_de_S%C3%A3o_Jos%C3%A9%2C_Macap%C3%A1_AP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Boa Vista": {
+  "ok": true,
+  "arquivo": "img/dest/boa-vista.jpg",
+  "pagina": "Boa Vista (Roraima)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Centro_c%C3%ADvico_de_Boa_Vista%2C_RR_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Rio Branco": {
+  "ok": true,
+  "arquivo": "img/dest/rio-branco.jpg",
+  "pagina": "Rio Branco",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Cal%C3%A7ad%C3%A3o_da_Gameleira%2C_Rio_Branco_Acre_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Porto Velho": {
+  "ok": true,
+  "arquivo": "img/dest/porto-velho.jpg",
+  "pagina": "Porto Velho",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/SILVAJUNIOR_MUSEU_PALACIO_DA_MEMORIA_RONDONIENSE_PORTO_VELHO_RO_%2840036370975%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Bauru": {
+  "ok": true,
+  "arquivo": "img/dest/bauru.jpg",
+  "pagina": "Bauru",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Parque_Vit%C3%B3ria_R%C3%A9gia_%28Bauru%29_05.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Piracicaba": {
+  "ok": true,
+  "arquivo": "img/dest/piracicaba.jpg",
+  "pagina": "Piracicaba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/61/Engenho_Central_Piracicaba_SP_06.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Franca": {
+  "ok": true,
+  "arquivo": "img/dest/franca.jpg",
+  "pagina": "Franca",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Commons_franca_sp.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Botucatu": {
+  "ok": true,
+  "arquivo": "img/dest/botucatu.jpg",
+  "pagina": "Botucatu",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Cuesta_Botucatu_3.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Itu": {
+  "ok": true,
+  "arquivo": "img/dest/itu.jpg",
+  "pagina": "Itu",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/17/Vista_a%C3%A9rea_de_Itu_2021_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Itanhaém": {
+  "ok": true,
+  "arquivo": "img/dest/itanhaem.jpg",
+  "pagina": "Itanhaém",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/56/ROGERIO_CASSIMIRO-SP_Itanhaem_morro_do_paranambuco_%2840845866272%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Peruíbe": {
+  "ok": true,
+  "arquivo": "img/dest/peruibe.jpg",
+  "pagina": "Peruíbe",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Guara%C3%BA_-_Peru%C3%ADbe_-_SP_-_Brasil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Barretos": {
+  "ok": true,
+  "arquivo": "img/dest/barretos.jpg",
+  "pagina": "Barretos",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Vista_parcial_de_Barretos_SP.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Jundiaí": {
+  "ok": true,
+  "arquivo": "img/dest/jundiai.jpg",
+  "pagina": "Jundiaí",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Jundia%C3%AD2015.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Presidente Prudente": {
+  "ok": true,
+  "arquivo": "img/dest/presidente-prudente.jpg",
+  "pagina": "Presidente Prudente",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Presidente_Prudente_2.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Marília": {
+  "ok": true,
+  "arquivo": "img/dest/marilia.jpg",
+  "pagina": "Marília",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Casas_de_Madeira_Mar%C3%ADlia.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Araçatuba": {
+  "ok": true,
+  "arquivo": "img/dest/aracatuba.jpg",
+  "pagina": "Araçatuba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Viste_de_Ara%C3%A7atuba_com_FIMI_X8_SE_2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "São Carlos": {
+  "ok": true,
+  "arquivo": "img/dest/sao-carlos.jpg",
+  "pagina": "São Carlos (São Paulo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/54/At_S%C3%A3o_Carlos_2018_040.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Americana": {
+  "ok": true,
+  "arquivo": "img/dest/americana.jpg",
+  "pagina": "File:Red Brocket (Mazama americana).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Chuva_em_Americana_SP.jpg/1920px-Chuva_em_Americana_SP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Araraquara": {
+  "ok": true,
+  "arquivo": "img/dest/araraquara.jpg",
+  "pagina": "Araraquara",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Araraquara_on_July_2016_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Guaratinguetá": {
+  "ok": true,
+  "arquivo": "img/dest/guaratingueta.jpg",
+  "pagina": "Guaratinguetá",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Guaratingueta_-_vista_aerea.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Aparecida": {
+  "ok": true,
+  "arquivo": "img/dest/aparecida.jpg",
+  "pagina": "Nova Aparecida",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Vila_Padre_Anchieta%2C_Campinas_SP.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:50"
+ },
+ "Eldorado": {
+  "ok": true,
+  "arquivo": "img/dest/eldorado.jpg",
+  "pagina": "Shopping Eldorado",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Shopping_eldorado.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Iporanga": {
+  "ok": true,
+  "arquivo": "img/dest/iporanga.jpg",
+  "pagina": "File:Rio Betari.JPG",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mm1944_iporanga.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Cananéia": {
+  "ok": true,
+  "arquivo": "img/dest/cananeia.jpg",
+  "pagina": "Cananéia",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/76/PSX_20170624_104357.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Iguape": {
+  "ok": true,
+  "arquivo": "img/dest/iguape.jpg",
+  "pagina": "Iguape",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Iguape_-_Rua_das_Neves_%28popularmente_Rua_do_Funil%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Ilha Comprida": {
+  "ok": true,
+  "arquivo": "img/dest/ilha-comprida.jpg",
+  "pagina": "File:Área de Proteção Ambiental Ilha Comprida - Alvaro Menezes (2).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Boqueir%C3%A3o_Sul.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Mogi das Cruzes": {
+  "ok": true,
+  "arquivo": "img/dest/mogi-das-cruzes.jpg",
+  "pagina": "Mogi das Cruzes",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Vista_de_Mogi_das_Cruzes_a_partir_do_Pico_do_Urubu.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Indaiatuba": {
+  "ok": true,
+  "arquivo": "img/dest/indaiatuba.jpg",
+  "pagina": "Indaiatuba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Indaiatuba_-_SP_-_panoramio_%2826%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Barueri": {
+  "ok": true,
+  "arquivo": "img/dest/barueri.jpg",
+  "pagina": "File:WV banner West Sao Paulo Arena Barueri.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Barueri_%28CPTM%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Resende": {
+  "ok": true,
+  "arquivo": "img/dest/resende.jpg",
+  "pagina": "Resende (Rio de Janeiro)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/A_cidade_de_Resende_RJ%2C_aos_p%C3%A9s_da_Serra_da_Mantiqueira.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Mangaratiba": {
+  "ok": true,
+  "arquivo": "img/dest/mangaratiba.jpg",
+  "pagina": "File:Mangaratiba (RJ) - 2.tif",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c3/VISTA_PANOR%C3%82MICA_DE_MURIQUI2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Volta Redonda": {
+  "ok": true,
+  "arquivo": "img/dest/volta-redonda.jpg",
+  "pagina": "Volta Redonda",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Centro_de_Volta_Redonda.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Barra do Piraí": {
+  "ok": true,
+  "arquivo": "img/dest/barra-do-pirai.jpg",
+  "pagina": "Barra do Piraí",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Panor%C3%A2mica_da_regi%C3%A3o_central_de_Barra_do_Pira%C3%AD.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Valença": {
+  "ok": true,
+  "arquivo": "img/dest/valenca.jpg",
+  "pagina": "Valença (Rio de Janeiro)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/80/A%C3%A7ude_da_Conc%C3%B3rdia-_Vista.tif?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Conservatória": {
+  "ok": true,
+  "arquivo": "img/dest/conservatoria.jpg",
+  "pagina": "File:Túnel Que Chora.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Conservat%C3%B3ria_-_RJ_-_panoramio.jpg/1920px-Conservat%C3%B3ria_-_RJ_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Macaé": {
+  "ok": true,
+  "arquivo": "img/dest/macae.jpg",
+  "pagina": "Macaé",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ricardo_Haleck_-_Macae_021.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Sana": {
+  "ok": true,
+  "arquivo": "img/dest/sana.jpg",
+  "pagina": "Saná",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Old_sanaa.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Casimiro de Abreu": {
+  "ok": true,
+  "arquivo": "img/dest/casimiro-de-abreu.jpg",
+  "pagina": "Casimiro de Abreu (Rio de Janeiro)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/O_barco_e_a_igreja.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Guapimirim": {
+  "ok": true,
+  "arquivo": "img/dest/guapimirim.jpg",
+  "pagina": "Guapimirim",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Vista_do_Dedo_de_Deus_%281431%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Cachoeiras de Macacu": {
+  "ok": true,
+  "arquivo": "img/dest/cachoeiras-de-macacu.jpg",
+  "pagina": "Cachoeiras de Macacu",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Cachoeiras_de_Macacu.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Rio Bonito": {
+  "ok": true,
+  "arquivo": "img/dest/rio-bonito.jpg",
+  "pagina": "File:Rua Vereador Zely Miranda - Green valley Rio Bonito RJ.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rua_Vereador_Zely_Miranda_-_Green_valley_Rio_Bonito_RJ.jpg/1920px-Rua_Vereador_Zely_Miranda_-_Green_valley_Rio_Bonito_RJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Juiz de Fora": {
+  "ok": true,
+  "arquivo": "img/dest/juiz-de-fora.jpg",
+  "pagina": "Juiz de Fora",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/54/Juiz_de_Fora_Airport.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Uberlândia": {
+  "ok": true,
+  "arquivo": "img/dest/uberlândia.jpg",
+  "pagina": "Uberlândia",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/CentrosulUdi2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Uberaba": {
+  "ok": true,
+  "arquivo": "img/dest/uberaba.jpg",
+  "pagina": "Uberaba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/28/Skyline_de_Uberaba.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Governador Valadares": {
+  "ok": true,
+  "arquivo": "img/dest/governador-valadares.jpg",
+  "pagina": "Governador Valadares",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Rio_Doce_e_Governador_Valadares_MG.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Ipatinga": {
+  "ok": true,
+  "arquivo": "img/dest/ipatinga.jpg",
+  "pagina": "Ipatinga",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Vista_parcial_de_Ipatinga_MG_a_partir_do_Morro_do_C3.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Montes Claros": {
+  "ok": true,
+  "arquivo": "img/dest/montes-claros.jpg",
+  "pagina": "Montes Claros",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/MOCcity_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Pouso Alegre": {
+  "ok": true,
+  "arquivo": "img/dest/pouso-alegre.jpg",
+  "pagina": "Pouso Alegre",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Pouso_Alegre_%281%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Varginha": {
+  "ok": true,
+  "arquivo": "img/dest/varginha.jpg",
+  "pagina": "Varginha",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Varginha%2C_MG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Itajubá": {
+  "ok": true,
+  "arquivo": "img/dest/itajuba.jpg",
+  "pagina": "Itajubá",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cidade_de_Itajub%C3%A1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "São Lourenço": {
+  "ok": true,
+  "arquivo": "img/dest/sao-lourenco.jpg",
+  "pagina": "São Lourenço (Minas Gerais)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/S%C3%A3o.Louren%C3%A7o.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Baependi": {
+  "ok": true,
+  "arquivo": "img/dest/baependi.jpg",
+  "pagina": "Baependi",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Igreja_Matriz_%28s%C3%A9culo_XVIII%29_de_Baependi_-_MG_-_panoramio.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Conceição do Ibitipoca": {
+  "ok": true,
+  "arquivo": "img/dest/conceicao-do-ibitipoca.jpg",
+  "pagina": "Conceição do Ibitipoca",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Concei%C3%A7%C3%A3o_do_Ibitipoca_%285%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Santana dos Montes": {
+  "ok": true,
+  "arquivo": "img/dest/santana-dos-montes.jpg",
+  "pagina": "Santana dos Montes",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Praca_da_matriz_santana_dos_montes_mg.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Cordisburgo": {
+  "ok": true,
+  "arquivo": "img/dest/cordisburgo.jpg",
+  "pagina": "File:Igreja em Cordisburgo - panoramio.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Igreja_em_Cordisburgo_-_panoramio.jpg/1920px-Igreja_em_Cordisburgo_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Sete Lagoas": {
+  "ok": true,
+  "arquivo": "img/dest/sete-lagoas.jpg",
+  "pagina": "Sete Lagoas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sete_Lagoas_30.05.2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Caeté": {
+  "ok": true,
+  "arquivo": "img/dest/caete.jpg",
+  "pagina": "Caeté",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/db/VistaGeralCaete.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Sabará": {
+  "ok": true,
+  "arquivo": "img/dest/sabara.jpg",
+  "pagina": "Sabará",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/In%C3%ADcio_Centro_Hist%C3%B3rico_de_Sabar%C3%A1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Congonhas": {
+  "ok": true,
+  "arquivo": "img/dest/congonhas.jpg",
+  "pagina": "Congonhas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Igreja_Matriz_de_Nossa_Senhora_da_Concei%C3%A7%C3%A3o_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Barbacena": {
+  "ok": true,
+  "arquivo": "img/dest/barbacena.jpg",
+  "pagina": "Barbacena (Minas Gerais)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Pra%C3%A7a_dos_Andradas_com_igreja.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Anchieta": {
+  "ok": true,
+  "arquivo": "img/dest/anchieta.jpg",
+  "pagina": "Anchieta (Espírito Santo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Avenida_Carlos_Lindenberg_com_a_Praia_Central_%C3%A0_direita%2C_Anchieta_ES.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Iriri": {
+  "ok": true,
+  "arquivo": "img/dest/iriri.jpg",
+  "pagina": "File:Vista panorâmica do litoral de Iriri, Anchieta ES.JPG",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Vista_panor%C3%A2mica_do_litoral_de_Iriri%2C_Anchieta_ES.JPG/1920px-Vista_panor%C3%A2mica_do_litoral_de_Iriri%2C_Anchieta_ES.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Conceição da Barra": {
+  "ok": true,
+  "arquivo": "img/dest/conceicao-da-barra.jpg",
+  "pagina": "Conceição da Barra",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Concei%C3%A7%C3%A3o_da_Barra%2C_aerial_photo%2C_Linda_foto_%282%29_-_panoramio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Itaúnas": {
+  "ok": true,
+  "arquivo": "img/dest/itaunas.jpg",
+  "pagina": "Itaúnas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Praia_de_Itaunas.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Santa Teresa": {
+  "ok": true,
+  "arquivo": "img/dest/santa-teresa.jpg",
+  "pagina": "Santa Teresa (Espírito Santo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Santa_Teresa_-_ES-261.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Venda Nova do Imigrante": {
+  "ok": true,
+  "arquivo": "img/dest/venda-nova-do-imigrante.jpg",
+  "pagina": "Venda Nova do Imigrante",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/ArgeoneHerbst_MirantedaTV_VendaNova_ES_%2840155162514%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Linhares": {
+  "ok": true,
+  "arquivo": "img/dest/linhares.jpg",
+  "pagina": "Linhares (Espírito Santo)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/99/GustavoLouzada_Praca22agosto_Linhares_ES_%2825991327297%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Colatina": {
+  "ok": true,
+  "arquivo": "img/dest/colatina.jpg",
+  "pagina": "Colatina",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Vista_parcial_de_Colatina_ES.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Cachoeiro de Itapemirim": {
+  "ok": true,
+  "arquivo": "img/dest/cachoeiro-de-itapemirim.jpg",
+  "pagina": "Cachoeiro de Itapemirim",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Cachoeiro.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Erechim": {
+  "ok": true,
+  "arquivo": "img/dest/erechim.jpg",
+  "pagina": "Erechim",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Erechim_RS.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Novo Hamburgo": {
+  "ok": true,
+  "arquivo": "img/dest/novo-hamburgo.jpg",
+  "pagina": "Novo Hamburgo",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Vista_Novo_Hamburgo_%2849741986093%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Gramado Xavier": {
+  "ok": true,
+  "arquivo": "img/dest/gramado-xavier.jpg",
+  "pagina": "Serra Gaúcha (região)",
+  "idioma": "commons",
+  "credito": "Wikimedia Commons (foto regional)",
+  "baixado_em": "2026-11-29"
+ },
+ "Lages": {
+  "ok": true,
+  "arquivo": "img/dest/lages.jpg",
+  "pagina": "Lages",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Lages_-_SC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Chapecó": {
+  "ok": true,
+  "arquivo": "img/dest/chapeco.jpg",
+  "pagina": "Chapecó",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Chapeco01.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Criciúma": {
+  "ok": true,
+  "arquivo": "img/dest/criciuma.jpg",
+  "pagina": "Criciúma",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Parque_das_Na%C3%A7%C3%B5es_Crici%C3%BAma.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "São Bento do Sul": {
+  "ok": true,
+  "arquivo": "img/dest/sao-bento-do-sul.jpg",
+  "pagina": "São Bento do Sul",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/15/Sao_bento_055.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Treze Tílias": {
+  "ok": true,
+  "arquivo": "img/dest/treze-tilias.jpg",
+  "pagina": "Treze Tílias",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Igreja_de_Treze_T%C3%ADlias.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Piratuba": {
+  "ok": true,
+  "arquivo": "img/dest/piratuba.jpg",
+  "pagina": "Piratuba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Rua_18_de_novembro_piratuba_sc.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Guaratuba": {
+  "ok": true,
+  "arquivo": "img/dest/guaratuba.jpg",
+  "pagina": "Guaratuba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Renato_Soares_Praia_do_Cristo_Guaratuba_PR_9.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Matinhos": {
+  "ok": true,
+  "arquivo": "img/dest/matinhos.jpg",
+  "pagina": "Matinhos",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f0/DanielVianna_Praia_Brava_Matinhos_PR_%2826171398557%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Caiobá": {
+  "ok": true,
+  "arquivo": "img/dest/caioba.jpg",
+  "pagina": "File:Caioba pr - panoramio.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Caioba_pr_-_panoramio.jpg/1920px-Caioba_pr_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Guarapuava": {
+  "ok": true,
+  "arquivo": "img/dest/guarapuava.jpg",
+  "pagina": "Guarapuava",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Guarapuava_10.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Prudentópolis": {
+  "ok": true,
+  "arquivo": "img/dest/prudentopolis.jpg",
+  "pagina": "Prudentópolis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/PortalUcranianoPrudentopolisPR.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Cascavel": {
+  "ok": true,
+  "arquivo": "img/dest/cascavel.jpg",
+  "pagina": "Cascavel (Paraná)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Fotos_do_Centro_de_Cascavel.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Toledo": {
+  "ok": true,
+  "arquivo": "img/dest/toledo.jpg",
+  "pagina": "Toledo (Paraná)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Toledo_-_vista_a%C3%A9rea.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Umuarama": {
+  "ok": true,
+  "arquivo": "img/dest/umuarama.jpg",
+  "pagina": "Umuarama",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Cidade_de_Umuarama.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Campo Mourão": {
+  "ok": true,
+  "arquivo": "img/dest/campo-mourao.jpg",
+  "pagina": "Campo Mourão",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/49/Campo_mour%C3%A3o-pr.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Bragança & Ajuruteua": {
+  "ok": true,
+  "arquivo": "img/dest/braganca-ajuruteua.jpg",
+  "pagina": "File:A casa.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Centro_hist%C3%B3rico_de_Bragan%C3%A7a-01.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Ilha de Mosqueiro & Cotijuba": {
+  "ok": true,
+  "arquivo": "img/dest/mosqueiro-cotijuba-pa.jpg",
+  "pagina": "File:Caminhada Cotijuba 2025 (1).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Caminhada_Cotijuba_2025_%281%29.jpg/1920px-Caminhada_Cotijuba_2025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Santarém": {
+  "ok": true,
+  "arquivo": "img/dest/santarem-pa.jpg",
+  "pagina": "Santarém (Pará)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Santar%C3%A9m_montagem.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Marabá": {
+  "ok": true,
+  "arquivo": "img/dest/maraba.jpg",
+  "pagina": "File:Orla de Marabá e rio Tocantins.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Montagem_Marab%C3%A1_%282017%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Carajás / Parauapebas": {
+  "ok": true,
+  "arquivo": "img/dest/carajs-parauapebas-pa.jpg",
+  "pagina": "Serra dos Carajás",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/55/IsabeleCarajas2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Altamira": {
+  "ok": true,
+  "arquivo": "img/dest/altamira-pa.jpg",
+  "pagina": "Altamira",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Altamira_Par%C3%A1.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:51"
+ },
+ "Itaituba": {
+  "ok": true,
+  "arquivo": "img/dest/itaituba-pa.jpg",
+  "pagina": "Itaituba",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Aerial_View_of_Itaituba%2C_Brazil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Paragominas": {
+  "ok": true,
+  "arquivo": "img/dest/paragominas-pa.jpg",
+  "pagina": "Paragominas",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Vista_A%C3%A9rea_de_Paragominas_IMG_0898.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Tucuruí": {
+  "ok": true,
+  "arquivo": "img/dest/tucuru-pa.jpg",
+  "pagina": "Tucuruí",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Tucuru%C3%AD_Lighthouse_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Redenção": {
+  "ok": true,
+  "arquivo": "img/dest/redeno-pa.jpg",
+  "pagina": "Redenção (Pará)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Reden%C3%A7%C3%A3o_-_State_of_Par%C3%A1%2C_Brazil_-_panoramio_%2819%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Mosqueiro": {
+  "ok": true,
+  "arquivo": "img/dest/mosqueiro-pa.jpg",
+  "pagina": "Praia do Mosqueiro",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Orla_do_Mosqueiro_-_Rio_Vaza-Barris.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Bragança": {
+  "ok": true,
+  "arquivo": "img/dest/braganca.jpg",
+  "pagina": "File:Missionárias de Santa Teresinha Bragança Pará 2023-2-2.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Centro_hist%C3%B3rico_de_Bragan%C3%A7a-01.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Parintins": {
+  "ok": true,
+  "arquivo": "img/dest/parintins-am.jpg",
+  "pagina": "Parintins",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Parintins_Amazonas_Brazil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Tefé": {
+  "ok": true,
+  "arquivo": "img/dest/tef-am.jpg",
+  "pagina": "File:FLONA Tefé Cesar Augusto Chirosa Horie (01).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/FLONA_Tef%C3%A9_Cesar_Augusto_Chirosa_Horie_%2801%29.jpg/1920px-FLONA_Tef%C3%A9_Cesar_Augusto_Chirosa_Horie_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Tabatinga": {
+  "ok": true,
+  "arquivo": "img/dest/tabatinga-am.jpg",
+  "pagina": "Tabatinga (Amazonas)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/03/Tabatinga.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Novo Airão": {
+  "ok": true,
+  "arquivo": "img/dest/novo-airo-am.jpg",
+  "pagina": "Novo Airão",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Noite_de_Natal_na_Pra%C3%A7a_de_Novo_Air%C3%A3o_com_Jacira_Martins_-_panoramio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "São Gabriel da Cachoeira": {
+  "ok": true,
+  "arquivo": "img/dest/so-gabriel-da-cachoeira-am.jpg",
+  "pagina": "São Gabriel da Cachoeira",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bela_Adormecida.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Araguaína": {
+  "ok": true,
+  "arquivo": "img/dest/araguaina.jpg",
+  "pagina": "File:Araguaína - Tocantins Brasil 10.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Araguaina-TO.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Cruzeiro do Sul": {
+  "ok": true,
+  "arquivo": "img/dest/cruzeiro-do-sul-ac.jpg",
+  "pagina": "Cruzeiro do Sul (Acre)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Cidade_de_Cruzeiro_do_Sul.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Ji-Paraná": {
+  "ok": true,
+  "arquivo": "img/dest/ji-paran-ro.jpg",
+  "pagina": "Ji-Paraná",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Segundo_distrito_de_ji-parana.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Cacoal": {
+  "ok": true,
+  "arquivo": "img/dest/cacoal-ro.jpg",
+  "pagina": "Cacoal",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Cacoal.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Vilhena": {
+  "ok": true,
+  "arquivo": "img/dest/vilhena-ro.jpg",
+  "pagina": "Vilhena",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Vilhena_RO.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Monte Roraima": {
+  "ok": true,
+  "arquivo": "img/dest/monte-roraima-rr.jpg",
+  "pagina": "Monte Roraima",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Roraima3_%2879%29.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Oiapoque": {
+  "ok": true,
+  "arquivo": "img/dest/oiapoque-ap.jpg",
+  "pagina": "Oiapoque",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Oiapoque_bc_panneau_stop.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Imbassaí": {
+  "ok": true,
+  "arquivo": "img/dest/imbassa-ba.jpg",
+  "pagina": "File:Vista da Praia de Imbassaí com visão do Rio Imbassaí, próximo a desaguar no Oceano Atlântico.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Vista_da_Praia_de_Imbassa%C3%AD_com_vis%C3%A3o_do_Rio_Imbassa%C3%AD%2C_pr%C3%B3ximo_a_desaguar_no_Oceano_Atl%C3%A2ntico.jpg/1920px-Vista_da_Praia_de_Imbassa%C3%AD_com_vis%C3%A3o_do_Rio_Imbassa%C3%AD%2C_pr%C3%B3ximo_a_desaguar_no_Oceano_Atl%C3%A2ntico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Barra Grande / Maraú": {
+  "ok": true,
+  "arquivo": "img/dest/barra-grande-mara-ba.jpg",
+  "pagina": "File:Barra Grande0-BA-.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Barra_Grande0-BA-.jpg/1920px-Barra_Grande0-BA-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Lençóis / Chapada Diamantina": {
+  "ok": true,
+  "arquivo": "img/dest/lenis-chapada-diamantina-ba.jpg",
+  "pagina": "Lençóis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Centro_hist%C3%B3rico_de_Len%C3%A7%C3%B3is_por_Patricia_Laraia6.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Barreiras": {
+  "ok": true,
+  "arquivo": "img/dest/barreiras.jpg",
+  "pagina": "File:Bahia Brazil Barreiras em 2017.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Barreiras_ba_-_panoramio_%284%29.jpg/1920px-Barreiras_ba_-_panoramio_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Paulo Afonso": {
+  "ok": true,
+  "arquivo": "img/dest/paulo-afonso-ba.jpg",
+  "pagina": "Paulo Afonso",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Vista_de_Paulo_Afonso.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Flecheiras / Trairi": {
+  "ok": true,
+  "arquivo": "img/dest/flecheiras-trairi-ce.jpg",
+  "pagina": "File:Por do Sol na Praia de Flecheiras - Out. 2018.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Por_do_Sol_na_Praia_de_Flecheiras_-_Out._2018.jpg/1920px-Por_do_Sol_na_Praia_de_Flecheiras_-_Out._2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Juazeiro do Norte": {
+  "ok": true,
+  "arquivo": "img/dest/juazeiro-do-norte-ce.jpg",
+  "pagina": "Juazeiro do Norte",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Letreiro_de_Juazeiro_do_Norte.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Sobral": {
+  "ok": true,
+  "arquivo": "img/dest/sobral-ce.jpg",
+  "pagina": "Sobral (Ceará)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Catedral_de_Sobral_08.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Praia dos Carneiros": {
+  "ok": true,
+  "arquivo": "img/dest/praia-dos-carneiros-pe.jpg",
+  "pagina": "Praia dos Carneiros",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/87/%C3%81rea_de_Prote%C3%A7%C3%A3o_Ambiental_Costa_dos_Corais_%28Recifes_de_corais_na_praia_dos_carneiros%2C_Pernambuco%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Petrolina": {
+  "ok": true,
+  "arquivo": "img/dest/petrolina-pe.jpg",
+  "pagina": "Petrolina",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Vista_a%C3%A9rea_lateral_de_Petrolina.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Garanhuns": {
+  "ok": true,
+  "arquivo": "img/dest/garanhuns-pe.jpg",
+  "pagina": "Garanhuns",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/BRUNO_LIMA_SANTU%C3%81RIO_M%C3%83E_RAINHA_GARANHUNS_PE.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Mossoró": {
+  "ok": true,
+  "arquivo": "img/dest/mossoro.jpg",
+  "pagina": "Mossoró",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Skyline_de_Mossor%C3%B3_%28RN%29_a_partir_do_Centro_Empresarial_Cai%C3%A7ara.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Carolina": {
+  "ok": true,
+  "arquivo": "img/dest/carolina-ma.jpg",
+  "pagina": "Carolina (Maranhão)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Carolina-ma1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Imperatriz": {
+  "ok": true,
+  "arquivo": "img/dest/imperatriz.jpg",
+  "pagina": "File:JhonathaConection BeiraRioOCartaoPostal Imperatriz Maranhao (40446972494).jpg",
+  "idioma": "commons",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Montagem_Imperatriz_MA.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons",
+  "baixado_em": "2026-11-29"
+ },
+ "Rio Verde": {
+  "ok": true,
+  "arquivo": "img/dest/rio-verde-go.jpg",
+  "pagina": "Rio Verde",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/78/Vista_da_Regi%C3%A3o_Central_de_Rio_Verde.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Campo Grande": {
+  "ok": true,
+  "arquivo": "img/dest/campo-grande-ms.jpg",
+  "pagina": "Campo Grande (Mato Grosso do Sul)",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/VA_Avenida_Afonso_Pena.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Corumbá / Pantanal Sul": {
+  "ok": true,
+  "arquivo": "img/dest/corumb-pantanal-sul-ms.jpg",
+  "pagina": "Corumbá",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Aerial_view_Corumb%C3%A1%2C_Mato_Grosso_do_Sul_-_image_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Dourados": {
+  "ok": true,
+  "arquivo": "img/dest/dourados-ms.jpg",
+  "pagina": "Dourados",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Imagem_a%C3%A9rea_de_Dourados_-_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Cuiabá": {
+  "ok": true,
+  "arquivo": "img/dest/cuiab-mt.jpg",
+  "pagina": "Cuiabá",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Cuiab%C3%A1_center.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Nobres / Bom Jardim": {
+  "ok": true,
+  "arquivo": "img/dest/nobres-bom-jardim-mt.jpg",
+  "pagina": "File:Aquário Encantado - Bom Jardim - Nobres.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Aqu%C3%A1rio_Encantado_-_Bom_Jardim_-_Nobres.jpg/1920px-Aqu%C3%A1rio_Encantado_-_Bom_Jardim_-_Nobres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Sinop": {
+  "ok": true,
+  "arquivo": "img/dest/sinop-mt.jpg",
+  "pagina": "Sinop",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Catedral_de_Sinop.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Rondonópolis": {
+  "ok": true,
+  "arquivo": "img/dest/rondonpolis-mt.jpg",
+  "pagina": "Rondonópolis",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/D38c24d6b6cbe855ea448c4d6fa372ea-rdnews-com-br.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Sorriso": {
+  "ok": true,
+  "arquivo": "img/dest/sorriso-mt.jpg",
+  "pagina": "Sorriso",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Imagem_de_Sorriso_-_MT.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Alta Floresta": {
+  "ok": true,
+  "arquivo": "img/dest/alta-floresta-mt.jpg",
+  "pagina": "Alta Floresta",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Alta_Floresta_from_ISS2011.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "São José do Rio Preto": {
+  "ok": true,
+  "arquivo": "img/dest/so-jos-do-rio-preto-sp.jpg",
+  "pagina": "São José do Rio Preto",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/8/83/Vista_A%C3%A9rea_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Angra dos Reis / Ilha Grande": {
+  "ok": true,
+  "arquivo": "img/dest/angra-dos-reis-ilha-grande-rj.jpg",
+  "pagina": "File:Angra dos Reis,Ilha Grande RJ Brazil.jpg",
+  "idioma": "commons",
+  "consumo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Angra_dos_Reis%2CIlha_Grande_RJ_Brazil.jpg/1920px-Angra_dos_Reis%2CIlha_Grande_RJ_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Wikimedia Commons / Wikipédia (commons)",
+  "baixado_em": "2026-11-29T12:52"
+ },
+ "Urubici / Serra do Rio do Rastro": {
+  "ok": true,
+  "arquivo": "img/dest/urubici-serra-do-rio-do-rastro-sc.jpg",
+  "pagina": "Urubici",
+  "idioma": "pt",
+  "consumo_original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Urubici.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+  "credito": "Wikimedia Commons / Wikipédia (pt)",
+  "baixado_em": "2026-11-29T12:52"
+ }
+}

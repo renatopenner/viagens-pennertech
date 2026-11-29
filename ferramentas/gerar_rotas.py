@@ -92,7 +92,14 @@ ESTILO = """
 .rot-nav{display:flex;gap:16px;font-size:.88rem}
 .rot-nav a{color:var(--texto-sub);text-decoration:none}
 .rot-nav a:hover{color:var(--acento)}
-.rot-main{padding:26px 0 60px}
+.rot-main{padding:18px 0 60px}
+.rot-faixa{position:relative;height:min(300px,42vw);min-height:190px;border-radius:18px;overflow:hidden;
+ background-size:cover;background-position:center;margin-bottom:18px;display:flex;align-items:flex-end;
+ box-shadow:0 10px 30px rgba(2,12,27,.18)}
+.rot-faixa::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,12,27,.05) 0%,rgba(2,12,27,.55) 55%,rgba(2,12,27,.88) 100%)}
+.rot-faixa-txt{position:relative;z-index:1;padding:22px 24px;color:#fff}
+.rot-faixa-txt h1{color:#fff;margin:0 0 6px;font-size:clamp(1.5rem,3.4vw,2.2rem);letter-spacing:-.03em;line-height:1.15}
+.rot-faixa-txt p{color:rgba(255,255,255,.88);margin:0;font-size:.9rem;max-width:60ch}
 .rot-miga{font-size:.78rem;color:var(--texto-sub);margin-bottom:14px}
 .rot-miga a{color:var(--texto-sub);text-decoration:none}
 .rot-h1{font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.15;letter-spacing:-.03em;color:var(--texto);margin-bottom:8px}
@@ -213,7 +220,8 @@ def cartao_alerta(o, d, nome_d, ida, volta, preco):
 </form>""" % (o, d, ida, volta or "", nome_d, alvo_sugerido)
 
 
-def gerar_rota(chave, rota, info_dest):
+def gerar_rota(chave, rota, info_dest, fotos=None):
+    fotos = fotos or {}
     o, d = rota["o"], rota["d"]
     nome_o = ORIGENS.get(o, o)
     nome_d = info_dest.get("nome") or rota.get("nome") or d
@@ -296,11 +304,15 @@ def gerar_rota(chave, rota, info_dest):
     }, ensure_ascii=False)
     jsonld = '<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>' % (faq_ld, bread)
 
+    foto_dest = (fotos.get(nome_d) or {}).get("arquivo") or "img/dest/coliseu-roma-italia.jpg"
     corpo = """
 <nav class="rot-miga"><a href="../index.html">Início</a> › <a href="index.html">Rotas</a> › <span>%s</span></nav>
-<h1 class="rot-h1">%s</h1>
-<p class="rot-lead">Tarifas reais coletadas pelo nosso sistema — não é estimativa. Mostramos o preço que o parceiro
-informou e o botão ao lado abre exatamente essa tarifa.</p>
+<div class="rot-faixa" style="background-image:url(../%s)">
+  <div class="rot-faixa-txt">
+    <h1>%s</h1>
+    <p>Tarifas reais coletadas pelo nosso sistema para esta rota — com a data, a companhia e o botão que abre a mesma oferta no parceiro.</p>
+  </div>
+</div>
 
 <section class="rot-hero">
   <div>
@@ -348,7 +360,7 @@ encontradas para esta rota. O preço mostrado é o valor gravado na última cole
 tarifa tem o botão que abre a oferta no parceiro. Não emitimos passagens e não cobramos taxa: a compra é feita
 diretamente no site do parceiro. Companhias observadas: %s.
 </p>
-""" % (h1, h1, trecho, brl(melhor["preco"]),
+""" % (h1, foto_dest, h1, trecho, brl(melhor["preco"]),
        data_longa(ida), (" → " + data_longa(volta)) if volta else "",
        CIAS.get(melhor.get("cia"), melhor.get("cia") or ""), escalas_txt(melhor),
        coletado or "hoje", len(ofertas), len({x["ida"] for x in ofertas}),
@@ -414,13 +426,17 @@ def main():
     dados = json.load(open(PRECOS, encoding="utf-8"))
     populares = json.load(open(os.path.join(RAIZ, "ferramentas", "destinos_populares.json"), encoding="utf-8"))
     info = {d["iata"]: d for d in populares}
+    try:
+        fotos = json.load(open(os.path.join(RAIZ, "dados", "fotos_destinos.json"), encoding="utf-8"))
+    except Exception:
+        fotos = {}
 
     publicadas = []
     for chave, rota in sorted(dados.get("rotas", {}).items()):
         if not rota.get("ofertas"):
             continue
         try:
-            r = gerar_rota(chave, rota, info.get(rota["d"], {}))
+            r = gerar_rota(chave, rota, info.get(rota["d"], {}), fotos)
         except Exception as e:
             print("  [erro] %s: %s" % (chave, e))
             continue

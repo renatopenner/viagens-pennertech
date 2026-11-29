@@ -21,7 +21,14 @@
 .rot-nav{display:flex;gap:16px;font-size:.88rem}
 .rot-nav a{color:var(--texto-sub);text-decoration:none}
 .rot-nav a:hover{color:var(--acento)}
-.rot-main{padding:26px 0 60px}
+.rot-main{padding:18px 0 60px}
+.rot-faixa{position:relative;height:min(300px,42vw);min-height:190px;border-radius:18px;overflow:hidden;
+ background-size:cover;background-position:center;margin-bottom:18px;display:flex;align-items:flex-end;
+ box-shadow:0 10px 30px rgba(2,12,27,.18)}
+.rot-faixa::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,12,27,.05) 0%,rgba(2,12,27,.55) 55%,rgba(2,12,27,.88) 100%)}
+.rot-faixa-txt{position:relative;z-index:1;padding:22px 24px;color:#fff}
+.rot-faixa-txt h1{color:#fff;margin:0 0 6px;font-size:clamp(1.5rem,3.4vw,2.2rem);letter-spacing:-.03em;line-height:1.15}
+.rot-faixa-txt p{color:rgba(255,255,255,.88);margin:0;font-size:.9rem;max-width:60ch}
 .rot-miga{font-size:.78rem;color:var(--texto-sub);margin-bottom:14px}
 .rot-miga a{color:var(--texto-sub);text-decoration:none}
 .rot-h1{font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.15;letter-spacing:-.03em;color:var(--texto);margin-bottom:8px}
@@ -84,9 +91,12 @@
 <main class="rot-main"><div class="rot-wrap">
 
 <nav class="rot-miga"><a href="../index.html">Início</a> › <a href="index.html">Rotas</a> › <span>Passagens de São Paulo para São Luís</span></nav>
-<h1 class="rot-h1">Passagens de São Paulo para São Luís</h1>
-<p class="rot-lead">Tarifas reais coletadas pelo nosso sistema — não é estimativa. Mostramos o preço que o parceiro
-informou e o botão ao lado abre exatamente essa tarifa.</p>
+<div class="rot-faixa" style="background-image:url(../img/dest/sao-luis.jpg)">
+  <div class="rot-faixa-txt">
+    <h1>Passagens de São Paulo para São Luís</h1>
+    <p>Tarifas reais coletadas pelo nosso sistema para esta rota — com a data, a companhia e o botão que abre a mesma oferta no parceiro.</p>
+  </div>
+</div>
 
 <section class="rot-hero">
   <div>
