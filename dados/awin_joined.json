@@ -1,0 +1,26 @@
+[
+ {
+  "description": "Travel eSIM for international trips: online in under 2 minutes, no roaming fees, fast 4G/5G on local networks. Plans from $1.99, rated 4.6/5 by 100,000+ customers. A high-converting offer for travel, deals and tech audiences.",
+  "clickThroughUrl": "https://www.awin1.com/awclick.php?mid=131908&id=3169987",
+  "displayUrl": "https://esimprime.com/",
+  "logoUrl": "https://ui.awin.com/images/upload/merchant/profile/131908.png",
+  "id": 131908,
+  "name": "eSIM Prime",
+  "currencyCode": "USD",
+  "primaryRegion": {
+   "name": "United States of America",
+   "countryCode": "US"
+  },
+  "status": "Active",
+  "primarySector": "Mobile Broadband",
+  "validDomains": [
+   {
+    "domain": "esimprime.com"
+   },
+   {
+    "domain": "*.esimprime.com"
+   }
+  ],
+  "linkStatus": "online"
+ }
+]
