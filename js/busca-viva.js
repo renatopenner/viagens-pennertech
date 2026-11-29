@@ -39,9 +39,25 @@
     + '#bv-busca .bv-hint{margin:10px 4px 0;font-size:12.5px;color:var(--texto-sub,#64748b)}'
     + '#bvResultados{margin-top:20px;display:flex;flex-direction:column;gap:20px}'
     + '.bv-sec{background:var(--card,#fff);border:1px solid var(--card-borda,#e5ebf2);border-radius:18px;padding:18px 20px;box-shadow:0 10px 26px rgba(0,0,0,.05)}'
-    + '.bv-sec>h3{margin:0 0 4px;font-family:\'Newsreader\',serif;font-size:20px;color:var(--texto,#0f172a);display:flex;align-items:center;gap:9px}'
-    + '.bv-sec>h3 span.bv-num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:rgba(var(--acento-rgb,2,132,199),.12);color:var(--acento,#0284c7);font-size:13px;font-weight:800;font-family:inherit}'
-    + '.bv-sec>p.bv-sub{margin:2px 0 14px;font-size:13px;color:var(--texto-sub,#64748b)}'
+    + '.bv-sec-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}'
+    + '.bv-sec-head h3{margin:0;font-family:\'Newsreader\',serif;font-size:20px;color:var(--texto,#0f172a);display:flex;align-items:center;gap:9px}'
+    + '.bv-ver{font-size:12.5px;font-weight:800;color:var(--acento,#0284c7);text-decoration:none;white-space:nowrap}'
+    + '.bv-ver:hover{text-decoration:underline}'
+    + '.bv-row{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;padding:2px 2px 8px;scrollbar-width:thin}'
+    + '.bv-row>.bv-chip{flex:0 0 245px}'
+    + '.bv-row>.bv-hotel{flex:0 0 215px}'
+    + '.bv-toggle{margin-top:2px;border:1px dashed var(--card-borda,#cbd5e1);background:none;color:var(--acento,#0284c7);font-weight:800;font-size:12.5px;font-family:inherit;border-radius:10px;padding:8px 14px;cursor:pointer}'
+    + '.bv-toggle:hover{border-style:solid;background:rgba(var(--acento-rgb,2,132,199),.06)}'
+    + '.bv-sec-head h3 span.bv-num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:rgba(var(--acento-rgb,2,132,199),.12);color:var(--acento,#0284c7);font-size:13px;font-weight:800;font-family:inherit}'
+    + '.bv-sec>p.bv-sub{margin:3px 0 12px;font-size:12.5px;color:var(--texto-sub,#64748b)}'
+    + '#bvPassagens .ptv-alerta{display:grid;grid-template-columns:1fr auto;gap:10px 16px;align-items:center;margin:16px 0 0;padding:14px 16px;border:1px solid var(--card-borda,#e5ebf2);border-radius:16px;background:linear-gradient(180deg,rgba(var(--acento-rgb,2,132,199),.05),transparent)}'
+    + '#bvPassagens .ptv-alerta-txt b{display:block;font-size:13.5px;color:var(--texto,#0f172a)}'
+    + '#bvPassagens .ptv-alerta-txt span{font-size:12px;color:var(--texto-sub,#64748b);line-height:1.4}'
+    + '#bvPassagens .ptv-alerta-campos{display:flex;gap:8px;flex-wrap:wrap;grid-column:1/-1}'
+    + '#bvPassagens .ptv-alerta-campos input{flex:1 1 150px;min-width:0;border:1px solid var(--card-borda,#e5ebf2);background:var(--card,#fff);color:var(--texto,#0f172a);border-radius:11px;padding:11px 13px;font-size:13px;font-family:inherit}'
+    + '#bvPassagens .ptv-alerta-campos button{flex:0 0 auto;border:none;border-radius:11px;padding:11px 22px;background:var(--acento,#0284c7);color:#fff;font-weight:800;font-size:13px;font-family:inherit;cursor:pointer}'
+    + '#bvPassagens .ptv-alerta-msg{grid-column:1/-1;font-size:12px;color:var(--texto-sub,#64748b)}'
+    + '@media(max-width:620px){#bvPassagens .ptv-alerta{grid-template-columns:1fr}}'
     + '.bv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}'
     + '.bv-chip{display:flex;align-items:center;gap:12px;background:var(--bg2,#f8fafc);border:1px solid var(--card-borda,#e5ebf2);border-radius:14px;padding:13px 15px;text-decoration:none;transition:.15s}'
     + '.bv-chip:hover{border-color:var(--acento,#0284c7);transform:translateY(-1px)}'
@@ -100,32 +116,71 @@
   function montar(dest) {
     var d = cidade(dest);
     document.getElementById('bvResultados').innerHTML = ''
-      + secao(1, '✈️', 'Passagens aéreas', 'Menores tarifas registradas agora — a mesma oferta que o botão abre.', '<div id="bvPassagens" class="bv-grid" style="grid-template-columns:1fr"></div>')
-      + secao(2, '🏨', 'Hotéis em destaque em ' + d, 'Curadoria própria com tarifa do Booking e cancelamento grátis.', '<div id="bvHoteis" class="bv-grid"></div><a class="bv-cta" data-bv="booking" href="' + booking(d) + '" target="_blank" rel="noopener sponsored">Ver todos os hotéis em ' + d + ' no Booking →</a>')
-      + secao(3, '🎟️', 'Atrações e gastronomia', 'Ingressos, tours e experiências com guia local no destino.', '<div class="bv-grid">'
-        + chip('🎟️', 'Passeios e ingressos', 'Viator · ' + d, viator(d + ' atrações'))
-        + chip('🍽️', 'Food tour e gastronomia', 'Guia local · ' + d, viator(d + ' food tour gastronomia'))
-        + chip('🎫', 'Ingressos sem fila', 'Museus e pontos turísticos', viator(d + ' ingressos'))
-        + '</div>')
-      + secao(4, '🧳', 'Fechando a viagem', 'Carro, internet e seguro — tudo com desconto de parceiro.', '<div class="bv-grid">'
-        + chip('🚗', 'Aluguel de carros', 'Rentcars · Localiza, Movida, Unidas', awin(AFF.rentMid, 'https://www.rentcars.com/pt-br/'))
-        + chip('📶', 'Chip virtual eSIM 5G', 'Internet em 180+ países', awin(AFF.esimMid, 'https://esimprime.com/'))
-        + chip('🛡️', 'Seguro viagem', 'Melhor Seguro · até 20% OFF', awin(AFF.seguroMid, 'https://www.melhorseguro.com.br/'))
-        + '</div>');
+      + secao(1, '✈️', 'Passagens aéreas', 'Menor tarifa registrada agora — o botão abre a mesma oferta.', '<div id="bvPassagens"></div>')
+      + secao(2, '🏨', 'Hotéis em ' + d, 'Curadoria própria e Booking com cancelamento grátis.', '<div class="bv-row" id="bvHoteis"></div>', 'hospedagens.html', 'Ver hospedagens')
+      + secao(3, '🎟️', 'Atrações em ' + d, 'Ingressos, tours e experiências com guia local.', linha(d, 'atr'), 'atracoes.html', 'Ver atrações')
+      + secao(4, '🧳', 'Fechando a viagem', 'Carro, internet e seguro com desconto de parceiro.', linha(d, 'fim'), '', '');
     ligarTracking();
     return d;
   }
-  function secao(n, ico, tit, sub, inner) {
-    return '<div class="bv-sec"><h3><span class="bv-num">' + n + '</span>' + ico + ' ' + tit + '</h3><p class="bv-sub">' + sub + '</p>' + inner + '</div>';
+
+  /* uma linha de opções + "ver mais" que expande sem sair da página */
+  function linha(d, tipo) {
+    var principal = [], extra = '';
+    if (tipo === 'atr') {
+      principal = [
+        chip('🎟️', 'Passeios e ingressos', 'Viator · ' + d, viator(d + ' passeios')),
+        chip('🍽️', 'Food tour', 'Gastronomia com guia', viator(d + ' food tour')),
+        chip('🎫', 'Sem fila', 'Museus e monumentos', viator(d + ' ingressos sem fila')),
+        chip('🏛️', 'City tour', 'Panorâmico de ' + d, viator(d + ' city tour'))
+      ];
+      extra = '<div class="bv-row bv-mais" hidden id="bvMaisAtr">'
+        + chip('🕰️', 'Museus e história', d, viator(d + ' museus'))
+        + chip('🚐', 'Transfer do aeroporto', 'Chegada sem táxi', viator(d + ' transfer aeroporto'))
+        + chip('🌄', 'Bate-volta', 'Um dia fora da cidade', viator(d + ' day trip'))
+        + chip('🚶', 'Walking tour grátis', 'Pague o que quiser', viator(d + ' free walking tour'))
+        + '</div><button type="button" class="bv-toggle" data-alvo="bvMaisAtr">＋ ver mais opções</button>';
+    } else {
+      principal = [
+        chip('🚗', 'Aluguel de carros', 'Rentcars · comparador', awin(AFF.rentMid, 'https://www.rentcars.com/pt-br/')),
+        chip('📶', 'eSIM 5G', 'Internet em 180+ países', awin(AFF.esimMid, 'https://esimprime.com/')),
+        chip('🛡️', 'Seguro viagem', 'Melhor Seguro', awin(AFF.seguroMid, 'https://www.melhorseguro.com.br/'))
+      ];
+      extra = '<div class="bv-row bv-mais" hidden id="bvMaisFim">'
+        + chip('🚙', 'Localiza', 'Retirada no aeroporto', awin('106065', 'https://www.localiza.com/brasil/pt-br'))
+        + chip('🚗', 'Unidas', 'Tarifas no Brasil', awin('70066', 'https://www.unidas.com.br/'))
+        + chip('📱', 'eSIM Europa', '30 dias de dados', awin(AFF.esimMid, 'https://esimprime.com/'))
+        + '</div><button type="button" class="bv-toggle" data-alvo="bvMaisFim">＋ ver mais opções</button>';
+    }
+    var html = '';
+    for (var i = 0; i < principal.length; i++) html += principal[i];
+    return html + extra;
+  }
+
+  function secao(n, ico, tit, sub, inner, verHref, verTxt) {
+    var ver = (verHref && verTxt) ? '<a class="bv-ver" href="' + verHref + '">' + verTxt + ' →</a>' : '';
+    return '<div class="bv-sec"><div class="bv-sec-head"><h3><span class="bv-num">' + n + '</span>' + ico + ' ' + tit + '</h3>' + ver + '</div>'
+      + '<p class="bv-sub">' + sub + '</p>' + inner + '</div>';
   }
   function chip(ico, tit, sub, href) {
     return '<a class="bv-chip" href="' + href + '" target="_blank" rel="noopener sponsored"><span class="bv-ico">' + ico + '</span><div><b>' + tit + '</b><small>' + sub + '</small></div></a>';
   }
   function ligarTracking() {
-    var as = document.querySelectorAll('#bvResultados a[data-bv],#bvResultados .bv-chip');
+    var as = document.querySelectorAll('#bvResultados a[data-bv],#bvResultados .bv-chip,#bvResultados .bv-hotel a');
     for (var i = 0; i < as.length; i++) {
       if (as[i].__bv) continue; as[i].__bv = 1;
       as[i].addEventListener('click', function () { trilha(this.getAttribute('data-bv') || this.textContent.trim()); });
+    }
+    var tg = document.querySelectorAll('#bvResultados .bv-toggle');
+    for (var k = 0; k < tg.length; k++) {
+      if (tg[k].__bv) continue; tg[k].__bv = 1;
+      tg[k].addEventListener('click', function () {
+        var alvo = document.getElementById(this.getAttribute('data-alvo'));
+        if (!alvo) return;
+        var aberto = !alvo.hasAttribute('hidden') ? false : true;
+        if (aberto) alvo.removeAttribute('hidden'); else alvo.setAttribute('hidden', '');
+        this.innerHTML = aberto ? '－ ver menos' : '＋ ver mais opções';
+      });
     }
   }
 
@@ -160,8 +215,12 @@
       achados.push(c);
     }
     if (!achados.length) {
-      grade.style.gridTemplateColumns = '1fr';
-      grade.innerHTML = '<p class="bv-vazio">Ainda não temos hotel próprio cadastrado em ' + d + '. A busca abaixo já abre o Booking com as suas datas.</p>';
+      // sem hotel próprio: três atalhos de hospedagem no Booking (todos comissionados)
+      var bk = function (extra) { return tp(AFF.pBooking, 'https://www.booking.com/searchresults.pt-br.html?ss=' + enc(d) + extra + '&label=pennertech-hotel'); };
+      grade.innerHTML = chip('🏨', 'Hotéis 4★ e 5★', 'Melhores avaliações em ' + d, bk('&nflt=class%3D4'))
+        + chip('🛏️', 'Pousadas e B&B', 'Charme e bom preço', bk('&nflt=ht_id%3D204'))
+        + chip('🌴', 'Resorts e all-inclusive', 'Para descansar sem pensar', bk('&nflt=ht_id%3D206'))
+        + chip('💎', 'Melhor custo-benefício', 'Ordenado por nota e preço', bk('&order=review_score_and_price'));
     } else {
       var html = '';
       for (var k = 0; k < achados.length; k++) {
