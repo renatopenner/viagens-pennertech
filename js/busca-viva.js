@@ -95,6 +95,7 @@
     + '#bvPassagens .ptv-card{margin-top:0}'
     + '#bvPassagens .ptv-mais-tit,#bvPassagens .ptv-servicos{display:none!important}'
     + '#secRotasHome{display:none!important}'
+    + 'header,header .wrap.nav{height:auto!important;max-height:none!important}'
     + '.bv-topnav{order:9;flex:0 0 100%;position:relative;z-index:6;background:var(--bg,#fff);box-shadow:0 1px 0 rgba(15,23,42,.04);width:100%;display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:14px;padding:10px 0 2px;border-top:1px solid var(--card-borda,#e5ebf2)}'
     + 'header .dir{order:3!important;margin-left:auto!important;display:flex!important;align-items:center!important;gap:8px!important;position:static!important}'
     + 'header #btn-tema{width:34px;height:34px;padding:0;border-radius:50%;border:1px solid rgba(15,23,42,.12);background:var(--card,#fff);color:inherit;font-size:15px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 1px 2px rgba(15,23,42,.06)}'
