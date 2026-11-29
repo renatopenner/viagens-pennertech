@@ -34,7 +34,7 @@
     + '#bv-busca label{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--texto-sub,#64748b)}'
     + '#bv-busca input{width:100%;border:1px solid var(--card-borda,#e5ebf2);background:var(--bg2,#f8fafc);color:var(--texto,#0f172a);border-radius:12px;padding:12px 13px;font-size:14px;font-weight:600;font-family:inherit}'
     + '#bv-busca input:focus{outline:2px solid rgba(var(--acento-rgb,2,132,199),.35);border-color:var(--acento,#0284c7)}'
-    + '#bv-busca .bv-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:none;cursor:pointer;border-radius:14px;padding:15px 26px;font-size:15px;font-weight:800;font-family:inherit;color:#fff;background:linear-gradient(135deg,#0284c7 0%,#0369a1 100%);box-shadow:0 10px 24px rgba(2,132,199,.32);white-space:nowrap}'
+    + '#bv-busca .bv-btn{text-transform:uppercase;letter-spacing:.07em;display:inline-flex;align-items:center;justify-content:center;gap:9px;border:none;cursor:pointer;border-radius:14px;padding:15px 26px;font-size:15px;font-weight:800;font-family:inherit;color:#fff;background:linear-gradient(135deg,#0284c7 0%,#0369a1 100%);box-shadow:0 10px 24px rgba(2,132,199,.32);white-space:nowrap}'
     + '#bv-busca .bv-btn:hover{filter:brightness(1.06)}#bv-busca .bv-btn:disabled{opacity:.6;cursor:progress}'
     + '#bv-busca .bv-hint{margin:10px 4px 0;font-size:12.5px;color:var(--texto-sub,#64748b)}'
     + '#bvResultados{margin-top:20px;display:flex;flex-direction:column;gap:20px}'
@@ -58,7 +58,14 @@
     + '.botoes-modos-box,#painelSuper,#painelVoos,#painelCat{display:none!important}'
     + '#bvPassagens .ptv-barra,#bvPassagens .ptv-servicos{display:none!important}'
     + '#bvPassagens .ptv-card{margin-top:0}'
-    + '@media(max-width:760px){#bv-busca .bv-btn{width:100%}#bv-busca .bv-col.bv-dt{min-width:0;flex:1}}';
+    + '.bv-topnav{order:9;width:100%;display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px;padding:9px 2px 2px;border-top:1px solid var(--card-borda,#e5ebf2)}'
+    + '.bv-topnav a,.bv-topnav button{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid var(--card-borda,#e5ebf2);background:var(--bg2,#f8fafc);color:var(--texto,#0f172a);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;font-family:inherit;text-decoration:none;cursor:pointer;transition:.15s}'
+    + '.bv-topnav a:hover,.bv-topnav button:hover{border-color:var(--acento,#0284c7);color:var(--acento,#0284c7)}'
+    + '.bv-topnav a.ativo,.bv-topnav a[aria-current=page]{background:var(--acento,#0284c7);border-color:var(--acento,#0284c7);color:#fff}'
+    + '.bv-topnav .bv-nav-busca{background:rgba(var(--acento-rgb,2,132,199),.12);border-color:rgba(var(--acento-rgb,2,132,199),.3);color:var(--acento,#0284c7);font-weight:800}'
+    + '@media(max-width:760px){#bv-busca .bv-btn{width:100%}#bv-busca .bv-col.bv-dt{min-width:0;flex:1}'
+    + '.bv-topnav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}'
+    + '.bv-topnav::-webkit-scrollbar{display:none}.bv-topnav a,.bv-topnav button{font-size:12.5px;padding:7px 12px}}';
 
   function est() {
     var s = document.createElement('style'); s.id = 'bv-style'; s.textContent = css;
@@ -184,7 +191,7 @@
     if (volta && ida && volta <= ida) volta = '';
 
     var b = document.getElementById('bvBtn');
-    b.disabled = true; b.innerHTML = '⏳ Buscando…';
+    b.disabled = true; b.innerHTML = 'Buscando…';
     montar(d);
 
     // espelha nos campos antigos (o motor e o filtro de destino leem deles)
@@ -204,15 +211,65 @@
       encaixar(d);
       if (++tent > 20 || document.getElementById('ptvBoxV23')) { /* segue observando mais um pouco */ }
       if (tent > 25) clearInterval(timer);
-      b.disabled = false; b.innerHTML = '🔎 Buscar tudo';
+      b.disabled = false; b.innerHTML = 'Buscar';
     }, 400);
-    setTimeout(function () { b.disabled = false; b.innerHTML = '🔎 Buscar tudo'; }, 2500);
+    setTimeout(function () { b.disabled = false; b.innerHTML = 'Buscar'; }, 2500);
 
     document.getElementById('bvResultados').scrollIntoView({ behavior: 'smooth', block: 'start' });
     trilha('busca_viva', d);
   }
 
+  var MENU = [
+    { t: '✈️ Passagens Aéreas', href: '#busca', busca: true },
+    { t: '🏠 Início', href: 'index.html' },
+    { t: '🏨 Hospedagens (43)', href: 'hospedagens.html' },
+    { t: '🎟️ Atrações & Ingressos (32)', href: 'atracoes.html' },
+    { t: '🍽️ Gastronomia & Experiências', href: 'gastronomia.html' },
+    { t: '🚗 Aluguel de Carros', href: 'index.html#secaoCarros' }
+  ];
+
+  function paginaAtual() {
+    var p = (location.pathname || '').toLowerCase();
+    if (p.indexOf('hospedagens') !== -1) return 'hospedagens.html';
+    if (p.indexOf('atracoes') !== -1) return 'atracoes.html';
+    if (p.indexOf('gastronomia') !== -1) return 'gastronomia.html';
+    if (p === '/' || p.indexOf('index') !== -1 || p === '') return 'index.html';
+    return '';
+  }
+
+  function montarMenu() {
+    var header = document.querySelector('header');
+    if (!header) return;
+    var atual = paginaAtual();
+    var nav = document.createElement('nav');
+    nav.className = 'bv-topnav';
+    nav.setAttribute('aria-label', 'Menu principal');
+    var html = '';
+    for (var i = 0; i < MENU.length; i++) {
+      var it = MENU[i];
+      if (it.busca) {
+        html += '<button type="button" class="bv-nav-busca">' + it.t + '</button>';
+      } else {
+        var alvo = it.href.split('#')[0];
+        var ativo = alvo && alvo === atual ? ' class="ativo" aria-current="page"' : '';
+        html += '<a href="' + it.href + '"' + ativo + '>' + it.t + '</a>';
+      }
+    }
+    nav.innerHTML = html;
+    var antigo = document.querySelector('.pilares-navegacao-wrap');
+    if (antigo && antigo.parentNode) antigo.parentNode.removeChild(antigo);
+    header.appendChild(nav);
+    var btn = nav.querySelector('.bv-nav-busca');
+    if (btn) btn.addEventListener('click', function () {
+      var host = document.getElementById('bv-busca');
+      if (host) host.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      var d = document.getElementById('bvDest');
+      if (d) d.focus();
+    });
+  }
+
   function iniciar() {
+    montarMenu();
     var host = document.getElementById('bv-busca');
     if (!host) return;
     est();
@@ -223,9 +280,8 @@
       + '<div class="bv-col bv-d"><label>Destino</label><input id="bvDest" list="bvDestinos" placeholder="Para onde você vai? (Roma, Gramado, Salvador...)" autocomplete="off"></div>'
       + '<div class="bv-col bv-dt"><label>Ida</label><input id="bvIda" type="date"></div>'
       + '<div class="bv-col bv-dt"><label>Volta (opcional)</label><input id="bvVolta" type="date"></div>'
-      + '<button type="button" class="bv-btn" id="bvBtn">🔎 Buscar tudo</button>'
+      + '<button type="button" class="bv-btn" id="bvBtn">Buscar</button>'
       + '</div>'
-      + '<p class="bv-hint">Um clique mostra passagens, hotéis no destino e o resto da viagem — com os seus links de parceiro.</p>'
       + '<div id="bvResultados" aria-live="polite"></div>';
 
     document.getElementById('bvBtn').addEventListener('click', buscar);
