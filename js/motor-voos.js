@@ -275,7 +275,8 @@
           '<td>' + esc(o.cia || '') + '</td>' +
           '<td>' + (o.escalas === 0 ? 'direto' : o.escalas + ' escala(s)') + '</td>' +
           '<td class="p">' + brl(o.preco) + '</td>' +
-          '<td><a href="' + linkTarifa(o.link) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">ver</a></td></tr>';
+          '<td><a href="' + linkTarifa(o.link) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">ver</a></td>' +
+          '<td class="al"><button type="button" class="ptv-al" title="Criar alerta para esta data e preço" data-ida="' + o.ida + '" data-volta="' + (o.volta || '') + '" data-preco="' + o.preco + '">📬 alerta</button></td></tr>';
       });
       html += '</table>';
       if (pagina) {

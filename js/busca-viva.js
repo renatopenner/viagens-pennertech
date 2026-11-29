@@ -58,6 +58,10 @@
     + '#bvPassagens .ptv-tab .p{font-weight:800;color:var(--acento,#0284c7);font-size:14px}'
     + '#bvPassagens .ptv-tab a{font-weight:800;color:var(--acento,#0284c7);text-decoration:none}'
     + '#bvPassagens .ptv-tr-top td{background:rgba(21,128,61,.06)}'
+    + '#bvPassagens .ptv-tab td.al{text-align:right;padding-right:0}'
+    + '#bvPassagens .ptv-alerta{scroll-margin-top:90px}'
+    + '#bvPassagens .ptv-al{border:1px solid var(--card-borda,#e5ebf2);background:var(--card,#fff);color:var(--acento,#0284c7);border-radius:9px;padding:6px 10px;font-size:11px;font-weight:800;font-family:inherit;cursor:pointer;white-space:nowrap}'
+    + '#bvPassagens .ptv-al:hover{background:rgba(var(--acento-rgb,2,132,199),.08);border-color:var(--acento,#0284c7)}'
     + '#bvPassagens .ptv-tr-top .p{color:var(--verde,#15803d)}'
     + '#bvPassagens .ptv-alerta{display:grid;grid-template-columns:1fr auto;gap:10px 16px;align-items:center;margin:16px 0 0;padding:14px 16px;border:1px solid var(--card-borda,#e5ebf2);border-radius:16px;background:linear-gradient(180deg,rgba(var(--acento-rgb,2,132,199),.05),transparent)}'
     + '#bvPassagens .ptv-alerta-txt b{display:block;font-size:13.5px;color:var(--texto,#0f172a)}'
@@ -143,7 +147,7 @@
   function montar(dest) {
     var d = cidade(dest);
     document.getElementById('bvResultados').innerHTML = ''
-      + secao(1, '✈️', 'Passagens aéreas', 'Menor tarifa registrada agora — o botão abre a mesma oferta.', '<div id="bvPassagens"></div>')
+      + secao(1, '✈️', 'Passagens aéreas', 'Menor tarifa registrada agora — o botão abre a mesma oferta.', '<div id="bvPassagens"></div>', '#bvAlerta', '📬 Alerta de preço')
       + secao(2, '🏨', 'Hotéis em ' + d, 'Curadoria própria e Booking com cancelamento grátis.', '<div class="bv-row" id="bvHoteis"></div>', 'hospedagens.html', 'Ver hospedagens')
       + secao(3, '🎟️', 'Atrações em ' + d, 'Ingressos, tours e experiências com guia local.', linha(d, 'atr'), 'atracoes.html', 'Ver atrações')
       + secao(4, '🧳', 'Fechando a viagem', 'Carro, internet e seguro com desconto de parceiro.', linha(d, 'fim'), '', '');
@@ -199,6 +203,8 @@
       if (as[i].__bv) continue; as[i].__bv = 1;
       as[i].addEventListener('click', function () { trilha(this.getAttribute('data-bv') || this.textContent.trim()); });
     }
+    ligarAlertas();
+
     var tg = document.querySelectorAll('#bvResultados .bv-toggle');
     for (var k = 0; k < tg.length; k++) {
       if (tg[k].__bv) continue; tg[k].__bv = 1;
@@ -212,6 +218,42 @@
     }
   }
 
+
+  /* botão de alerta em cada oferta: leva ao formulário já com data e preço-alvo */
+  function ligarAlertas() {
+    var f0 = document.querySelector('#bvPassagens form.ptv-alerta');
+    if (f0 && !f0.id) f0.id = 'bvAlerta';
+    var botoes = document.querySelectorAll('#bvPassagens .ptv-al');
+    for (var i = 0; i < botoes.length; i++) {
+      if (botoes[i].__bv) continue; botoes[i].__bv = 1;
+      botoes[i].addEventListener('click', function (ev) {
+        ev.preventDefault();
+        var f = document.querySelector('#bvPassagens form.ptv-alerta');
+        if (!f) return;
+        if (!f.id) f.id = 'bvAlerta';
+        var ida = this.getAttribute('data-ida'), volta = this.getAttribute('data-volta');
+        var preco = parseInt(this.getAttribute('data-preco'), 10) || 0;
+        f.setAttribute('data-ida', ida);
+        f.setAttribute('data-volta', volta || '');
+        var alvo = f.querySelector('input[name=alvo]');
+        if (alvo && preco) alvo.value = String(Math.max(50, Math.round(preco * 0.95 / 10) * 10));
+        var msg = f.querySelector('.ptv-alerta-msg');
+        if (msg && !msg.classList.contains('ok')) {
+          msg.className = 'ptv-alerta-msg ok';
+          msg.textContent = 'Alerta para ' + dataBR(ida) + (volta ? ' → ' + dataBR(volta) : '') +
+            ' abaixo de R$ ' + (alvo ? alvo.value : preco) + '. Confirme o e-mail abaixo.';
+        }
+        f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        var em = f.querySelector('input[name=email]');
+        if (em) setTimeout(function () { em.focus(); }, 350);
+      });
+    }
+  }
+
+  function dataBR(iso) {
+    var m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    return m ? m[3] + '/' + m[2] : (iso || '');
+  }
 
   /* ---------- calendário de preços do mês (estilo Google Voos) ---------- */
   var PRECOS_CACHE = null, PRECOS_PEDIDO = false, CAL_ESTADO = { mes: null, mesas: [], rota: null, idd: '' };
