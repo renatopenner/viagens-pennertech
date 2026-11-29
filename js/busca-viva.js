@@ -83,7 +83,7 @@
     + '.botoes-modos-box,#painelSuper,#painelVoos,#painelCat{display:none!important}'
     + '#bvPassagens .ptv-barra,#bvPassagens .ptv-servicos{display:none!important}'
     + '#bvPassagens .ptv-card{margin-top:0}'
-    + '.bv-topnav{order:9;width:100%;display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px;padding:9px 2px 2px;border-top:1px solid var(--card-borda,#e5ebf2)}'
+    + '.bv-topnav{order:9;width:100%;display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:14px;padding:10px 0 2px;border-top:1px solid var(--card-borda,#e5ebf2)}'
     + '.bv-topnav a,.bv-topnav button{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid var(--card-borda,#e5ebf2);background:var(--bg2,#f8fafc);color:var(--texto,#0f172a);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;font-family:inherit;text-decoration:none;cursor:pointer;transition:.15s}'
     + '.bv-topnav a:hover,.bv-topnav button:hover{border-color:var(--acento,#0284c7);color:var(--acento,#0284c7)}'
     + '.bv-topnav a.ativo,.bv-topnav a[aria-current=page]{background:var(--acento,#0284c7);border-color:var(--acento,#0284c7);color:#fff}'
@@ -156,6 +156,7 @@
         chip('🛡️', 'Seguro viagem', 'Melhor Seguro', awin(AFF.seguroMid, 'https://www.melhorseguro.com.br/'))
       ];
       extra = '<div class="bv-row bv-mais" hidden id="bvMaisFim">'
+        + chip('🎒', 'Pacotes de viagem', 'Decolar · aéreo + hotel', awin('102459', 'https://www.decolar.com/pacotes/'))
         + chip('🚙', 'Localiza', 'Retirada no aeroporto', awin('106065', 'https://www.localiza.com/brasil/pt-br'))
         + chip('🚗', 'Unidas', 'Tarifas no Brasil', awin('70066', 'https://www.unidas.com.br/'))
         + chip('📱', 'eSIM Europa', '30 dias de dados', awin(AFF.esimMid, 'https://esimprime.com/'))
@@ -318,15 +319,15 @@
       if (it.busca) {
         html += '<button type="button" class="bv-nav-busca">' + it.t + '</button>';
       } else {
-        var alvo = it.href.split('#')[0];
-        var ativo = alvo && alvo === atual ? ' class="ativo" aria-current="page"' : '';
+        var ativo = (it.href.indexOf('#') === -1 && it.href === atual) ? ' class="ativo" aria-current="page"' : '';
         html += '<a href="' + it.href + '"' + ativo + '>' + it.t + '</a>';
       }
     }
     nav.innerHTML = html;
     var antigo = document.querySelector('.pilares-navegacao-wrap');
     if (antigo && antigo.parentNode) antigo.parentNode.removeChild(antigo);
-    header.appendChild(nav);
+    var linha = header.querySelector('.wrap') || header;
+    linha.appendChild(nav);
     var btn = nav.querySelector('.bv-nav-busca');
     if (btn) btn.addEventListener('click', function () {
       var host = document.getElementById('bv-busca');
