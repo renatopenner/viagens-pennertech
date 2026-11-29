@@ -242,7 +242,9 @@
       '<div class="ptv-datas">' + datas + ' · 1 passageiro · econômica</div>';
 
     if (rota && rota.ofertas && rota.ofertas.length) {
-      var melhores = rota.ofertas.filter(function (x) { return x.preco; }).slice(0, 4);
+      // 10 melhores ofertas registradas desta rota, da mais barata para a mais cara
+      var melhores = rota.ofertas.filter(function (x) { return x.preco; })
+        .sort(function (a, b) { return a.preco - b.preco; }).slice(0, 10);
       var m0 = melhores[0];
       html += '<div class="ptv-mini"><b>' + brl(m0.preco) + '</b>' +
         '<em>menor tarifa registrada · ' + dataBR(m0.ida) + (m0.volta ? ' → ' + dataBR(m0.volta) : '') +
@@ -251,9 +253,12 @@
         '<a class="ptv-a ptv-a-prim" href="' + linkTarifa(m0.link) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Ver esta tarifa no Aviasales →</a>' +
         '<a class="ptv-a ptv-a-sec" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Mesmas datas na Trip.com</a>' +
         '</div>';
+      html += '<div class="ptv-tab-cap">' + (melhores.length > 1
+        ? (melhores.length === 10 ? '10 melhores ofertas registradas' : melhores.length + ' ofertas registradas desta rota')
+        : 'Oferta registrada') + ' — da mais barata para a mais cara</div>';
       html += '<table class="ptv-tab">';
-      melhores.forEach(function (o) {
-        html += '<tr><td>' + dataBR(o.ida) + (o.volta ? ' → ' + dataBR(o.volta) : ' <em style="font-style:normal;font-size:.72rem;color:var(--texto-sub)">(só ida)</em>') + '</td>' +
+      melhores.forEach(function (o, idx) {
+        html += '<tr' + (idx === 0 ? ' class="ptv-tr-top"' : '') + '><td>' + dataBR(o.ida) + (o.volta ? ' → ' + dataBR(o.volta) : ' <em style="font-style:normal;font-size:.72rem;color:var(--texto-sub)">(só ida)</em>') + '</td>' +
           '<td>' + esc(o.cia || '') + '</td>' +
           '<td>' + (o.escalas === 0 ? 'direto' : o.escalas + ' escala(s)') + '</td>' +
           '<td class="p">' + brl(o.preco) + '</td>' +
