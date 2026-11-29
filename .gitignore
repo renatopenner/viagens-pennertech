@@ -1,3 +1,4 @@
 logs/
 __pycache__/
 *.tmp
+dados/precos.json.bak

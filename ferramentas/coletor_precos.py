@@ -225,7 +225,7 @@ def salvar(dados):
             antigo = json.load(open(SAIDA, encoding="utf-8"))
             novos_preco = sum(1 for v in dados.get("rotas", {}).values() if v.get("menor"))
             velhos_preco = sum(1 for v in antigo.get("rotas", {}).values() if v.get("menor"))
-            if velhos_preco >= novos_preco:
+            if velhos_preco >= 0.5 * max(novos_preco, 1):
                 json.dump(antigo, open(SAIDA + ".bak", "w", encoding="utf-8"), ensure_ascii=False)
     except Exception:
         pass
