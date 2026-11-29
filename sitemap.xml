@@ -14,7 +14,9 @@
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-vitoria.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-balneario-camboriu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-sao-paulo.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-salvador.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-vitoria.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-recife.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-goiania.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-florianopolis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-cuiaba.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -23,13 +25,19 @@
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-salvador.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-foz-do-iguacu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-fortaleza.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-sao-paulo.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-porto-seguro.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-campo-grande.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-recife.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-sao-paulo.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-fortaleza.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-salvador.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-curitiba.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-fortaleza.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-porto-seguro.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-salvador.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-salvador.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-recife.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-foz-do-iguacu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-teresina.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-sao-luis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -37,71 +45,121 @@
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-natal.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-porto-alegre.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-brasilia.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-sao-luis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-curitiba.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-rio-de-janeiro.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-fortaleza.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-sao-paulo.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-brasilia.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-sao-luis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-foz-do-iguacu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-porto-seguro.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-recife.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-rio-de-janeiro.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-natal.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-recife.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-sao-paulo.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-porto-alegre.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-maceio.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-manaus.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-natal.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-vitoria.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-belo-horizonte.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-brasilia.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-brasilia.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-brasilia.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-rio-de-janeiro.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-rio-de-janeiro.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-maceio.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-balneario-camboriu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-maceio.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-campo-grande.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-joao-pessoa.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-sao-paulo.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-ilheus.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-florianopolis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-vitoria.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-florianopolis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-sao-luis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-rio-de-janeiro.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-porto-alegre.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-maceio.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-foz-do-iguacu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-santiago.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-buenos-aires.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-joao-pessoa.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-natal.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-jericoacoara.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-goiania.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-balneario-camboriu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-natal.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-ilheus.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-buenos-aires.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-maraba.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-teresina.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-joao-pessoa.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-belo-horizonte.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-foz-do-iguacu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-manaus.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-santarem.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-lima.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-santiago.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-fortaleza.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-montevideu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-florianopolis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-belo-horizonte.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-manaus.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-porto-alegre.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-montevideu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-ilheus.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-teresina.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-recife.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-curitiba.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-natal.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-porto-velho.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-joao-pessoa.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-miami.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-florianopolis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-buenos-aires.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-manaus.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-santiago.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-goiania.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-santiago.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-sao-luis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-goiania.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-campo-grande.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-balneario-camboriu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-montevideu.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-buenos-aires.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-florianopolis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-santiago.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-lima.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-porto-alegre.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-sao-luis.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-lima.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-campo-grande.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-cusco.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/belem-cuiaba.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-macapa.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-orlando.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-bogota.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-cusco.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-punta-cana.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-madri.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-orlando.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-miami.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-bogota.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-miami.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-bogota.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-nova-york.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-lisboa.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-lisboa.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-miami.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-orlando.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-lisboa.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-cancun.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-nova-york.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-madri.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-barcelona.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-miami.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-paris.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -109,6 +167,8 @@
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-milao.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-orlando.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-milao.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-miami.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/fortaleza-punta-cana.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-roma.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-frankfurt.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-istambul.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -117,9 +177,11 @@
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-veneza.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-dubai.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-dublin.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-paris.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-lisboa.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-barcelona.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-cancun.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/recife-porto.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-dubai.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-frankfurt.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-frankfurt.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -128,8 +190,11 @@
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-toquio.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-barcelona.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-madri.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-dublin.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/salvador-roma.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-porto.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-istambul.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://viagens.pennertech.com.br/rotas/manaus-porto.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/sao-paulo-amsterda.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/rio-de-janeiro-toquio.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://viagens.pennertech.com.br/rotas/brasilia-paris.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
