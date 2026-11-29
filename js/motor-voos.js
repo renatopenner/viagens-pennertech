@@ -275,12 +275,27 @@
         '</div>';
     }
 
+    html += '<form class="ptv-alerta" data-orig="' + esc(orig) + '" data-dest="' + esc(dest) + '" data-ida="' + ida +
+      '" data-volta="' + (volta || '') + '" data-nome="' + esc(destNome) + '">' +
+      '<div class="ptv-alerta-txt"><b>📬 Me avise quando o preço cair</b>' +
+      '<span>Uma verificação por dia. E-mail só quando houver queda real. Cancele quando quiser.</span></div>' +
+      '<div class="ptv-alerta-campos">' +
+      '<input type="email" name="email" placeholder="seu@email.com" autocomplete="email" required>' +
+      '<input type="text" name="alvo" inputmode="numeric" placeholder="Alvo em R$ (opcional)">' +
+      '<button type="submit">Criar alerta</button></div>' +
+      '<div class="ptv-alerta-msg" role="status"></div></form>';
+
     html += '<div style="margin-top:18px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--texto-sub,#5b7286)">Complete a viagem</div>';
     html += blocoServicos(destNome, ida, volta);
     html += '<div class="ptv-nota">O PennerTech Viagens recebe comissão dos parceiros quando você reserva por estes links, ' +
       'sem custo extra para você. Não emitimos passagens: a compra é concluída no site do parceiro.</div>';
     html += '</div>';
     alvo.innerHTML = html;
+
+    if (window.PTVAlerta) {
+      var forms = alvo.querySelectorAll('form.ptv-alerta');
+      for (var f = 0; f < forms.length; f++) window.PTVAlerta.montar(forms[f]);
+    }
 
     var botoes = alvo.querySelectorAll('a[data-parceiro]');
     for (var i = 0; i < botoes.length; i++) {

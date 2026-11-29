@@ -178,6 +178,7 @@ def pagina(titulo, descricao, url, corpo, jsonld=""):
 Ao reservar por um link do site, podemos receber comissão, sem custo adicional para você. Os preços são confirmados no site do parceiro no momento da compra.
 <a href="../privacidade.html" style="color:var(--texto-sub)">Privacidade e afiliados</a>.
 </div></footer>
+<script src="../js/alertas.js?v=20261129_v23"></script>
 <script src="../js/consentimento.js?v=20261129_v23"></script>
 </body></html>""" % (titulo, descricao, url, titulo, descricao, url, ESTILO, jsonld, corpo)
 
@@ -192,6 +193,24 @@ def cartao_hotel(dest_nome, checkin, checkout):
         af.booking_hotel(dest_nome, checkin, checkout), dest_nome,
         af.viator("searchProducts?text=" + dest_nome.replace(" ", "%20")), dest_nome,
         af.esim("europe"), af.seguro())
+
+
+def cartao_alerta(o, d, nome_d, ida, volta, preco):
+    alvo_sugerido = int(round(preco * 0.9 / 10.0) * 10)
+    return """<form class="ptv-alerta rot-alerta" data-orig="%s" data-dest="%s" data-ida="%s" data-volta="%s" data-nome="%s">
+  <div class="ptv-alerta-txt">
+    <b>📬 Me avise quando o preço cair</b>
+    <span>Verificamos esta rota uma vez por dia e só enviamos e-mail quando houver queda de verdade (ou quando bater seu alvo).</span>
+  </div>
+  <div class="ptv-alerta-campos">
+    <input type="email" name="email" placeholder="seu@email.com" autocomplete="email" required>
+    <input type="text" name="alvo" inputmode="numeric" placeholder="Alvo: R$ %d (opcional)">
+    <button type="submit">Criar alerta</button>
+  </div>
+  <div class="ptv-alerta-msg" role="status"></div>
+  <div class="ptv-alerta-fina">Duplo opt-in: você recebe um e-mail de confirmação e só ativa se clicar no link.
+    Pode pausar ou cancelar em um clique, a qualquer momento. Seus dados não são vendidos nem compartilhados.</div>
+</form>""" % (o, d, ida, volta or "", nome_d, alvo_sugerido)
 
 
 def gerar_rota(chave, rota, info_dest):
@@ -318,6 +337,8 @@ informou e o botão ao lado abre exatamente essa tarifa.</p>
 <h2 class="rot-h2">Complete a viagem</h2>
 %s
 
+%s
+
 <h2 class="rot-h2">Perguntas frequentes</h2>
 <div class="rot-faq">%s</div>
 
@@ -334,7 +355,9 @@ diretamente no site do parceiro. Companhias observadas: %s.
        "https://tp.media/r?marker=%s&p=%s&u=%s" % (af.MARKER, af.P_AVIASALES, melhor["link"].replace(" ", "%20")),
        "%s-%s" % (o, d),
        af.trip_voos(o, d, ida, volta), "%s-%s" % (o, d),
-       linhas, meses, cartao_hotel(nome_d, ida, volta or ida), faq_html, coletado or "hoje", cias_txt)
+       linhas, meses, cartao_hotel(nome_d, ida, volta or ida),
+       cartao_alerta(o, d, nome_d, ida, volta, melhor["preco"]),
+       faq_html, coletado or "hoje", cias_txt)
 
     html = pagina(titulo, descricao, url, corpo, jsonld)
     with open(os.path.join(SAIDA_DIR, nome_arq), "w", encoding="utf-8") as f:
