@@ -30,6 +30,12 @@
     + '#bv-busca{margin:22px auto 0;max-width:1180px;text-align:left}'
     + '#bv-busca .bv-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;background:var(--card,#fff);border:1px solid var(--card-borda,#e5ebf2);border-radius:18px;padding:14px 16px;box-shadow:0 12px 30px rgba(0,0,0,.06)}'
     + '#bv-busca .bv-col{display:flex;flex-direction:column;gap:5px;min-width:150px;flex:1}'
+    + '#bv-busca .bv-col{position:relative}'
+    + '#bv-busca .bv-sug{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:40;background:var(--card,#fff);border:1px solid rgba(15,23,42,.12);border-radius:12px;box-shadow:0 12px 28px rgba(15,23,42,.16);padding:6px;max-height:min(264px,50vh);overflow:auto;-webkit-overflow-scrolling:touch}'
+    + '#bv-busca .bv-sug[hidden]{display:none}'
+    + '#bv-busca .bv-sug button{display:block;width:100%;text-align:left;padding:11px 12px;border:0;background:none;border-radius:8px;font-family:inherit;font-size:14px;font-weight:600;color:var(--texto,#1c1917);cursor:pointer}'
+    + '#bv-busca .bv-sug button:hover,#bv-busca .bv-sug button.sel{background:rgba(2,132,199,.08)}'
+    + '#bv-busca .bv-sug button b{font-weight:800;color:var(--acento,#0284c7)}'
     + '#bv-busca .bv-col.bv-o{flex:1.2}#bv-busca .bv-col.bv-d{flex:1.6}#bv-busca .bv-col.bv-dt{flex:.9;min-width:130px}'
     + '#bv-busca label{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--texto-sub,#64748b)}'
     + '#bv-busca input{width:100%;border:1px solid var(--card-borda,#e5ebf2);background:var(--bg2,#f8fafc);color:var(--texto,#0f172a);border-radius:12px;padding:12px 13px;font-size:14px;font-weight:600;font-family:inherit}'
@@ -615,22 +621,82 @@
     });
   }
 
+  /* autocomplete próprio: funciona no celular, onde o <datalist> não abre */
+  function ligarSugestoes(idInput, idBox) {
+    var inp = document.getElementById(idInput), box = document.getElementById(idBox);
+    if (!inp || !box) return;
+    var itens = [], sel = -1;
+    var norm = function (t) {
+      return String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    };
+    function fechar() { box.hidden = true; box.innerHTML = ''; sel = -1; itens = []; }
+    function marcar(i) {
+      var bs = box.querySelectorAll('button');
+      for (var k = 0; k < bs.length; k++) bs[k].classList.toggle('sel', k === i);
+      sel = i;
+    }
+    function escolher(i) {
+      if (!itens[i]) return;
+      inp.value = itens[i];
+      fechar();
+    }
+    function abrir() {
+      var q = norm(inp.value.trim());
+      if (q.length < 2) { fechar(); return; }
+      var achados = [];
+      for (var i = 0; i < DESTINOS.length && achados.length < 8; i++) {
+        var d = DESTINOS[i], pos = norm(d).indexOf(q);
+        if (pos > -1) achados.push({ t: d, p: pos, q: q.length });
+      }
+      // começa pelos que batem no início do nome
+      achados.sort(function (a, b) { return (a.p - b.p) || a.t.length - b.t.length; });
+      itens = achados.map(function (a) { return a.t; });
+      if (!itens.length) { fechar(); return; }
+      box.innerHTML = achados.slice(0, 8).map(function (a) {
+        var t = a.t, ini = a.p, fim = a.p + a.q;
+        return '<button type="button" data-i="' + itens.indexOf(t) + '">' +
+          t.slice(0, ini) + '<b>' + t.slice(ini, fim) + '</b>' + t.slice(fim) + '</button>';
+      }).join('');
+      box.hidden = false;
+      sel = -1;
+    }
+    inp.addEventListener('input', abrir);
+    inp.addEventListener('focus', abrir);
+    inp.addEventListener('keydown', function (e) {
+      if (box.hidden) return;
+      if (e.key === 'ArrowDown') { e.preventDefault(); marcar(Math.min(itens.length - 1, sel + 1)); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); marcar(Math.max(0, sel - 1)); }
+      else if (e.key === 'Enter' && sel > -1) { e.preventDefault(); e.stopPropagation(); escolher(sel); }
+      else if (e.key === 'Escape') { fechar(); }
+    }, true);
+    box.addEventListener('pointerdown', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      e.preventDefault();
+      escolher(parseInt(b.getAttribute('data-i'), 10));
+    });
+    document.addEventListener('click', function (e) {
+      if (e.target !== inp && !box.contains(e.target)) fechar();
+    });
+  }
+
   function iniciar() {
     montarMenu();
     var host = document.getElementById('bv-busca');
     if (!host) return;
     est();
-    var dl = '<datalist id="bvDestinos">' + DESTINOS.map(function (x) { return '<option value="' + x + '">'; }).join('') + '</datalist>';
-    host.innerHTML = dl
+    host.innerHTML = ''
       + '<div class="bv-bar">'
-      + '<div class="bv-col bv-o"><label>Origem</label><input id="bvOrig" list="bvDestinos" placeholder="De onde você sai?" value="Belém (BEL), PA"></div>'
-      + '<div class="bv-col bv-d"><label>Destino</label><input id="bvDest" list="bvDestinos" placeholder="Para onde você vai? (Roma, Gramado, Salvador...)" autocomplete="off"></div>'
+      + '<div class="bv-col bv-o"><label>Origem</label><input id="bvOrig" placeholder="De onde você sai?" value="Belém (BEL), PA" autocomplete="off" autocapitalize="words" spellcheck="false"><div class="bv-sug" id="bvSugO" hidden></div></div>'
+      + '<div class="bv-col bv-d"><label>Destino</label><input id="bvDest" placeholder="Para onde você vai? (Roma, Gramado, Salvador...)" autocomplete="off" autocapitalize="words" spellcheck="false"><div class="bv-sug" id="bvSugD" hidden></div></div>'
       + '<div class="bv-col bv-dt"><label>Ida</label><input id="bvIda" type="date"></div>'
       + '<div class="bv-col bv-dt"><label>Volta <span class="bv-opc">(opcional)</span></label><input id="bvVolta" type="date"></div>'
       + '<button type="button" class="bv-btn" id="bvBtn">Buscar</button>'
       + '</div>'
       + '<div id="bvResultados" aria-live="polite"></div>';
 
+    ligarSugestoes('bvOrig', 'bvSugO');
+    ligarSugestoes('bvDest', 'bvSugD');
     document.getElementById('bvBtn').addEventListener('click', buscar);
     var campos = ['bvOrig', 'bvDest', 'bvIda', 'bvVolta'];
     for (var i = 0; i < campos.length; i++) {
