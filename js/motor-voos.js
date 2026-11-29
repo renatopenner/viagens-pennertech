@@ -119,9 +119,22 @@
       .then(fim);
   }
 
-  function rotaDe(o, d) {
+  function rotaDe(o, d, nome) {
     if (!PRECOS || !PRECOS.rotas) return null;
-    return PRECOS.rotas[o + '-' + d] || null;
+    var exata = PRECOS.rotas[o + '-' + d];
+    if (exata) return exata;
+    // o coletor guarda pelo aeroporto (BEL-GRU); a busca pode trazer a cidade (SAO)
+    var alvo = String(nome || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    var achou = null;
+    for (var k in PRECOS.rotas) {
+      var r = PRECOS.rotas[k];
+      if (!r || r.o !== o) continue;
+      var rn = String(r.nome || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+      if (r.d === d || (alvo && rn === alvo)) {
+        if (!achou || (r.ofertas || []).length > (achou.ofertas || []).length) achou = r;
+      }
+    }
+    return achou;
   }
   function paginaDe(o, d) {
     if (!PUBLICADAS || !PUBLICADAS.rotas) return null;
@@ -234,7 +247,7 @@
   function renderBusca(orig, dest, destNome, ida, volta) {
     var alvo = document.getElementById('ptvResultadosV23');
     if (!alvo) return;
-    var rota = rotaDe(orig, dest);
+    var rota = rotaDe(orig, dest, destNome);
     var pagina = paginaDe(orig, dest);
     var titulo = esc(orig) + ' → ' + esc(destNome) + ' (' + esc(dest) + ')';
     var datas = dataBR(ida) + (volta ? ' → ' + dataBR(volta) : ' · só ida');
