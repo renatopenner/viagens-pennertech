@@ -56,6 +56,8 @@
     + '.bv-cta{display:inline-flex;align-items:center;gap:8px;margin-top:14px;border-radius:12px;padding:11px 18px;background:rgba(var(--acento-rgb,2,132,199),.1);color:var(--acento,#0284c7);font-size:13px;font-weight:800;text-decoration:none}'
     + '.bv-vazio{font-size:13px;color:var(--texto-sub,#64748b)}'
     + '.botoes-modos-box,#painelSuper,#painelVoos,#painelCat{display:none!important}'
+    + '#bvPassagens .ptv-barra,#bvPassagens .ptv-servicos{display:none!important}'
+    + '#bvPassagens .ptv-card{margin-top:0}'
     + '@media(max-width:760px){#bv-busca .bv-btn{width:100%}#bv-busca .bv-col.bv-dt{min-width:0;flex:1}}';
 
   function est() {
@@ -125,6 +127,16 @@
     var box = document.getElementById('ptvBoxV23');
     var alvo = document.getElementById('bvPassagens');
     if (box && alvo && !alvo.contains(box)) { box.style.margin = '0'; alvo.appendChild(box); }
+    // tira os blocos do motor que agora vivem nas minhas seções 3 e 4
+    if (box) {
+      var res = document.getElementById('ptvResultadosV23');
+      if (res) {
+        for (var j = 0; j < res.children.length; j++) {
+          var el = res.children[j], txt = (el.textContent || '').trim();
+          if (el.className === 'ptv-servicos' || /^Complete a viagem/i.test(txt)) el.style.display = 'none';
+        }
+      }
+    }
     var rotas = document.getElementById('secRotasHome');
     if (rotas && alvo && !alvo.contains(rotas)) { rotas.style.display = 'block'; alvo.appendChild(rotas); }
 
