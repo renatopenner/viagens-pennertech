@@ -45,12 +45,25 @@
 
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
+      // a data gravada na pagina envelhece: se ja passou (ou esta a menos de 3 dias),
+      // usa uma data valida em vez de o Worker recusar o cadastro
+      var hoje = new Date();
+      hoje.setHours(0, 0, 0, 0);
+      var minimo = new Date(hoje.getTime() + 4 * 86400000);
+      var ida = form.dataset.ida || '';
+      var dtIda = /^\d{4}-\d{2}-\d{2}$/.test(ida) ? new Date(ida + 'T00:00:00') : null;
+      if (!dtIda || isNaN(dtIda) || dtIda < minimo) {
+        ida = new Date(hoje.getTime() + 30 * 86400000).toISOString().slice(0, 10);
+      }
+      var volta = form.dataset.volta || '';
+      if (volta && !(volta > ida)) volta = '';
+
       var dados = {
         email: (email.value || '').trim(),
         origem: form.dataset.orig,
         destino: form.dataset.dest,
-        ida: form.dataset.ida,
-        volta: form.dataset.volta || '',
+        ida: ida,
+        volta: volta,
         destino_nome: form.dataset.nome || ''
       };
       if (alvo && alvo.value) dados.alvo = Number(alvo.value);
