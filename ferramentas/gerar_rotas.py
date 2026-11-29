@@ -187,7 +187,7 @@ Ao reservar por um link do site, podemos receber comissão, sem custo adicional 
 </div></footer>
 <script src="../js/alertas.js?v=20261129_v23"></script>
 <script src="../js/consentimento.js?v=20261129_v23"></script>
-</body></html>""" % (titulo, descricao, url, titulo, descricao, url, ESTILO, jsonld, corpo)
+<script src="../img/fix-imgs.js"></script>\n</body></html>""" % (titulo, descricao, url, titulo, descricao, url, ESTILO, jsonld, corpo)
 
 
 def cartao_hotel(dest_nome, checkin, checkout):

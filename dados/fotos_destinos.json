@@ -3042,5 +3042,26 @@
   "credito": "Wikimedia Commons",
   "ok": true,
   "idioma": "commons"
+ },
+ "Machu Picchu": {
+  "arquivo": "img/aguas-calientes-machu-picchu-hotel.jpg",
+  "pagina": "Machu Picchu",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "manual"
+ },
+ "Uyuni": {
+  "arquivo": "img/salar-de-uyuni-bolivia.jpg",
+  "pagina": "Uyuni",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "manual"
+ },
+ "Cartagena": {
+  "arquivo": "img/cartagena-centro-historico.jpg",
+  "pagina": "Cartagena",
+  "credito": "Wikimedia Commons",
+  "ok": true,
+  "idioma": "manual"
  }
 }

@@ -1,0 +1,1 @@
+(function(){document.addEventListener('error',function(e){var i=e.target;if(!i||i.tagName!=='IMG')return;var s=i.getAttribute('src')||'';if(s.indexOf('rt=1')>-1||/^data:/.test(s))return;i.setAttribute('src',s.split('?')[0]+'?rt=1&v='+Date.now());},true);})();
