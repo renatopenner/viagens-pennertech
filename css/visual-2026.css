@@ -180,3 +180,14 @@ mark,.luxe-hero mark{background:linear-gradient(180deg,transparent 60%,rgba(0,18
   .hotel-action-link{max-width:100%;text-align:left;flex:1 0 100%}
   .hotel-price-luxe{font-size:19px}
 }
+
+/* rodapé do cartão: respiro à direita e quebra segura */
+.hotel-footer-luxe{padding-right:2px}
+.hotel-action-link{overflow-wrap:anywhere;hyphens:auto}
+
+/* realce: garante traço (não bloco sólido) nos dois temas */
+mark,.luxe-hero mark{background-color:transparent!important;
+  background-image:linear-gradient(180deg,transparent 60%,rgba(0,180,216,.26) 60%)!important;
+  padding:0 2px!important;color:inherit!important;font-style:normal!important}
+[data-tema="escuro"] mark,[data-tema="escuro"] .luxe-hero mark{
+  background-image:linear-gradient(180deg,transparent 60%,rgba(76,214,251,.28) 60%)!important}
