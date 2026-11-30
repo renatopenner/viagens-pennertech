@@ -164,6 +164,8 @@ def pagina(titulo, descricao, url, corpo, jsonld=""):
 <meta property="og:url" content="%s">
 <meta property="og:site_name" content="PennerTech Viagens">
 <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/visual-2026.css?v=2026d">
+<link rel="stylesheet" href="../css/stitch-hero.css?v=1">
 <style>%s</style>
 %s
 </head>
@@ -187,7 +189,8 @@ Ao reservar por um link do site, podemos receber comissão, sem custo adicional 
 </div></footer>
 <script src="../js/alertas.js?v=20261129_v23"></script>
 <script src="../js/consentimento.js?v=20261129_v23"></script>
-<script src="../img/fix-imgs.js"></script>\n</body></html>""" % (titulo, descricao, url, titulo, descricao, url, ESTILO, jsonld, corpo)
+<script src="../img/fix-imgs.js"></script>
+<script src="../js/stitch-ui.js?v=1" defer></script>\n</body></html>""" % (titulo, descricao, url, titulo, descricao, url, ESTILO, jsonld, corpo)
 
 
 def cartao_hotel(dest_nome, checkin, checkout):
@@ -325,8 +328,8 @@ def gerar_rota(chave, rota, info_dest, fotos=None):
     </div>
     <div class="rot-selos">
       <span class="rot-selo">Coletado em %s</span>
-      <span class="rot-selo">%d tarifas registradas</span>
-      <span class="rot-selo">%d datas diferentes</span>
+      <span class="rot-selo">%s</span>
+      <span class="rot-selo">%s</span>
     </div>
   </div>
   <div class="rot-ctas">
@@ -363,7 +366,9 @@ diretamente no site do parceiro. Companhias observadas: %s.
 """ % (h1, foto_dest, h1, trecho, brl(melhor["preco"]),
        data_longa(ida), (" → " + data_longa(volta)) if volta else "",
        CIAS.get(melhor.get("cia"), melhor.get("cia") or ""), escalas_txt(melhor),
-       coletado or "hoje", len(ofertas), len({x["ida"] for x in ofertas}),
+       coletado or "hoje",
+       "%d tarifa%s registrada%s" % (len(ofertas), "" if len(ofertas) == 1 else "s", "" if len(ofertas) == 1 else "s"),
+       "%d data%s diferent%s" % (len({x["ida"] for x in ofertas}), "" if len({x["ida"] for x in ofertas}) == 1 else "s", "e" if len({x["ida"] for x in ofertas}) == 1 else "es"),
        "https://tp.media/r?marker=%s&p=%s&u=%s" % (af.MARKER, af.P_AVIASALES, melhor["link"].replace(" ", "%20")),
        "%s-%s" % (o, d),
        af.trip_voos(o, d, ida, volta), "%s-%s" % (o, d),
