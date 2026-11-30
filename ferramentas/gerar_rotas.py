@@ -183,9 +183,9 @@ def pagina(titulo, descricao, url, corpo, jsonld=""):
 </div></main>
 <footer style="border-top:1px solid var(--card-borda);padding:22px 0;margin-top:20px">
 <div class="rot-wrap" style="font-size:.78rem;color:var(--texto-sub);line-height:1.7">
-<strong style="color:var(--texto)">PennerTech Viagens</strong> — participa de programas de afiliados (Awin/Trip.com, Travelpayouts/Aviasales, Booking.com e Viator).
+<strong>PennerTech Viagens</strong> — participa de programas de afiliados (Awin/Trip.com, Travelpayouts/Aviasales, Booking.com e Viator).
 Ao reservar por um link do site, podemos receber comissão, sem custo adicional para você. Os preços são confirmados no site do parceiro no momento da compra.
-<a href="../privacidade.html" style="color:var(--texto-sub)">Privacidade e afiliados</a>.
+<a href="../privacidade.html">Privacidade e afiliados</a>.
 </div></footer>
 <script src="../js/alertas.js?v=20261129_v23"></script>
 <script src="../js/consentimento.js?v=20261129_v23"></script>

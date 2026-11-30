@@ -152,6 +152,9 @@ body.tem-hero .luxe-hero{
   padding-bottom:2px
 }
 
+.rot-selo,.rot-meta,.rot-nav a,.rot-breadcrumb,footer,.card-badge-pill,
+.hotel-meta,.hotel-price-luxe small,.preco .de,.rodape,.rot-topo .rot-logo{word-spacing:.14em}
+
 .luxe-stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 24px!important}
 .luxe-stat{
   display:flex;align-items:baseline;gap:9px;
@@ -162,7 +165,7 @@ body.tem-hero .luxe-hero{
   box-shadow:0 10px 26px rgba(0,0,0,.18)
 }
 .luxe-stat b{font-size:21px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1}
-.luxe-stat span{font-size:12px;font-weight:600;color:rgba(255,255,255,.82)}
+.luxe-stat span{font-size:12px;font-weight:600;color:rgba(255,255,255,.82);letter-spacing:0;word-spacing:.22em}
 
 .luxe-hero .luxe-sub{
   color:rgba(255,255,255,.9)!important;
@@ -307,6 +310,9 @@ main.wrap{counter-reset:sec}
 body.tem-hero footer, footer{
   border-top:1px solid var(--linha,#f0e5de)
 }
+footer strong,footer b{color:#fff8f5!important}
+footer a{color:#8ee6fb!important}
+footer a:hover{color:#c9f4ff!important}
 
 /* ==========================================================================
    6. PÁGINAS DE ROTA (rotas/*.html) — mesma linguagem, sem foto
@@ -342,7 +348,10 @@ body.tem-hero footer, footer{
     background-position:center,center,58% 50%
   }
   .luxe-hero .luxe-title{font-size:clamp(27px,7.4vw,34px)!important;max-width:none!important}
-  .luxe-stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 24px!important}
+  .rot-selo,.rot-meta,.rot-nav a,.rot-breadcrumb,footer,.card-badge-pill,
+.hotel-meta,.hotel-price-luxe small,.preco .de,.rodape,.rot-topo .rot-logo{word-spacing:.14em}
+
+.luxe-stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 24px!important}
 .luxe-stat{
   display:flex;align-items:baseline;gap:9px;
   background:rgba(255,255,255,.12);
@@ -352,7 +361,7 @@ body.tem-hero footer, footer{
   box-shadow:0 10px 26px rgba(0,0,0,.18)
 }
 .luxe-stat b{font-size:21px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1}
-.luxe-stat span{font-size:12px;font-weight:600;color:rgba(255,255,255,.82)}
+.luxe-stat span{font-size:12px;font-weight:600;color:rgba(255,255,255,.82);letter-spacing:0;word-spacing:.22em}
 
 .luxe-hero .luxe-sub{font-size:14.5px!important;margin-bottom:22px!important}
   .luxe-hero #bv-busca .bv-bar{border-radius:18px!important;padding:10px!important}
