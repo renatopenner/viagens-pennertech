@@ -165,7 +165,7 @@ def pagina(titulo, descricao, url, corpo, jsonld=""):
 <meta property="og:site_name" content="PennerTech Viagens">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="stylesheet" href="../css/visual-2026.css?v=2026d">
-<link rel="stylesheet" href="../css/stitch-hero.css?v=1">
+<link rel="stylesheet" href="../css/stitch-hero.css?v=2">
 <style>%s</style>
 %s
 </head>
@@ -190,7 +190,7 @@ Ao reservar por um link do site, podemos receber comissão, sem custo adicional 
 <script src="../js/alertas.js?v=20261129_v23"></script>
 <script src="../js/consentimento.js?v=20261129_v23"></script>
 <script src="../img/fix-imgs.js"></script>
-<script src="../js/stitch-ui.js?v=1" defer></script>\n</body></html>""" % (titulo, descricao, url, titulo, descricao, url, ESTILO, jsonld, corpo)
+<script src="../js/stitch-ui.js?v=2" defer></script>\n</body></html>""" % (titulo, descricao, url, titulo, descricao, url, ESTILO, jsonld, corpo)
 
 
 def cartao_hotel(dest_nome, checkin, checkout):
