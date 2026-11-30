@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* ===========================================================
+   PennerTech Viagens — visual 2026 (Plus Jakarta Sans, paleta
+   areia/petróleo/ciano/âmbar). Camada por cima de style.css:
+   só sobrescreve tokens e acabamentos, nunca conteúdo.
+   =========================================================== */
+
+:root{
+  --bg:#fff8f5; --bg2:#faf2ee; --card:#ffffff; --card2:#ffffff;
+  --linha:#f1e7e1; --borda-suave:#eaddd5; --card-borda:#f0e5de;
+
+  --texto:#1e1b19; --texto-corpo:#4a423d; --texto-forte:#33302d; --texto-sub:#6d6159;
+
+  --acento:#00b4d8; --acento2:#00677d; --verde:#059669;
+  --ambar-texto:#904d00; --ambar-titulo:#d97706; --placeholder:#a89a90;
+
+  --header-bg:rgba(255,248,245,.86);
+  --chip-fundo:#ffffff; --chip-borda:#eaddd5;
+  --chip-on-fundo:#e2f6fb; --chip-on-borda:#8ed9ee; --chip-on-texto:#00545f;
+
+  --btn:#00b4d8; --btn-texto:#ffffff; --btn-hover:#00677d;
+  --ghost-fundo:#ffffff; --ghost-borda:#e6d9d1;
+
+  --thumb1:#faf2ee; --thumb2:#f1e5dd;
+  --foto1:#fffaf7; --foto2:#f7ece5;
+  --radial1:rgba(0,180,216,.13); --radial2:rgba(217,119,6,.07);
+
+  --sombra:0 2px 6px rgba(30,27,25,.04), 0 14px 30px rgba(30,27,25,.07);
+  --sombra-hover:0 4px 12px rgba(0,180,216,.16), 0 20px 40px rgba(30,27,25,.10);
+
+  --preco-de:#a89a90; --preco-por:#1e1b19; --preco-por-em:#059669;
+  --preco-cartao:#6d6159; --preco-cupom:#059669; --preco-cupom-em:#047857; --cupom-por:#4a423d;
+}
+
+[data-tema="escuro"]{
+  --bg:#121110; --bg2:#1a1614; --card:#1e1b19; --card2:#241f1c;
+  --linha:#2e2823; --borda-suave:#332c27; --card-borda:#2e2823;
+
+  --texto:#f7efeb; --texto-corpo:#d8ccc4; --texto-forte:#eaded7; --texto-sub:#ab9d94;
+
+  --acento:#4cd6fb; --acento2:#8ee6fb; --verde:#4ade80;
+  --ambar-texto:#fbbf24; --ambar-titulo:#fbbf24; --placeholder:#7d7168;
+
+  --header-bg:rgba(18,17,16,.86);
+  --chip-fundo:#1e1b19; --chip-borda:#2e2823;
+  --chip-on-fundo:#0c2a33; --chip-on-borda:#4cd6fb; --chip-on-texto:#c8f4ff;
+
+  --btn:#4cd6fb; --btn-texto:#04252d; --btn-hover:#8ee6fb;
+  --ghost-fundo:transparent; --ghost-borda:#332c27;
+
+  --thumb1:#241f1c; --thumb2:#2e2823;
+  --foto1:#241f1c; --foto2:#2e2823;
+  --radial1:rgba(76,214,251,.14); --radial2:rgba(251,191,36,.07);
+
+  --sombra:none; --sombra-hover:none;
+
+  --preco-de:#ab9d94; --preco-por:#ffffff; --preco-por-em:#4ade80;
+  --preco-cartao:#c8b8ae; --preco-cupom:#4ade80; --preco-cupom-em:#8df0bb; --cupom-por:#d8ccc4;
+}
+
+body{
+  font-family:'Plus Jakarta Sans',Segoe UI,Roboto,system-ui,-apple-system,sans-serif;
+  -webkit-font-smoothing:antialiased; letter-spacing:-.006em;
+}
+
+/* --- cabeçalho -------------------------------------------------- */
+header{backdrop-filter:blur(18px) saturate(140%);box-shadow:0 1px 8px rgba(30,27,25,.04)}
+.nav{height:70px}
+.logo span{letter-spacing:.12em;color:var(--acento2)}
+.logo span em{color:var(--acento)}
+.nav a.link{font-weight:600;letter-spacing:-.005em;transition:color .15s}
+.nav a.link:hover,.nav a.link.on{color:var(--acento2)}
+[data-tema="escuro"] .nav a.link:hover,[data-tema="escuro"] .nav a.link.on{color:var(--acento)}
+.tema{border-radius:12px}
+
+/* --- tipografia / hero ------------------------------------------ */
+h1{font-weight:800;letter-spacing:-.028em;line-height:1.06}
+h1 em{color:var(--acento2);background:linear-gradient(180deg,transparent 62%,rgba(0,180,216,.20) 62%)}
+[data-tema="escuro"] h1 em{color:var(--acento)}
+.lead{font-size:17.5px;line-height:1.62;color:var(--texto-sub)}
+.hero{padding:58px 0 30px}
+
+/* --- chips / filtros -------------------------------------------- */
+.chip{border-radius:999px;padding:9px 16px;font-size:13.5px;background:var(--chip-fundo);
+  box-shadow:0 1px 2px rgba(30,27,25,.03);transition:.18s}
+.chip:hover{transform:translateY(-1px);box-shadow:var(--sombra)}
+.chip.on{box-shadow:0 6px 16px rgba(0,180,216,.22)}
+
+/* --- busca ------------------------------------------------------- */
+.busca input{border-radius:14px;padding:15px 18px;font-size:15px;
+  box-shadow:0 2px 10px rgba(30,27,25,.04);transition:.18s}
+.busca input:focus{box-shadow:0 0 0 4px var(--radial1),0 6px 18px rgba(0,180,216,.12)}
+
+/* --- botões ------------------------------------------------------ */
+.btn{border-radius:13px;font-weight:700;letter-spacing:-.005em;
+  box-shadow:0 4px 14px rgba(0,180,216,.30);transition:.18s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(0,180,216,.36)}
+.btn.ghost{box-shadow:none}
+.btn.ghost:hover{box-shadow:var(--sombra)}
+
+/* --- cartões ----------------------------------------------------- */
+.card{border-radius:18px;overflow:hidden;background:var(--card);
+  transition:transform .22s cubic-bezier(.2,.8,.3,1), box-shadow .22s, border-color .22s}
+.card:hover{transform:translateY(-4px)}
+.card h3{font-weight:700;letter-spacing:-.015em}
+.card .cat{color:var(--acento2);letter-spacing:.10em}
+[data-tema="escuro"] .card .cat{color:var(--acento)}
+.card .resumo{line-height:1.55}
+.preco .por{font-weight:800;letter-spacing:-.02em}
+.thumb{background:linear-gradient(180deg,var(--thumb1),var(--thumb2))}
+
+/* selos/pills dentro dos cartões (usados nas páginas internas) */
+.card-badge-pill{border-radius:999px!important;font-weight:700;letter-spacing:.01em;
+  backdrop-filter:blur(8px);box-shadow:0 4px 14px rgba(0,0,0,.18)}
+
+/* --- seções ------------------------------------------------------- */
+.sec h2{font-weight:800;letter-spacing:-.022em}
+.sec p{line-height:1.6}
+
+/* --- caixas internas --------------------------------------------- */
+.box{border-radius:16px}
+.prod .foto{border-radius:20px}
+.prod h1{font-weight:800;letter-spacing:-.025em}
+
+/* --- rodapé ------------------------------------------------------- */
+footer{background:#1e1b19;color:#cbbeb6;border-top:0}
+footer .aviso{background:#241f1c;border:1px solid #332c27;border-radius:14px;color:#cbbeb6}
+footer a{color:#8ee6fb}
+footer strong{color:#fff8f5}
+
+/* --- barra de busca das páginas internas -------------------------- */
+.luxe-search-bar,.luxe-search{border-radius:18px!important;box-shadow:0 10px 30px rgba(30,27,25,.08)!important}
+.luxe-hero{border-radius:0 0 26px 26px}
+
+@media(max-width:820px){
+  .nav{height:auto}
+  h1{letter-spacing:-.022em}
+  .lead{font-size:15.5px;line-height:1.6}
+  .card{border-radius:16px}
+}
+
+/* --- ajustes finos de tipografia de preço (fonte mais larga) ------ */
+.preco{letter-spacing:-.015em}
+.preco .por{font-size:22px!important;letter-spacing:-.025em;white-space:nowrap}
+.preco .de{font-size:12px;letter-spacing:0}
+.preco small{display:inline;font-size:11.5px;margin-left:2px;white-space:nowrap}
+.card .body{padding:18px 18px 20px}
+.card h3{line-height:1.28}
+.card .sub{line-height:1.45}
+@media(max-width:420px){
+  .preco .por{font-size:21px!important}
+}
+
+/* --- unifica tipografia: tudo em Plus Jakarta (sem serifa) -------- */
+h1,h2,h3,h4,h5,h6,p,span,a,li,td,th,label,input,select,button,strong,em,small,
+blockquote,figcaption,summary,dt,dd,div.lead,div.titulo,.luxe-hero *{
+  font-family:'Plus Jakarta Sans',Segoe UI,Roboto,system-ui,sans-serif;
+}
+h1,h2,h3,h4,.luxe-hero h1{font-family:'Plus Jakarta Sans',Segoe UI,sans-serif!important}
+
+/* realce de título: traço ciano em vez de bloco sólido */
+mark,.luxe-hero mark{background:linear-gradient(180deg,transparent 60%,rgba(0,180,216,.26) 60%)!important;
+  color:inherit!important;font-style:normal!important;padding:0 2px}
+[data-tema="escuro"] mark,[data-tema="escuro"] .luxe-hero mark{
+  background:linear-gradient(180deg,transparent 60%,rgba(76,214,251,.30) 60%)!important}
+
+/* títulos com serifa inline (páginas antigas) */
+.luxe-hero h1 em{font-style:normal}
+
+/* --- rodapé dos cartões das páginas internas --------------------- */
+.hotel-footer-luxe{flex-wrap:wrap;gap:8px 14px;align-items:center}
+.hotel-price-luxe{font-size:20px;line-height:1.18;letter-spacing:-.022em}
+.hotel-price-luxe small{display:block;font-size:11.5px;margin-top:1px}
+.hotel-action-link{white-space:normal;text-align:right;flex:0 1 auto;max-width:58%;
+  font-size:12.5px;line-height:1.3;letter-spacing:-.005em}
+.card,.hotel-card-luxe{overflow:hidden}
+.hotel-card-luxe h3,.card h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:520px){
+  .hotel-action-link{max-width:100%;text-align:left;flex:1 0 100%}
+  .hotel-price-luxe{font-size:19px}
+}
