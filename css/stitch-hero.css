@@ -1,0 +1,382 @@
+/* ==========================================================================
+   stitch-hero.css — camada visual 2 (fidelidade ao design gerado no Stitch)
+   Carregar DEPOIS de visual-2026.css.
+   Hero fotográfico, header translúcido sobre a foto, busca em cartão branco,
+   seções numeradas, cartões com selo e link ciano.
+   ========================================================================== */
+
+/* ---------- tokens do design (Tailwind/M3 do Stitch) ---------- */
+:root{
+  --st-surface:#fff8f5;
+  --st-surface-low:#faf2ee;
+  --st-surface-container:#f4ece8;
+  --st-on-surface:#1e1b19;
+  --st-on-variant:#4a423d;
+  --st-primary:#00677d;
+  --st-primary-container:#00b4d8;
+  --st-inverse-primary:#4cd6fb;
+  --st-amber-gold:#d97706;
+  --st-amber-light:#fef3c7;
+  --st-secondary:#904d00;
+  --st-emerald:#059669;
+  --st-outline:#bcc9ce;
+  --st-dark:#121110;
+  --st-raio:20px;
+  --hhead:118px;
+}
+
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+
+/* ==========================================================================
+   1. HEADER SOBRE A FOTO
+   Só em páginas com hero (a classe .tem-hero é aplicada por js/stitch-ui.js)
+   ========================================================================== */
+body.tem-hero header{
+  position:fixed;top:0;left:0;right:0;z-index:60;
+  background:transparent!important;
+  border-bottom:1px solid rgba(255,255,255,.12)!important;
+  backdrop-filter:none!important;
+  box-shadow:none!important;
+  transition:background .22s ease,box-shadow .22s ease,border-color .22s ease,backdrop-filter .22s ease
+}
+body.tem-hero header::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(10,14,16,.72) 0%,rgba(10,14,16,.28) 55%,rgba(10,14,16,0) 100%)
+}
+body.tem-hero header .logo b,
+body.tem-hero header .logo em,
+body.tem-hero header .logo span,
+body.tem-hero header .nav a.link,
+body.tem-hero header .nav a.link span,
+body.tem-hero header #btn-tema{color:#fff!important}
+body.tem-hero header .logo small{color:rgba(255,255,255,.72)!important}
+body.tem-hero header .logo img{filter:brightness(0) invert(1) drop-shadow(0 1px 3px rgba(0,0,0,.35))}
+body.tem-hero header .nav a.link:hover{color:#4cd6fb!important}
+body.tem-hero header .dir a.site-link img{border-radius:5px}
+
+/* pills do menu (injetadas por busca-viva.js) */
+body.tem-hero header .bv-topnav{
+  background:transparent!important;border-top:0!important;box-shadow:none!important;margin-top:8px!important
+}
+body.tem-hero header .bv-topnav a,
+body.tem-hero header .bv-topnav button{
+  background:rgba(255,255,255,.13)!important;border:1px solid rgba(255,255,255,.26)!important;
+  color:#fff!important;backdrop-filter:blur(8px)
+}
+body.tem-hero header .bv-topnav a:hover,
+body.tem-hero header .bv-topnav button:hover{background:rgba(255,255,255,.24)!important;border-color:rgba(255,255,255,.45)!important;color:#fff!important}
+body.tem-hero header .bv-topnav a.ativo{background:#fff!important;border-color:#fff!important;color:var(--st-primary)!important}
+
+/* estado rolado: header volta ao vidro claro */
+body.tem-hero.rolou header{
+  background:var(--header-bg,rgba(255,248,245,.86))!important;
+  backdrop-filter:blur(18px) saturate(150%)!important;
+  border-bottom:1px solid var(--linha,#f0e5de)!important;
+  box-shadow:0 8px 24px rgba(30,27,25,.07)!important
+}
+body.tem-hero.rolou header::after{opacity:0}
+body.tem-hero.rolou header .logo b,
+body.tem-hero.rolou header .logo em,
+body.tem-hero.rolou header .logo span,
+body.tem-hero.rolou header .nav a.link,
+body.tem-hero.rolou header .nav a.link span,
+body.tem-hero.rolou header #btn-tema{color:var(--st-on-surface)!important}
+body.tem-hero.rolou header .logo small{color:var(--muted,#6d6159)!important}
+body.tem-hero.rolou header .logo img{filter:none}
+body.tem-hero.rolou header .bv-topnav a,
+body.tem-hero.rolou header .bv-topnav button{
+  background:var(--card,#fff)!important;border-color:var(--linha,#f0e5de)!important;color:var(--st-on-surface)!important
+}
+body.tem-hero.rolou header .bv-topnav a.ativo{background:var(--st-primary)!important;border-color:var(--st-primary)!important;color:#fff!important}
+
+/* ==========================================================================
+   2. HERO FOTOGRÁFICO
+   ========================================================================== */
+body.tem-hero main.wrap{padding-top:0}
+
+body.tem-hero .luxe-hero{
+  position:relative;
+  width:100vw;max-width:100vw;
+  margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);
+  padding:calc(var(--hhead) + 58px) max(22px,calc(50vw - 590px)) 46px!important;
+  text-align:left!important;
+  color:#fff;
+  border-radius:0 0 30px 30px;
+  overflow:hidden;
+  min-height:560px;
+  margin-bottom:40px!important;
+  background-color:#10171a;
+  background-image:
+    linear-gradient(102deg,rgba(11,16,18,.90) 0%,rgba(11,16,18,.66) 40%,rgba(11,16,18,.20) 74%,rgba(11,16,18,.46) 100%),
+    linear-gradient(180deg,rgba(11,16,18,.60) 0%,rgba(11,16,18,.05) 34%,rgba(11,16,18,.58) 100%),
+    url("../img/hero-viagens.jpg");
+  background-size:cover,cover,cover;
+  background-position:center,center,center 46%;
+  background-repeat:no-repeat;
+}
+
+.luxe-hero .luxe-badge{
+  display:inline-flex!important;align-items:center;gap:8px;
+  background:rgba(8,12,14,.46)!important;
+  border:1px solid rgba(255,255,255,.24)!important;
+  color:#fff!important;
+  border-radius:999px!important;
+  padding:7px 15px!important;
+  font-size:11px!important;font-weight:700!important;
+  letter-spacing:.15em!important;text-transform:uppercase!important;
+  backdrop-filter:blur(10px);
+  margin:0 0 18px!important;
+  box-shadow:0 8px 24px rgba(0,0,0,.28)
+}
+
+.luxe-hero .luxe-title{
+  color:#fff!important;
+  font-size:clamp(30px,3.7vw,46px)!important;
+  line-height:1.08!important;
+  letter-spacing:-.032em!important;
+  font-weight:800!important;
+  max-width:760px!important;
+  margin:0 0 16px!important;
+  text-align:left!important;
+  text-wrap:balance;
+  text-shadow:0 2px 24px rgba(0,0,0,.35)
+}
+.luxe-hero .luxe-title em{
+  font-style:normal!important;
+  color:#fff!important;
+  background-image:linear-gradient(180deg,transparent 84%,rgba(76,214,251,.95) 84%)!important;
+  background-repeat:no-repeat;
+  background-size:100% .42em!important;
+  background-position:0 100%!important;
+  padding-bottom:2px
+}
+
+.luxe-stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 24px!important}
+.luxe-stat{
+  display:flex;align-items:baseline;gap:9px;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:10px 16px;
+  backdrop-filter:blur(10px);
+  box-shadow:0 10px 26px rgba(0,0,0,.18)
+}
+.luxe-stat b{font-size:21px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1}
+.luxe-stat span{font-size:12px;font-weight:600;color:rgba(255,255,255,.82)}
+
+.luxe-hero .luxe-sub{
+  color:rgba(255,255,255,.9)!important;
+  font-size:15.5px!important;line-height:1.6!important;
+  max-width:620px!important;
+  margin:0 0 30px!important;
+  text-align:left!important;
+  text-shadow:0 1px 12px rgba(0,0,0,.35)
+}
+
+/* ---------- busca em cartão branco flutuante ---------- */
+.luxe-hero #bv-busca{margin:0!important;max-width:none!important;width:100%}
+.luxe-hero #bv-busca .bv-bar{
+  background:#fff!important;
+  border:0!important;
+  border-radius:22px!important;
+  padding:12px!important;
+  box-shadow:0 28px 64px rgba(0,0,0,.34)!important;
+  gap:10px!important
+}
+.luxe-hero #bv-busca .bv-col{min-width:0}
+.luxe-hero #bv-busca label{
+  color:#8a7b72!important;font-size:10.5px!important;font-weight:800!important;
+  letter-spacing:.13em!important;text-transform:uppercase!important;margin-bottom:5px!important
+}
+.luxe-hero #bv-busca input,
+.luxe-hero #bv-busca select{
+  background:var(--st-surface-low,#faf2ee)!important;
+  border:1px solid #efe1d8!important;
+  border-radius:12px!important;
+  color:var(--st-on-surface)!important;
+  font-weight:600!important;
+  padding:14px 14px!important;
+  font-size:14px!important
+}
+.luxe-hero #bv-busca input:focus,
+.luxe-hero #bv-busca select:focus{
+  outline:none!important;border-color:var(--st-primary-container)!important;
+  box-shadow:0 0 0 3px rgba(0,180,216,.18)!important
+}
+.luxe-hero #bv-busca .bv-btn{
+  background:var(--st-primary-container,#00b4d8)!important;
+  text-transform:none!important;letter-spacing:0!important;
+  border-radius:14px!important;
+  padding:16px 28px!important;font-size:15.5px!important;font-weight:800!important;
+  box-shadow:0 14px 32px rgba(0,180,216,.38)!important
+}
+.luxe-hero #bv-busca .bv-btn:hover{background:var(--st-primary,#00677d)!important;filter:none!important}
+.luxe-hero #bv-busca .bv-dt,
+.luxe-hero #bv-busca .bv-hint{color:#8a7b72!important}
+
+/* resultados da busca caem fora do hero, em fundo claro */
+body.tem-hero #bvResultados{margin-top:26px}
+
+/* ---------- pills dos pilares logo abaixo do hero ---------- */
+body.tem-hero .pilares-navegacao-wrap{
+  margin:-26px 0 34px!important;position:relative;z-index:5;
+  padding:14px!important;border-radius:18px;
+  background:rgba(255,255,255,.92);
+  border:1px solid var(--linha,#f0e5de);
+  box-shadow:0 16px 44px rgba(30,27,25,.10);
+  backdrop-filter:blur(10px);
+  flex-wrap:wrap;gap:8px!important
+}
+body.tem-hero .pilar-nav-link{
+  border-radius:999px!important;padding:9px 15px!important;font-size:13px!important;
+  border:1px solid var(--linha,#f0e5de)!important;background:#fff!important;color:var(--st-on-variant)!important;
+  box-shadow:none!important
+}
+body.tem-hero .pilar-nav-link:hover{border-color:var(--st-primary-container)!important;color:var(--st-primary)!important}
+body.tem-hero .pilar-nav-link.ativo{background:var(--st-primary)!important;border-color:var(--st-primary)!important;color:#fff!important}
+
+/* ==========================================================================
+   3. SEÇÕES NUMERADAS (01 / 02 / ...) como no design
+   ========================================================================== */
+main.wrap{counter-reset:sec}
+.secao-cabecalho-luxe{counter-increment:sec}
+.secao-cabecalho-info h2::before{
+  content:counter(sec,decimal-leading-zero) " /";
+  display:block;
+  font-size:11px;font-weight:800;letter-spacing:.2em;
+  color:var(--st-primary);opacity:.75;
+  margin-bottom:5px
+}
+.secao-cabecalho-info h2{
+  letter-spacing:-.03em!important;
+  font-size:clamp(23px,2.5vw,31px)!important;
+  line-height:1.16!important
+}
+.secao-cabecalho-info p{max-width:640px}
+
+/* botão "mostrar tudo" vira link ciano, como no design */
+.btn-secao-expandir{
+  background:transparent!important;border:0!important;padding:8px 0!important;
+  color:var(--st-primary)!important;font-weight:800!important;
+  box-shadow:none!important;white-space:nowrap
+}
+.btn-secao-expandir:hover{color:var(--st-primary-container)!important;transform:none!important}
+
+/* ==========================================================================
+   4. CARTÕES
+   ========================================================================== */
+.hotel-card{
+  border-radius:var(--st-raio)!important;
+  border:1px solid #f1e6df!important;
+  background:#fff!important;
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease
+}
+.hotel-card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 20px 44px rgba(30,27,25,.12)!important;
+  border-color:#e9d9cf!important
+}
+.hotel-thumb img{transition:transform .5s ease}
+.hotel-card:hover .hotel-thumb img{transform:scale(1.04)}
+
+.card-badge-pill{
+  border-radius:999px!important;
+  padding:5px 11px!important;
+  font-size:10.5px!important;font-weight:800!important;letter-spacing:.04em!important;
+  background:rgba(255,255,255,.94)!important;color:var(--st-on-surface)!important;
+  box-shadow:0 4px 14px rgba(0,0,0,.18)!important;
+  backdrop-filter:blur(6px)
+}
+.card-badge-pill.badge-ouro{
+  background:var(--st-amber-gold,#d97706)!important;color:#fff!important;
+  box-shadow:0 6px 18px rgba(217,119,6,.4)!important
+}
+
+.hotel-title-luxe{letter-spacing:-.02em}
+.hotel-price-luxe{letter-spacing:-.025em}
+.hotel-action-link{
+  color:var(--st-primary)!important;font-weight:800!important;
+  text-decoration:none!important;border-bottom:0!important;padding-bottom:0
+}
+.hotel-action-link:hover{color:var(--st-primary-container)!important;text-decoration:none!important}
+.hotel-cafe-incluso{color:var(--st-emerald)!important;font-weight:700!important}
+
+/* ==========================================================================
+   5. RODAPÉ E BLOCOS GERAIS
+   ========================================================================== */
+body.tem-hero footer, footer{
+  border-top:1px solid var(--linha,#f0e5de)
+}
+
+/* ==========================================================================
+   6. PÁGINAS DE ROTA (rotas/*.html) — mesma linguagem, sem foto
+   ========================================================================== */
+.rot-topo{
+  background:var(--header-bg,rgba(255,248,245,.9))!important;
+  backdrop-filter:blur(16px) saturate(150%);
+  border-bottom:1px solid var(--linha,#f0e5de)!important
+}
+.rot-h1{
+  font-family:'Plus Jakarta Sans',Segoe UI,sans-serif!important;
+  letter-spacing:-.032em!important;
+  line-height:1.1!important;
+  font-weight:800!important;
+  color:var(--st-on-surface)!important
+}
+.rot-hero{
+  border-radius:var(--st-raio)!important;
+  background:linear-gradient(150deg,#fff 0%,var(--st-surface-low,#faf2ee) 100%)!important;
+  border:1px solid var(--linha,#f0e5de)!important;
+  box-shadow:0 14px 36px rgba(30,27,25,.08)!important
+}
+.rot-preco{color:var(--st-primary)!important;letter-spacing:-.03em}
+
+/* ==========================================================================
+   7. RESPONSIVO
+   ========================================================================== */
+@media (max-width:860px){
+  body.tem-hero{--hhead:132px}
+  body.tem-hero .luxe-hero{
+    padding:calc(var(--hhead) + 34px) 20px 30px!important;
+    border-radius:0 0 24px 24px;
+    background-position:center,center,58% 50%
+  }
+  .luxe-hero .luxe-title{font-size:clamp(27px,7.4vw,34px)!important;max-width:none!important}
+  .luxe-stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 24px!important}
+.luxe-stat{
+  display:flex;align-items:baseline;gap:9px;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:10px 16px;
+  backdrop-filter:blur(10px);
+  box-shadow:0 10px 26px rgba(0,0,0,.18)
+}
+.luxe-stat b{font-size:21px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1}
+.luxe-stat span{font-size:12px;font-weight:600;color:rgba(255,255,255,.82)}
+
+.luxe-hero .luxe-sub{font-size:14.5px!important;margin-bottom:22px!important}
+  .luxe-hero #bv-busca .bv-bar{border-radius:18px!important;padding:10px!important}
+  .luxe-hero #bv-busca .bv-btn{width:100%!important;padding:15px 20px!important}
+  body.tem-hero .pilares-navegacao-wrap{margin-top:-18px!important;padding:10px!important;border-radius:16px}
+}
+@media (max-width:480px){
+  body.tem-hero .luxe-hero{padding:calc(var(--hhead) + 26px) 16px 26px!important}
+  .luxe-hero .luxe-badge{font-size:10px!important;padding:6px 12px!important;letter-spacing:.12em!important}
+  .luxe-hero .luxe-title{font-size:26px!important}
+}
+
+/* acessibilidade */
+@media (prefers-reduced-motion:reduce){
+  .hotel-card,.hotel-thumb img,.luxe-hero *{transition:none!important;animation:none!important}
+}
+
+/* tema escuro mantém o hero legível */
+[data-tema="escuro"] body.tem-hero.rolou header{background:rgba(18,17,16,.88)!important}
+[data-tema="escuro"] .secao-cabecalho-info h2::before{color:var(--st-inverse-primary)}
+[data-tema="escuro"] .btn-secao-expandir{color:var(--st-inverse-primary)!important}
+[data-tema="escuro"] .btn-secao-expandir:hover{color:#8fe6ff!important}
+[data-tema="escuro"] .hotel-action-link{color:var(--st-inverse-primary)!important;border-bottom-color:rgba(76,214,251,.35)}
+[data-tema="escuro"] .hotel-action-link:hover{color:#8fe6ff!important;border-bottom-color:#8fe6ff}
+[data-tema="escuro"] .rot-preco{color:var(--st-inverse-primary)!important}
+[data-tema="escuro"] .hotel-card{border-color:rgba(255,255,255,.09)!important}
+[data-tema="escuro"] .hotel-card:hover{border-color:rgba(76,214,251,.35)!important}
