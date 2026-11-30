@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PennerTech — Gerador de Links de Afiliado</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--areia:#fff8f5;--papel:#fff;--linha:#f0e5de;--tinta:#1e1b19;--texto:#4a423d;--sub:#6d6159;
+        --petroleo:#00677d;--ciano:#00b4d8;--ambar:#d97706;--verde:#059669;--vermelho:#dc2626}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--areia);color:var(--tinta);font-family:'Plus Jakarta Sans',Segoe UI,sans-serif;line-height:1.55}
+  .wrap{max-width:1040px;margin:0 auto;padding:34px 20px 70px}
+  h1{font-size:clamp(1.5rem,3.6vw,2.05rem);letter-spacing:-.03em;margin:0 0 6px;font-weight:800}
+  h2{font-size:1.06rem;letter-spacing:-.02em;margin:34px 0 12px}
+  p.lead{color:var(--sub);margin:0 0 22px;font-size:15px}
+  .card{background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:18px 20px;
+        box-shadow:0 2px 6px rgba(30,27,25,.04),0 14px 30px rgba(30,27,25,.06)}
+  label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:var(--sub);margin:12px 0 5px}
+  input,select{width:100%;padding:11px 13px;border:1px solid var(--linha);border-radius:11px;font:inherit;font-size:14px;background:#fff;color:var(--tinta)}
+  input:focus,select:focus{outline:none;border-color:var(--ciano);box-shadow:0 0 0 3px rgba(0,180,216,.16)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+  button{cursor:pointer;font:inherit;font-weight:700;border:0;border-radius:11px;padding:11px 18px;
+         background:var(--ciano);color:#fff;box-shadow:0 4px 14px rgba(0,180,216,.3);transition:.16s}
+  button:hover{background:var(--petroleo);transform:translateY(-1px)}
+  button.mini{padding:6px 10px;font-size:12px;background:#eef7fa;color:var(--petroleo);box-shadow:none;border:1px solid #d6e9ef}
+  button.mini:hover{background:var(--petroleo);color:#fff}
+  .saida{margin-top:16px;display:flex;flex-direction:column;gap:10px}
+  .linha{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;
+         background:#fdf9f6;border:1px solid var(--linha);border-radius:12px;padding:12px 14px}
+  .linha .dentro{min-width:0}
+  .nome{font-weight:700;font-size:13.5px;margin-bottom:3px}
+  code{display:block;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:11.5px;
+       color:#334155;word-break:break-all;line-height:1.45}
+  .selo{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+        padding:3px 8px;border-radius:999px;margin-left:6px;vertical-align:1px}
+  .ok{background:#ecfdf5;color:var(--verde);border:1px solid #a7f3d0}
+  .pend{background:#fffbeb;color:#b45309;border:1px solid #fde68a}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--linha)}
+  th{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--sub)}
+  pre{background:#1e1b19;color:#e7ddd6;padding:14px 16px;border-radius:12px;overflow:auto;font-size:12px;line-height:1.5}
+  .aviso{border-left:4px solid var(--ambar);background:#fffbeb;border-radius:10px;padding:12px 14px;font-size:13.5px;color:#7c4a03}
+  .aviso b{color:#653c02}
+  ul{margin:8px 0 0 18px;padding:0;color:var(--texto);font-size:14px}
+  li{margin-bottom:6px}
+  .topo{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+  .topo span{font-size:11px;letter-spacing:.14em;font-weight:800;color:var(--petroleo)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topo"><span>PENNERTECH VIAGENS</span></div>
+  <h1>Gerador de links de afiliado</h1>
+  <p class="lead">Preencha o destino, clique em gerar e copie. Os links saem já codificados e com o rastreio certo — é o que faz a comissão ser registrada.</p>
+
+  <h2>1. Onde estão seus IDs</h2>
+  <div class="card" style="overflow:auto">
+    <table>
+      <tr><th>Parceiro</th><th>Rede / ID</th><th>Situação</th></tr>
+      <tr><td>Booking.com</td><td>Travelpayouts · marker <b>812990</b> · programa <b>4115</b></td><td><span class="selo ok">paga</span></td></tr>
+      <tr><td>Aviasales (voos)</td><td>Travelpayouts · marker <b>812990</b> · programa <b>4114</b></td><td><span class="selo ok">paga</span></td></tr>
+      <tr><td>eSIM Prime</td><td>Awin · awinmid <b>131908</b> · awinaffid <b>3169987</b></td><td><span class="selo ok">aprovado</span></td></tr>
+      <tr><td>Trip.com</td><td>Awin · awinmid <b>119147</b></td><td><span class="selo pend">pendente</span></td></tr>
+      <tr><td>Rentcars</td><td>Awin · awinmid <b>114348</b></td><td><span class="selo pend">pendente</span></td></tr>
+      <tr><td>Melhor Seguro</td><td>Awin · awinmid <b>120992</b></td><td><span class="selo pend">pendente</span></td></tr>
+      <tr><td>Viator</td><td>Awin · awinmid <b>10476</b></td><td><span class="selo pend">pendente</span></td></tr>
+    </table>
+  </div>
+  <div class="aviso" style="margin-top:12px"><b>Pendente ≠ quebrado.</b> O link abre o site normalmente, mas a Awin só registra comissão depois que o anunciante aprova o programa. Hoje só o eSIM Prime está aprovado.</div>
+
+  <h2>2. Gerar os links</h2>
+  <div class="card">
+    <div class="grid">
+      <div><label>Destino</label><input id="destino" placeholder="Gramado" value="Gramado"></div>
+      <div><label>Check-in</label><input id="checkin" type="date" value="2026-12-30"></div>
+      <div><label>Check-out</label><input id="checkout" type="date" value="2027-01-06"></div>
+      <div><label>Adultos</label><input id="adultos" type="number" min="1" max="9" value="2"></div>
+    </div>
+    <label>URL da ficha do hotel (opcional, converte 2-3x mais)</label>
+    <input id="hotel" placeholder="https://www.booking.com/hotel/br/nome-do-hotel.pt-br.html">
+    <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+      <button onclick="gerar()">Gerar links</button>
+      <button class="mini" onclick="copiarTudo()">Copiar todos</button>
+      <button class="mini" onclick="gerarJS()">Gerar bloco JS p/ AI Studio</button>
+    </div>
+    <div class="saida" id="saida"></div>
+    <div id="jsbloco"></div>
+  </div>
+
+  <h2>3. Modelos fixos (copie daqui)</h2>
+  <div class="card">
+    <p style="margin:0 0 8px;font-size:13.5px;color:var(--texto)">Troque só o trecho <code style="display:inline">DESTINO_CODIFICADO</code> (URL com <code style="display:inline">%20</code> no lugar de espaço):</p>
+<pre>BOOKING (busca)
+https://tp.media/r?marker=812990&amp;p=4115&amp;u=https%3A%2F%2Fwww.booking.com%2Fsearchresults.pt-br.html%3Fss%3DDESTINO_CODIFICADO%26checkin%3D2026-12-30%26checkout%3D2027-01-06%26group_adults%3D2%26no_rooms%3D1
+
+BOOKING (ficha do hotel — melhor conversão)
+https://tp.media/r?marker=812990&amp;p=4115&amp;u=<b>URL_DO_HOTEL_CODIFICADA</b>
+
+AVIASALES
+https://tp.media/r?marker=812990&amp;p=4114&amp;u=https%3A%2F%2Fwww.aviasales.com%2F
+
+TRIP.COM
+https://www.awin1.com/cread.php?awinmid=119147&amp;awinaffid=3169987&amp;ued=https%3A%2F%2Fbr.trip.com%2Fflights%2F
+
+RENTCARS
+https://www.awin1.com/cread.php?awinmid=114348&amp;awinaffid=3169987&amp;ued=https%3A%2F%2Fwww.rentcars.com%2Fpt-br%2F
+
+eSIM PRIME
+https://www.awin1.com/cread.php?awinmid=131908&amp;awinaffid=3169987&amp;ued=https%3A%2F%2Fesimprime.com%2F
+
+MELHOR SEGURO
+https://www.awin1.com/cread.php?awinmid=120992&amp;awinaffid=3169987&amp;ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F
+
+VIATOR
+https://www.awin1.com/cread.php?awinmid=10476&amp;awinaffid=3169987&amp;ued=https%3A%2F%2Fwww.viator.com%2Fpt-BR%2F</pre>
+  </div>
+
+  <h2>4. Por que os links de reserva do Booking quebram</h2>
+  <div class="card">
+    <ul>
+      <li><b>Link sem parágrafo de destino:</b> <code style="display:inline">booking.com</code> puro não tem para onde ir — o usuário cai na home e a comissão não é registrada. Sempre passe <code style="display:inline">ss=</code> (destino) ou a URL da ficha do hotel.</li>
+      <li><b>Falta de datas:</b> <code style="display:inline">searchresults</code> sem <code style="display:inline">checkin/checkout</code> às vezes mostra "escolha as datas" e parece erro.</li>
+      <li><b>Acento/espaço cru:</b> <code style="display:inline">?ss=Campos do Jordão</code> quebra. Precisa <code style="display:inline">%20</code> ou <code style="display:inline">+</code>.</li>
+      <li><b>Dupla codificação:</b> se você colar a URL já codificada duas vezes, o Booking recebe <code style="display:inline">%253A</code> e cai em erro. Codifique uma vez só.</li>
+      <li><b>Bloco <code style="display:inline">@url:`...`</code>:</b> isso é lixo de exportação do AI Studio — no navegador vira href inválido e o clique não faz nada. Troque por <code style="display:inline">href="https://..."</code>.</li>
+      <li><b>Dentro de iframe:</b> o Booking bloqueia ser aberto em frame (X-Frame-Options). No preview do AI Studio dá "recusou a conexão" — abra em aba nova (<code style="display:inline">target="_blank"</code>).</li>
+      <li><b>Redirect da própria rede:</b> o <code style="display:inline">tp.media</code> só funciona se o programa estiver ativo no seu Travelpayouts. Se aparecer 404, o programa 4115 foi desativado.</li>
+    </ul>
+  </div>
+
+  <h2>5. Conferir antes de publicar</h2>
+  <div class="card">
+    <p style="margin:0 0 8px;font-size:13.5px;color:var(--texto)">No PC, dentro da pasta do site:</p>
+<pre>python ferramentas/gerar_links.py --destino Gramado --checkin 2026-12-30 --checkout 2027-01-06
+python ferramentas/gerar_links.py --testar "https://tp.media/r?marker=812990&amp;p=4115&amp;u=..."
+python ferramentas/gerar_links.py --conferir pagina.html</pre>
+    <p style="margin:8px 0 0;font-size:13px;color:var(--sub)">O <code style="display:inline">--conferir</code> abre cada link de afiliado do arquivo e avisa quais não redirecionam com rastreio.</p>
+  </div>
+</div>
+
+<script>
+const MARKER="812990", AFFID="3169987";
+const enc=s=>encodeURIComponent(s);
+
+function bookingBusca(destino,checkin,checkout,adultos){
+  const alvo=`https://www.booking.com/searchresults.pt-br.html?ss=${encodeURIComponent(destino)}`
+    +`&checkin=${checkin}&checkout=${checkout}&group_adults=${adultos}&no_rooms=1&group_children=0`;
+  return `https://tp.media/r?marker=${MARKER}&p=4115&u=${enc(alvo)}`;
+}
+function bookingHotel(url,checkin,checkout,adultos){
+  const sep=url.includes("?")?"&":"?";
+  const alvo=`${url}${sep}checkin=${checkin}&checkout=${checkout}&group_adults=${adultos}`;
+  return `https://tp.media/r?marker=${MARKER}&p=4115&u=${enc(alvo)}`;
+}
+const awin=(mid,url)=>`https://www.awin1.com/cread.php?awinmid=${mid}&awinaffid=${AFFID}&ued=${enc(url)}`;
+
+function lista(){
+  const d=document.getElementById("destino").value.trim()||"Brasil";
+  const ci=document.getElementById("checkin").value||"2026-12-30";
+  const co=document.getElementById("checkout").value||"2027-01-06";
+  const ad=document.getElementById("adultos").value||2;
+  const hotel=document.getElementById("hotel").value.trim();
+  const L=[
+    ["Booking — busca do destino", bookingBusca(d,ci,co,ad), "ativo"],
+    ["Aviasales — passagens", `https://tp.media/r?marker=${MARKER}&p=4114&u=${enc("https://www.aviasales.com/")}`, "ativo"],
+    ["Trip.com — passagens", awin("119147","https://br.trip.com/flights/"), "pendente"],
+    ["Rentcars — carro", awin("114348","https://www.rentcars.com/pt-br/"), "pendente"],
+    ["eSIM Prime", awin("131908","https://esimprime.com/"), "ativo"],
+    ["Melhor Seguro", awin("120992","https://www.melhorseguro.com.br/"), "pendente"],
+    ["Viator — passeios", awin("10476","https://www.viator.com/pt-BR/"), "pendente"],
+  ];
+  if(hotel) L.splice(1,0,["Booking — ficha do hotel", bookingHotel(hotel,ci,co,ad), "ativo"]);
+  return {destino:d, itens:L};
+}
+
+function gerar(){
+  const {itens}=lista();
+  document.getElementById("jsbloco").innerHTML="";
+  document.getElementById("saida").innerHTML=itens.map(([n,u,s])=>`
+    <div class="linha"><div class="dentro">
+      <div class="nome">${n}<span class="selo ${s==="ativo"?"ok":"pend"}">${s}</span></div>
+      <code>${u}</code>
+    </div><button class="mini" onclick="navigator.clipboard.writeText('${u}').then(()=>this.textContent='copiado!')">copiar</button></div>`).join("");
+}
+
+function copiarTudo(){
+  const {itens}=lista();
+  navigator.clipboard.writeText(itens.map(([n,u])=>`${n}\n${u}`).join("\n\n"))
+    .then(()=>alert("Todos os links copiados."));
+}
+
+function gerarJS(){
+  const {destino,itens}=lista();
+  const obj="{\n"+itens.map(([n,u])=>`  ${JSON.stringify(n)}: ${JSON.stringify(u)},`).join("\n")+"\n}";
+  const bloco=`// links-afiliados.js — ${destino}\nexport const LINKS = ${obj};\n`;
+  document.getElementById("jsbloco").innerHTML=
+    `<p style="font-size:13px;color:var(--sub);margin:14px 0 6px">Cole no seu projeto do AI Studio:</p><pre>${bloco.replace(/</g,"&lt;")}</pre>`;
+}
+</script>
+</body>
+</html>
