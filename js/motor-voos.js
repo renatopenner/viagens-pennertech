@@ -355,10 +355,10 @@
       }
     } else {
       html += '<div class="ptv-aviso"><b>🔍 Pesquisa em tempo real para ' + dataBR(ida) + '</b>' +
-        '<span>Abrimos a consulta ao vivo no Aviasales com suas datas já preenchidas (ou clique abaixo se o bloqueador de pop-up impediu a abertura):</span></div>' +
+        '<span>Abrimos a consulta ao vivo na Trip.com com suas datas já preenchidas (ou clique abaixo se o bloqueador de pop-up impediu a abertura):</span></div>' +
         '<div class="ptv-acoes">' +
-        '<a class="ptv-a ptv-a-prim" href="' + linkAviasalesRota(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Ver vôos de ' + dataBR(ida) + ' ao vivo →</a>' +
-        '<a class="ptv-a ptv-a-sec" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Trip.com com estas datas</a>' +
+        '<a class="ptv-a ptv-a-prim" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Ver vôos de ' + dataBR(ida) + ' ao vivo na Trip.com →</a>' +
+        '<a class="ptv-a ptv-a-sec" href="' + linkAviasalesRota(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Aviasales com estas datas</a>' +
         '</div>';
       if (outras.length) {
         var prox = outras.slice().sort(function (a, b) {
@@ -489,11 +489,11 @@
         var rInfo = PRECOS.rotas && PRECOS.rotas[orig + '-' + dest];
         var temData = rInfo && rInfo.ofertas && rInfo.ofertas.some(function (o) { return o.ida === ida; });
         if (!temData && dest) {
-          window.open(linkAviasalesRota(orig, dest, ida, volta), '_blank', 'noopener,noreferrer');
+          window.open(linkTrip(orig, dest, ida, volta), '_blank', 'noopener,noreferrer');
         }
         renderBusca(orig, dest, nomeDestino, ida, volta);
       } else if (dest) {
-        window.open(linkAviasalesRota(orig, dest, ida, volta), '_blank', 'noopener,noreferrer');
+        window.open(linkTrip(orig, dest, ida, volta), '_blank', 'noopener,noreferrer');
       }
       carregarDados(function () { renderBusca(orig, dest, nomeDestino, ida, volta); });
 
