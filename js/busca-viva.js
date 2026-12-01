@@ -105,23 +105,6 @@
     + '.bv-topnav a:hover,.bv-topnav button:hover{border-color:var(--acento,#0284c7);color:var(--acento,#0284c7)}'
     + '.bv-topnav a.ativo,.bv-topnav a[aria-current=page]{background:var(--acento,#0284c7);border-color:var(--acento,#0284c7);color:#fff}'
     + '.bv-topnav .bv-nav-busca{background:rgba(var(--acento-rgb,2,132,199),.12);border-color:rgba(var(--acento-rgb,2,132,199),.3);color:var(--acento,#0284c7);font-weight:800}'
-    + '#bvCalendario.bv-cal{margin:14px auto 8px;max-width:680px;border:1px solid var(--card-borda,#e5ebf2);border-radius:16px;padding:12px 14px;background:var(--bg2,#f8fafc)}'
-    + '.bv-cal-top{display:flex;align-items:center;justify-content:space-between;margin:0 auto 8px;max-width:100%}'
-    + '.bv-cal-top b{font-size:13px;text-transform:capitalize;color:var(--texto,#0f172a)}'
-    + '.bv-cal-nav{border:1px solid var(--card-borda,#e5ebf2);background:var(--card,#fff);border-radius:9px;width:30px;height:30px;cursor:pointer;font-size:16px;line-height:1;color:var(--texto,#0f172a);font-family:inherit}'
-    + '.bv-cal-nav:disabled{opacity:.35;cursor:default}'
-    + '.bv-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}'
-    + '.bv-cal-grid>span{font-size:10px;font-weight:800;color:var(--texto-sub,#64748b);text-align:center;padding-bottom:6px}'
-    + '.bv-cal-grid>i{display:block;height:46px}'
-    + '.bv-cal-dia{border:1px solid transparent;background:var(--card,#fff);border-radius:9px;height:46px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;cursor:pointer;font-family:inherit;color:var(--texto,#0f172a);padding:0;transition:.12s}'
-    + '.bv-cal-dia span{font-size:12px;font-weight:700;line-height:1.15}'
-    + '.bv-cal-dia em{font-style:normal;font-size:10px;font-weight:800;color:var(--verde,#15803d);line-height:1.15}'
-    + '.bv-cal-dia.tem:hover{border-color:var(--acento,#0284c7);transform:translateY(-1px)}'
-    + '.bv-cal-dia.sem{opacity:.45;cursor:default;background:transparent;border-color:transparent}'
-    + '.bv-cal-dia.menor{background:rgba(21,128,61,.1);border-color:rgba(21,128,61,.35)}'
-    + '.bv-cal-dia.sel{outline:2px solid var(--acento,#0284c7);outline-offset:1px}'
-    + '.bv-cal-pe{margin:8px auto 0;font-size:10.5px;color:var(--texto-sub,#64748b)}'
-    + '.bv-cal-vazio{font-size:12px;color:var(--texto-sub,#64748b)}'
     + '@media(max-width:820px){'
     + 'header .wrap.nav{padding:10px 14px!important;flex-wrap:wrap!important;gap:0!important;align-items:center!important}'
     + 'header .logo{order:1!important;flex:1 1 auto!important;min-width:0;flex-direction:column!important;align-items:flex-start!important;gap:3px!important}'
@@ -163,9 +146,6 @@
     + '#bvPassagens .ptv-tab td{padding:9px 6px!important}'
     + '#bvPassagens .ptv-tab td:nth-child(3){display:none!important}'
     + '#bvPassagens .ptv-tab .p{font-size:13px!important}'
-    + '#bvCalendario.bv-cal{padding:10px 10px 12px!important;border-radius:14px!important}'
-    + '.bv-cal-dia{height:42px!important}.bv-cal-dia em{font-size:8.5px!important}'
-    + '.bv-cal-grid>i{height:42px!important}'
     + '}';
 
   function est() {
@@ -329,152 +309,6 @@
     return m ? m[3] + '/' + m[2] : (iso || '');
   }
 
-  /* ---------- calendário de preços do mês (estilo Google Voos) ---------- */
-  var PRECOS_CACHE = null, PRECOS_PEDIDO = false, CAL_ESTADO = { mes: null, mesas: [], rota: null, idd: '' };
-
-  function carregarPrecos(cb) {
-    if (PRECOS_CACHE) { cb(PRECOS_CACHE); return; }
-    fetch('dados/precos.json?t=' + Date.now())
-      .then(function (r) { return r.json(); })
-      .then(function (j) { PRECOS_CACHE = (j && j.rotas) || {}; cb(PRECOS_CACHE); })
-      .catch(function () { PRECOS_CACHE = {}; cb(PRECOS_CACHE); });
-  }
-  function iata(txt) {
-    if (!txt) return '';
-    if (typeof window.resolverIATA === 'function') return (window.resolverIATA(txt) || '').toUpperCase();
-    var m = String(txt).match(/\(([A-Z]{3})\)/);
-    return m ? m[1] : '';
-  }
-  function mmKey(s) { return String(s || '').slice(0, 7); }
-  function nomeMes(k) {
-    var m = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
-    var y = k.slice(0, 4), n = parseInt(k.slice(5, 7), 10) - 1;
-    return m[n] + ' de ' + y;
-  }
-  function brlCurto(v) { return v ? 'R$ ' + String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : ''; }
-
-  function semAc(s) {
-    return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
-  }
-  /* o coletor guarda a rota pelo aeroporto (BEL-GRU); a busca traz a cidade (SAO).
-     então tenta o código exato e cai para o nome do destino. */
-  function acharRota(rotas, oi, di, nomeDest) {
-    if (!oi) return null;
-    var exata = rotas[oi + '-' + di];
-    if (exata && exata.ofertas && exata.ofertas.length) return exata;
-    var alvo = semAc(nomeDest), achou = null;
-    for (var k in rotas) {
-      var r = rotas[k];
-      if (!r || r.o !== oi || !r.ofertas || !r.ofertas.length) continue;
-      if (r.d === di || semAc(r.nome) === alvo) {
-        if (!achou || r.ofertas.length > achou.ofertas.length) achou = r;
-      }
-    }
-    return achou || exata || null;
-  }
-
-  function precoPorDia(ofertas) {
-    var mapa = {};
-    for (var i = 0; i < ofertas.length; i++) {
-      var o = ofertas[i]; if (!o.preco || !o.ida) continue;
-      if (!mapa[o.ida] || o.preco < mapa[o.ida].preco) mapa[o.ida] = o;
-    }
-    return mapa;
-  }
-
-  function montarCalendario(origem, destino, idaAtual) {
-    var oi = iata(origem), di = iata(destino);
-    var chave = oi + '-' + di;
-    carregarPrecos(function (rotas) {
-      var rota = acharRota(rotas, oi, di, cidade(destino));
-      var alvo = document.querySelector('#bvPassagens .ptv-datas');
-      var velho = document.getElementById('bvCalendario');
-      if (velho) velho.parentNode.removeChild(velho);
-      if (!alvo) return;
-      var box = document.createElement('div');
-      box.id = 'bvCalendario';
-      box.className = 'bv-cal';
-      if (!rota || !rota.ofertas || !rota.ofertas.length) {
-        box.innerHTML = '<div class="bv-cal-vazio">Ainda não temos preços registrados para ' + oi + ' → ' + di +
-          '. Use as datas acima para ver o valor atual no parceiro.</div>';
-        alvo.parentNode.insertBefore(box, alvo.nextSibling);
-        return;
-      }
-      var mapa = precoPorDia(rota.ofertas);
-      var meses = [];
-      for (var k in mapa) { var m = mmKey(k); if (meses.indexOf(m) === -1) meses.push(m); }
-      meses.sort();
-      CAL_ESTADO.meses = meses; CAL_ESTADO.mapa = mapa; CAL_ESTADO.rota = (rota.o && rota.d) ? rota.o + '-' + rota.d : chave;
-      CAL_ESTADO.idd = idaAtual || (meses.length ? meses[0] + '-01' : '');
-      if (!CAL_ESTADO.mes || meses.indexOf(CAL_ESTADO.mes) === -1) {
-        var mm = mmKey(idaAtual || '');
-        CAL_ESTADO.mes = meses.indexOf(mm) !== -1 ? mm : meses[0];
-      }
-      box.innerHTML = desenharCal(rota);
-      alvo.parentNode.insertBefore(box, alvo.nextSibling);
-      ligarCal();
-    });
-  }
-
-  function desenharCal(rota) {
-    var mes = CAL_ESTADO.mes, mapa = CAL_ESTADO.mapa, meses = CAL_ESTADO.meses;
-    var idx = meses.indexOf(mes);
-    var ano = parseInt(mes.slice(0, 4), 10), mnum = parseInt(mes.slice(5, 7), 10);
-    var primeiro = new Date(ano, mnum - 1, 1), dias = new Date(ano, mnum, 0).getDate();
-    var vazio = primeiro.getDay();
-    var html = '<div class="bv-cal-top">'
-      + '<button type="button" class="bv-cal-nav" data-dir="-1"' + (idx <= 0 ? ' disabled' : '') + '>‹</button>'
-      + '<b>' + nomeMes(mes) + '</b>'
-      + '<button type="button" class="bv-cal-nav" data-dir="1"' + (idx >= meses.length - 1 ? ' disabled' : '') + '>›</button>'
-      + '</div><div class="bv-cal-grid"><span>D</span><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span>';
-    for (var v = 0; v < vazio; v++) html += '<i></i>';
-    var minMes = null;
-    for (var d in mapa) if (mmKey(d) === mes && (minMes === null || mapa[d].preco < minMes)) minMes = mapa[d].preco;
-    for (var dia = 1; dia <= dias; dia++) {
-      var iso = mes + '-' + (dia < 10 ? '0' + dia : dia);
-      var of = mapa[iso];
-      var cls = 'bv-cal-dia' + (of ? ' tem' : ' sem') + (of && of.preco === minMes ? ' menor' : '') + (iso === CAL_ESTADO.idd ? ' sel' : '');
-      html += '<button type="button" class="' + cls + '" data-dia="' + iso + '"' + (of ? '' : ' disabled') + '>'
-        + '<span>' + dia + '</span>' + (of ? '<em>' + brlCurto(of.preco) + '</em>' : '') + '</button>';
-    }
-    html += '</div>';
-    var at = (rota.atualizado || '').slice(0, 10);
-    html += '<div class="bv-cal-pe">Preço de ida por pessoa, taxas inclusas · registrado em '
-      + (at ? at.slice(8, 10) + '/' + at.slice(5, 7) : '—') + '. Toque em um dia para usar essa data.</div>';
-    return html;
-  }
-
-  function ligarCal() {
-    var box = document.getElementById('bvCalendario'); if (!box) return;
-    var navs = box.querySelectorAll('.bv-cal-nav');
-    for (var i = 0; i < navs.length; i++) {
-      navs[i].addEventListener('click', function () {
-        var i2 = CAL_ESTADO.meses.indexOf(CAL_ESTADO.mes) + parseInt(this.getAttribute('data-dir'), 10);
-        if (i2 < 0 || i2 >= CAL_ESTADO.meses.length) return;
-        CAL_ESTADO.mes = CAL_ESTADO.meses[i2];
-        box.innerHTML = desenharCal({ atualizado: (PRECOS_CACHE[CAL_ESTADO.rota] || {}).atualizado });
-        ligarCal();
-      });
-    }
-    var dias = box.querySelectorAll('.bv-cal-dia.tem');
-    for (var k = 0; k < dias.length; k++) {
-      dias[k].addEventListener('click', function () {
-        var iso = this.getAttribute('data-dia');
-        var of = CAL_ESTADO.mapa[iso]; if (!of) return;
-        CAL_ESTADO.idd = iso;
-        var i1 = document.getElementById('bvIda'), i2v = document.getElementById('bvVolta');
-        var noites = 7;
-        if (i1.value && i2v.value) {
-          var dd = (new Date(i2v.value) - new Date(i1.value)) / 864e5;
-          if (dd > 0) noites = dd;
-        }
-        i1.value = iso;
-        i2v.value = new Date(new Date(iso).getTime() + noites * 864e5).toISOString().slice(0, 10);
-        buscar();
-      });
-    }
-  }
-
   /* move o motor de voos para a seção 1 e clona os hotéis do destino para a seção 2 */
   function encaixar(dest) {
     var box = document.getElementById('ptvBoxV23');
@@ -493,10 +327,6 @@
     var rotas = document.getElementById('secRotasHome');
     if (rotas && alvo && !alvo.contains(rotas)) { rotas.style.display = 'block'; alvo.appendChild(rotas); }
 
-    if (box && !document.getElementById('bvCalendario')) {
-      var oI = document.getElementById('bvOrig'), dI = document.getElementById('bvDest'), idI = document.getElementById('bvIda');
-      montarCalendario(oI ? oI.value : '', dI ? dI.value : dest, idI ? idI.value : '');
-    }
     var grade = document.getElementById('bvHoteis');
     if (!grade || grade.getAttribute('data-pronto')) return;
     var d = cidade(dest), dn = d.toLowerCase();

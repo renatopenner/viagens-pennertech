@@ -189,6 +189,18 @@
       '.ptv-serv span{color:var(--texto-sub,#5b7286);font-size:.76rem}',
       '.ptv-nota{font-size:.76rem;color:var(--texto-sub,#5b7286);line-height:1.55;margin-top:14px;border-top:1px solid var(--card-borda,#e5ebf2);padding-top:10px}',
       '.ptv-link-rota{display:inline-block;margin-top:10px;font-size:.82rem;font-weight:700;color:var(--acento,#0284c7);text-decoration:none}',
+      '.ptv-tr-top td{background:rgba(21,128,61,.06)}',
+      '.ptv-dia-tit{margin:16px 0 2px;font-size:.9rem;font-weight:800;color:var(--texto,#0f172a)}',
+      '.ptv-dia-tit span{display:block;font-size:.74rem;font-weight:600;color:var(--texto-sub,#5b7286);margin-top:2px}',
+      '.ptv-dia-obs{font-size:.74rem;color:var(--texto-sub,#5b7286);margin-top:4px}',
+      '.ptv-oida{font-style:normal;font-size:.72rem;color:var(--texto-sub,#5b7286)}',
+      '@media(max-width:820px){#bvPassagens .ptv-tab.ptv-tab-dia td:nth-child(3){display:table-cell!important}#bvPassagens .ptv-tab.ptv-tab-dia td:nth-child(2){display:none!important}}',
+      '.ptv-link-dia{display:inline-block;margin-top:10px;font-size:.8rem;font-weight:700;color:var(--acento,#0284c7);text-decoration:none}',
+      '.ptv-toggle-dia{margin-top:8px;cursor:pointer;border:1px solid var(--card-borda,#e5ebf2);background:var(--card,#fff);color:var(--acento,#0284c7);font-weight:700;font-size:.8rem;padding:9px 14px;border-radius:10px;font-family:inherit}',
+      '.ptv-toggle-dia:hover{border-color:var(--acento,#0284c7)}',
+      '.ptv-aviso{background:rgba(2,132,199,.06);border:1px solid rgba(2,132,199,.25);border-radius:12px;padding:12px 14px;margin-top:12px}',
+      '.ptv-aviso b{display:block;font-size:.9rem;color:var(--texto,#0f172a);margin-bottom:3px}',
+      '.ptv-aviso span{font-size:.78rem;color:var(--texto-sub,#5b7286)}',
       '.rotas-home-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:10px;margin-top:12px}',
       '.rotas-home-item{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg2,#eef3f8);border:1px solid var(--card-borda,#e5ebf2);border-radius:12px;padding:11px 14px;text-decoration:none}',
       '.rotas-home-item:hover{border-color:var(--acento,#0284c7)}',
@@ -244,6 +256,29 @@
       '</div>';
   }
 
+  function durTxt(min) {
+    if (!min) return '';
+    var h = Math.floor(min / 60), m = min % 60;
+    return h + 'h' + (m ? ('0' + m).slice(-2) : '');
+  }
+  function difDias(iso, alvo) {
+    var a = new Date(iso + 'T00:00:00'), b = new Date(alvo + 'T00:00:00');
+    return Math.abs(Math.round((a - b) / 864e5));
+  }
+  function linhaVoo(o, destaque, mostraData, voltaBusca) {
+    var e = (o.escalas === 0) ? 'direto' : (o.escalas || 0) + ' escala' + ((o.escalas || 0) > 1 ? 's' : '');
+    var dur = durTxt(o.duracao);
+    return '<tr' + (destaque ? ' class="ptv-tr-top"' : '') + '>' +
+      (mostraData ? '<td>' + dataBR(o.ida) + (o.volta ? ' → ' + dataBR(o.volta) : ' <em class="ptv-oida">só ida</em>') + '</td>' : '') +
+      '<td>' + esc(o.cia || '—') + (o.voo ? ' ' + esc(o.voo) : '') + ' <em class="ptv-oida">· ' + e +
+        (voltaBusca && o.volta && o.volta !== voltaBusca ? ' · volta ' + dataBR(o.volta) : '') + '</em></td>' +
+      '<td>' + (dur || '—') + '</td>' +
+      '<td class="p">' + brl(o.preco) + '</td>' +
+      '<td class="al"><a href="' + linkTarifa(o.link) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">ver</a>' +
+      ' <button type="button" class="ptv-al" title="Criar alerta para esta data e preço" data-ida="' + o.ida +
+      '" data-volta="' + (o.volta || '') + '" data-preco="' + o.preco + '">📬</button></td></tr>';
+  }
+
   function renderBusca(orig, dest, destNome, ida, volta) {
     var alvo = document.getElementById('ptvResultadosV23');
     if (!alvo) return;
@@ -254,44 +289,104 @@
     var html = '<div class="ptv-card"><div class="ptv-rota">' + titulo + '</div>' +
       '<div class="ptv-datas">' + datas + ' · 1 passageiro · econômica</div>';
 
-    if (rota && rota.ofertas && rota.ofertas.length) {
-      // 10 melhores ofertas registradas desta rota, da mais barata para a mais cara
-      var melhores = rota.ofertas.filter(function (x) { return x.preco; })
-        .sort(function (a, b) { return a.preco - b.preco; }).slice(0, 10);
-      var m0 = melhores[0];
-      html += '<div class="ptv-mini"><b>' + brl(m0.preco) + '</b>' +
-        '<em>menor tarifa registrada · ' + dataBR(m0.ida) + (m0.volta ? ' → ' + dataBR(m0.volta) : '') +
-        ' · ' + esc(m0.cia || '') + (m0.escalas === 0 ? ' · direto' : ' · ' + m0.escalas + ' escala(s)') + '</em></div>';
-      html += '<div class="ptv-acoes">' +
-        '<a class="ptv-a ptv-a-prim" href="' + linkTarifa(m0.link) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Ver esta tarifa no Aviasales →</a>' +
-        '<a class="ptv-a ptv-a-sec" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Mesmas datas na Trip.com</a>' +
-        '</div>';
-      html += '<div class="ptv-tab-cap">' + (melhores.length > 1
-        ? (melhores.length === 10 ? '10 melhores ofertas registradas' : melhores.length + ' ofertas registradas desta rota')
-        : 'Oferta registrada') + ' — da mais barata para a mais cara</div>';
-      html += '<table class="ptv-tab">';
-      melhores.forEach(function (o, idx) {
-        html += '<tr' + (idx === 0 ? ' class="ptv-tr-top"' : '') + '><td>' + dataBR(o.ida) + (o.volta ? ' → ' + dataBR(o.volta) : ' <em style="font-style:normal;font-size:.72rem;color:var(--texto-sub)">(só ida)</em>') + '</td>' +
-          '<td>' + esc(o.cia || '') + '</td>' +
-          '<td>' + (o.escalas === 0 ? 'direto' : o.escalas + ' escala(s)') + '</td>' +
-          '<td class="p">' + brl(o.preco) + '</td>' +
-          '<td><a href="' + linkTarifa(o.link) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">ver</a></td>' +
-          '<td class="al"><button type="button" class="ptv-al" title="Criar alerta para esta data e preço" data-ida="' + o.ida + '" data-volta="' + (o.volta || '') + '" data-preco="' + o.preco + '">📬 alerta</button></td></tr>';
-      });
-      html += '</table>';
-      if (pagina) {
-        html += '<a class="ptv-link-rota" href="rotas/' + esc(pagina.arquivo) + '">Ver a página completa desta rota (todas as datas) →</a>';
+    /* voos da data buscada em destaque; outras datas ficam recolhidas */
+    var vistas = {}, unicas = [];
+    (rota && rota.ofertas ? rota.ofertas : []).forEach(function (x) {
+      if (!x.preco) return;
+      var k = [x.ida, x.volta, x.cia, x.voo || (x.escalas + '-' + x.duracao)].join('|');
+      var ja = vistas[k];
+      if (ja) { if (x.preco < ja.preco) ja.preco = x.preco, ja.link = x.link, ja.duracao = x.duracao; return; }
+      vistas[k] = x; unicas.push(x);
+    });
+    var todas = unicas.sort(function (a, b) { return a.preco - b.preco; });
+    var doDia = todas.filter(function (x) { return x.ida === ida; });
+    var daVolta = volta ? doDia.filter(function (x) { return x.volta === volta; }) : [];
+    var lista = daVolta.length ? daVolta : doDia;
+    var outras = todas.filter(function (x) { return x.ida !== ida; });
+    var topo = lista.length ? lista[0] : null;
+    var i0, i1, i2, i3;
+
+    if (topo) {
+      if (volta && !daVolta.length) {
+        html += '<div class="ptv-aviso"><b>Nenhuma tarifa registrada exatamente para ' + dataBR(ida) + ' → ' + dataBR(volta) + '.</b>' +
+          '<span>Abaixo estão os vôos de ' + dataBR(ida) + ' com as datas de volta disponíveis; para as suas datas exatas, veja ao vivo:</span></div>' +
+          '<div class="ptv-acoes">' +
+          '<a class="ptv-a ptv-a-prim" href="' + linkAviasalesRota(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Ver ' + dataBR(ida) + ' → ' + dataBR(volta) + ' ao vivo →</a>' +
+          '<a class="ptv-a ptv-a-sec" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Trip.com com estas datas</a>' +
+          '</div>';
+      } else {
+        html += '<div class="ptv-mini"><b>' + brl(topo.preco) + '</b><em>menor tarifa de ' + dataBR(ida) +
+          (topo.volta ? ' a ' + dataBR(topo.volta) : ' (só ida)') + ' · ' + esc(topo.cia || '') +
+          (topo.escalas === 0 ? ' · direto' : ' · ' + (topo.escalas || 0) + ' escala' + ((topo.escalas || 0) > 1 ? 's' : '')) +
+          (topo.duracao ? ' · ' + durTxt(topo.duracao) : '') + '</em></div>';
+        html += '<div class="ptv-acoes">' +
+          '<a class="ptv-a ptv-a-prim" href="' + linkTarifa(topo.link) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Ver esta tarifa no Aviasales →</a>' +
+          '<a class="ptv-a ptv-a-sec" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Mesmas datas na Trip.com</a>' +
+          '</div>';
       }
-      var at = rota.atualizado || '';
-      html += '<div class="ptv-obs">Tarifas registradas em ' + esc(at.slice(8, 10) + '/' + at.slice(5, 7)) +
-        '. Preço por pessoa, taxas incluídas; pode mudar até a compra — confirme no parceiro.</div>';
+      html += '<div class="ptv-dia-tit">✈️ Vôos para ' + dataBR(ida) + (volta ? ' → ' + dataBR(volta) : '') +
+        ' <span>' + (lista.length === 1 ? '1 vôo registrado nesta data' : lista.length + ' vôos registrados nesta data') +
+        (lista.length < 5 ? ' · o parceiro mostra todos os horários' : '') + '</span></div>';
+      if (volta && !daVolta.length) {
+        html += '<div class="ptv-dia-obs">A data de volta de cada tarifa aparece ao lado do vôo.</div>';
+      } else if (volta && daVolta.length < doDia.length) {
+        html += '<div class="ptv-dia-obs">Parte das tarifas abaixo tem outra data de volta — o valor muda.</div>';
+      }
+      html += '<table class="ptv-tab ptv-tab-dia"><tbody>';
+      for (i0 = 0; i0 < Math.min(5, lista.length); i0++) html += linhaVoo(lista[i0], i0 === 0, false, volta);
+      html += '</tbody>';
+      if (lista.length > 5) {
+        html += '<tbody id="ptvMaisDia" hidden>';
+        for (i1 = 5; i1 < lista.length; i1++) html += linhaVoo(lista[i1], false, false, volta);
+        html += '</tbody>';
+      }
+      html += '</table>';
+      if (lista.length < 5) {
+        html += '<a class="ptv-link-dia" href="' + linkAviasalesRota(orig, dest, ida, volta) +
+          '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Ver todos os horários de ' +
+          dataBR(ida) + ' no Aviasales →</a>';
+      }
+      if (lista.length > 5) {
+        var restN = lista.length - 5;
+        html += '<button type="button" class="ptv-toggle-dia" data-alvo="ptvMaisDia" data-rotulo="＋ ver mais ' +
+          restN + (restN === 1 ? ' vôo' : ' vôos') + ' desta data">＋ ver mais ' +
+          restN + (restN === 1 ? ' vôo' : ' vôos') + ' desta data</button>';
+      }
     } else {
-      html += '<div class="ptv-obs" style="margin-top:12px">Ainda não registramos tarifas desta rota. ' +
-        'O preço atual está no site do parceiro, com estas mesmas datas já preenchidas:</div>' +
+      html += '<div class="ptv-aviso"><b>Ainda não temos tarifa registrada para ' + dataBR(ida) + '.</b>' +
+        '<span>Veja os vôos dessa data ao vivo no parceiro, com as datas já preenchidas:</span></div>' +
         '<div class="ptv-acoes">' +
-        '<a class="ptv-a ptv-a-prim" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Ver preços na Trip.com →</a>' +
-        '<a class="ptv-a ptv-a-sec" href="' + linkAviasalesRota(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Comparar no Aviasales</a>' +
+        '<a class="ptv-a ptv-a-prim" href="' + linkAviasalesRota(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Ver vôos de ' + dataBR(ida) + ' ao vivo →</a>' +
+        '<a class="ptv-a ptv-a-sec" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Trip.com com estas datas</a>' +
         '</div>';
+      if (outras.length) {
+        var prox = outras.slice().sort(function (a, b) {
+          var d1 = difDias(a.ida, ida), d2 = difDias(b.ida, ida);
+          return d1 !== d2 ? d1 - d2 : a.preco - b.preco;
+        }).slice(0, 5);
+        html += '<div class="ptv-dia-tit">Datas próximas com preço registrado <span>as mais baratas perto de ' + dataBR(ida) + '</span></div>' +
+          '<table class="ptv-tab"><tbody>';
+        for (i2 = 0; i2 < prox.length; i2++) html += linhaVoo(prox[i2], i2 === 0, true);
+        html += '</tbody></table>';
+      }
+    }
+
+    if (topo && outras.length) {
+      var out10 = outras.slice(0, 10);
+      html += '<div class="ptv-dia-tit ptv-dia-outras">Outras datas registradas <span>da mais barata para a mais cara</span></div>' +
+        '<table class="ptv-tab"><tbody>';
+      for (i3 = 0; i3 < Math.min(5, out10.length); i3++) html += linhaVoo(out10[i3], false, true);
+      html += '</tbody>';
+      if (out10.length > 5) {
+        html += '<tbody id="ptvMaisDatas" hidden>';
+        for (i3 = 5; i3 < out10.length; i3++) html += linhaVoo(out10[i3], false, true);
+        html += '</tbody>';
+      }
+      html += '</table>';
+      if (out10.length > 5) {
+        html += '<button type="button" class="ptv-toggle-dia" data-alvo="ptvMaisDatas" data-rotulo="＋ ver mais ' +
+          (out10.length - 5) + ' datas">＋ ver mais ' + (out10.length - 5) + ' datas</button>';
+      }
     }
 
     html += '<form class="ptv-alerta" data-orig="' + esc(orig) + '" data-dest="' + esc(dest) + '" data-ida="' + ida +
@@ -314,6 +409,19 @@
     if (window.PTVAlerta) {
       var forms = alvo.querySelectorAll('form.ptv-alerta');
       for (var f = 0; f < forms.length; f++) window.PTVAlerta.montar(forms[f]);
+    }
+
+    var tgs = alvo.querySelectorAll('.ptv-toggle-dia');
+    for (var t = 0; t < tgs.length; t++) {
+      (function (b) {
+        b.addEventListener('click', function () {
+          var alvoB = document.getElementById(b.getAttribute('data-alvo'));
+          if (!alvoB) return;
+          var abrir = alvoB.hasAttribute('hidden');
+          if (abrir) alvoB.removeAttribute('hidden'); else alvoB.setAttribute('hidden', '');
+          b.textContent = abrir ? '－ ver menos' : (b.getAttribute('data-rotulo') || '＋ ver mais');
+        });
+      })(tgs[t]);
     }
 
     var botoes = alvo.querySelectorAll('a[data-parceiro]');
