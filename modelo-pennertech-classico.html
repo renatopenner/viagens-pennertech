@@ -1411,6 +1411,21 @@ document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closes
     inputBusca.addEventListener('input', filtrar);
   }
 
+  // Monetizar busca do formulário Booking.com via Travelpayouts
+  var bookingForm = document.querySelector('.booking-form');
+  if (bookingForm) {
+    bookingForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var fd = new FormData(bookingForm);
+      var target = new URL('https://www.booking.com/searchresults.pt-br.html');
+      fd.forEach(function(val, key) { if (val) target.searchParams.set(key, val); });
+      target.searchParams.set('aid', aidPadrao || '8138741');
+      target.searchParams.set('label', 'pennertech-viagens');
+      var tpUrl = 'https://tp.media/r?marker=812990&p=4115&u=' + encodeURIComponent(target.toString());
+      window.open(tpUrl, '_blank', 'noopener,noreferrer');
+    });
+  }
+
   // Gestão Unificada de Links de Afiliado Booking.com
   var aidPadrao = (window.BOOKING_AID || new URLSearchParams(window.location.search).get('aid') || '8138741').trim();
   var cjPid = '101942522';

@@ -165,7 +165,7 @@
   function aviasales(o, d, ida, volta) {
     var oi = (window.resolverIATA ? window.resolverIATA(o) : '') || 'SAO';
     var di = (window.resolverIATA ? window.resolverIATA(d) : '') || '';
-    if (!di) return 'https://br.aviasales.com/';
+    if (!di) return tp(AFF.pAvia, 'https://br.aviasales.com/');
     var dd = function (x) { return x ? (x.slice(8, 10) + x.slice(5, 7)) : ''; };
     var raw = di ? 'https://br.aviasales.com/search/' + oi + dd(ida) + di + (volta ? dd(volta) : '') + '1' : 'https://br.aviasales.com/';
     return tp(AFF.pAvia, raw);

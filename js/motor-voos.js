@@ -23,6 +23,7 @@
     marker: '812990',
     pAviasales: '4114',
     pBooking: '4115',
+    pViator: '3249',
     viatorMid: '10476'
   };
 
@@ -80,7 +81,7 @@
   }
   function linkAtracoes(nome) {
     return 'https://tp.media/r?marker=' + AFF.marker + '&p=' + AFF.pViator +
-      '&ued=' + enc('https://www.viator.com/pt-BR/searchResults/all?text=' + nome);
+      '&u=' + enc('https://www.viator.com/pt-BR/searchResults/all?text=' + nome);
   }
   function linkEsim() {
     return 'https://www.awin1.com/cread.php?awinmid=' + AFF.esimMid + '&awinaffid=' + AFF.awin +
@@ -353,8 +354,8 @@
           restN + (restN === 1 ? ' vôo' : ' vôos') + ' desta data</button>';
       }
     } else {
-      html += '<div class="ptv-aviso"><b>Ainda não temos tarifa registrada para ' + dataBR(ida) + '.</b>' +
-        '<span>Veja os vôos dessa data ao vivo no parceiro, com as datas já preenchidas:</span></div>' +
+      html += '<div class="ptv-aviso"><b>🔍 Pesquisa em tempo real para ' + dataBR(ida) + '</b>' +
+        '<span>Abrimos a consulta ao vivo no Aviasales com suas datas já preenchidas (ou clique abaixo se o bloqueador de pop-up impediu a abertura):</span></div>' +
         '<div class="ptv-acoes">' +
         '<a class="ptv-a ptv-a-prim" href="' + linkAviasalesRota(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="aviasales">Ver vôos de ' + dataBR(ida) + ' ao vivo →</a>' +
         '<a class="ptv-a ptv-a-sec" href="' + linkTrip(orig, dest, ida, volta) + '" target="_blank" rel="noopener sponsored" data-parceiro="trip">Trip.com com estas datas</a>' +
@@ -484,7 +485,16 @@
         var vV = document.getElementById('dataVoltaVoo'); if (vV) vV.value = volta;
       }
 
-      if (PRECOS) renderBusca(orig, dest, nomeDestino, ida, volta);
+      if (PRECOS) {
+        var rInfo = PRECOS.rotas && PRECOS.rotas[orig + '-' + dest];
+        var temData = rInfo && rInfo.ofertas && rInfo.ofertas.some(function (o) { return o.ida === ida; });
+        if (!temData && dest) {
+          window.open(linkAviasalesRota(orig, dest, ida, volta), '_blank', 'noopener,noreferrer');
+        }
+        renderBusca(orig, dest, nomeDestino, ida, volta);
+      } else if (dest) {
+        window.open(linkAviasalesRota(orig, dest, ida, volta), '_blank', 'noopener,noreferrer');
+      }
       carregarDados(function () { renderBusca(orig, dest, nomeDestino, ida, volta); });
 
       var boxR = document.getElementById('ptvBoxV23');

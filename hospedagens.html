@@ -2471,7 +2471,7 @@ function executarFiltroPorDestino(destino, cin, cout, orig) {
   // Gastronomia
   var urlGastro = (destInfo && destInfo.link_gastronomia) 
     ? destInfo.link_gastronomia 
-    : ('https://www.thefork.com.br/search?text=' + enc);
+    : ('https://tp.media/r?marker=812990&p=3249&u=' + encodeURIComponent('https://www.viator.com/searchResults/all?text=' + decodeURIComponent(enc) + ' gastronomia'));
 
   // eSIM e Seguro Viagem
   var urlEsim = (destInfo && destInfo.link_esim) ? destInfo.link_esim : ('https://www.awin1.com/cread.php?awinmid=131908&awinaffid=' + AWIN_AFFID + '&ued=https%3A%2F%2Fesimprime.com%2F');
