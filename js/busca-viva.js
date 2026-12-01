@@ -330,7 +330,7 @@
     var grade = document.getElementById('bvHoteis');
     if (!grade || grade.getAttribute('data-pronto')) return;
     var d = cidade(dest), dn = d.toLowerCase();
-    var achados = [], cards = document.querySelectorAll('.hotel-card');
+    var achados = [], cards = document.querySelectorAll('#gridHoteis .hotel-card, #gridInternacionalHoteis .hotel-card');
     for (var i = 0; i < cards.length && achados.length < 4; i++) {
       var c = cards[i];
       var cidadeCard = (c.getAttribute('data-cidade') || '').toLowerCase();
