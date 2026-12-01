@@ -183,7 +183,7 @@
     document.getElementById('bvResultados').innerHTML = ''
       + secao(1, '✈️', 'Passagens aéreas', 'Menor tarifa registrada agora — o botão abre a mesma oferta.', '<div id="bvPassagens"></div>', '#bvAlerta', '📬 Alerta de preço')
       + secao(2, '🏨', 'Hotéis em ' + d, 'Curadoria própria e Booking com cancelamento grátis.', '<div class="bv-row" id="bvHoteis"></div>', 'hospedagens.html', 'Ver hospedagens')
-      + secao(3, '🎟️', 'Atrações em ' + d, 'Ingressos, tours e experiências com guia local.', linha(d, 'atr'), 'atracoes.html', 'Ver atrações')
+      + secao(3, '🎟️', 'Atrações em ' + d, 'Destaques curados com foto e ingresso oficial comissionado.', '<div class="bv-row" id="bvAtracoes"></div>', 'atracoes.html', 'Ver atrações')
       + secao(4, '🧳', 'Fechando a viagem', 'Carro, internet e seguro com desconto de parceiro.', linha(d, 'fim'), '', '');
     ligarTracking();
     return d;
@@ -327,42 +327,50 @@
     var rotas = document.getElementById('secRotasHome');
     if (rotas && alvo && !alvo.contains(rotas)) { rotas.style.display = 'block'; alvo.appendChild(rotas); }
 
-    var grade = document.getElementById('bvHoteis');
-    if (!grade || grade.getAttribute('data-pronto')) return;
     var d = cidade(dest), dn = d.toLowerCase();
-    var achados = [], cards = document.querySelectorAll('#gridHoteis .hotel-card, #gridInternacionalHoteis .hotel-card');
-    for (var i = 0; i < cards.length && achados.length < 4; i++) {
-      var c = cards[i];
-      var cidadeCard = (c.getAttribute('data-cidade') || '').toLowerCase();
-      if (!cidadeCard) continue;
-      if (cidadeCard.indexOf(dn) === -1 && dn.indexOf(cidadeCard) === -1) continue;
-      if (c.querySelector('.card-badge-pill') && /viator|localiza/i.test(c.querySelector('.card-badge-pill').textContent)) continue;
-      achados.push(c);
+    function preencherGrade(gradeId, selector, fallbackFn) {
+      var grade = document.getElementById(gradeId);
+      if (!grade || grade.getAttribute('data-pronto')) return;
+      var achados = [], cards = document.querySelectorAll(selector);
+      for (var i = 0; i < cards.length && achados.length < 4; i++) {
+        var c = cards[i];
+        var cidadeCard = (c.getAttribute('data-cidade') || '').toLowerCase();
+        if (!cidadeCard) continue;
+        if (cidadeCard.indexOf(dn) === -1 && dn.indexOf(cidadeCard) === -1) continue;
+        achados.push(c);
+      }
+      if (!achados.length) {
+        grade.innerHTML = fallbackFn();
+      } else {
+        var html = '';
+        for (var k = 0; k < achados.length; k++) {
+          var img = achados[k].querySelector('img');
+          var tit = achados[k].querySelector('.hotel-title-luxe');
+          var loc = achados[k].querySelector('.hotel-loc-line');
+          var pr = achados[k].querySelector('.hotel-price-luxe');
+          var a = achados[k].querySelector('.hotel-action-link');
+          html += '<div class="bv-hotel">' + (img ? '<img src="' + img.getAttribute('src') + '" alt="" loading="lazy">' : '')
+            + '<div class="bv-hb"><b>' + (tit ? tit.textContent : '') + '</b>'
+            + '<small>' + (loc ? loc.textContent.trim() : '') + '</small>'
+            + '<small>' + (pr ? pr.textContent.trim() : '') + '</small>'
+            + '<a href="' + (a ? a.getAttribute('href') : booking(d)) + '" target="_blank" rel="noopener sponsored">Ver tarifa →</a></div></div>';
+        }
+        grade.innerHTML = html;
+      }
+      grade.setAttribute('data-pronto', '1');
     }
-    if (!achados.length) {
-      // sem hotel próprio: três atalhos de hospedagem no Booking (todos comissionados)
+
+    preencherGrade('bvHoteis', '#gridHoteis .hotel-card, #gridInternacionalHoteis .hotel-card', function () {
       var bk = function (extra) { return tp(AFF.pBooking, 'https://www.booking.com/searchresults.pt-br.html?ss=' + enc(d) + extra + '&label=pennertech-hotel'); };
-      grade.innerHTML = chip('🏨', 'Hotéis 4★ e 5★', 'Melhores avaliações em ' + d, bk('&nflt=class%3D4'))
+      return chip('🏨', 'Hotéis 4★ e 5★', 'Melhores avaliações em ' + d, bk('&nflt=class%3D4'))
         + chip('🛏️', 'Pousadas e B&B', 'Charme e bom preço', bk('&nflt=ht_id%3D204'))
         + chip('🌴', 'Resorts e all-inclusive', 'Para descansar sem pensar', bk('&nflt=ht_id%3D206'))
         + chip('💎', 'Melhor custo-benefício', 'Ordenado por nota e preço', bk('&order=review_score_and_price'));
-    } else {
-      var html = '';
-      for (var k = 0; k < achados.length; k++) {
-        var img = achados[k].querySelector('img');
-        var tit = achados[k].querySelector('.hotel-title-luxe');
-        var loc = achados[k].querySelector('.hotel-loc-line');
-        var pr = achados[k].querySelector('.hotel-price-luxe');
-        var a = achados[k].querySelector('.hotel-action-link');
-        html += '<div class="bv-hotel">' + (img ? '<img src="' + img.getAttribute('src') + '" alt="" loading="lazy">' : '')
-          + '<div class="bv-hb"><b>' + (tit ? tit.textContent : '') + '</b>'
-          + '<small>' + (loc ? loc.textContent.trim() : '') + '</small>'
-          + '<small>' + (pr ? pr.textContent.trim() : '') + '</small>'
-          + '<a href="' + (a ? a.getAttribute('href') : booking(d)) + '" target="_blank" rel="noopener sponsored">Ver tarifa →</a></div></div>';
-      }
-      grade.innerHTML = html;
-    }
-    grade.setAttribute('data-pronto', '1');
+    });
+
+    preencherGrade('bvAtracoes', '#gridAtracoes .hotel-card, #gridInternacionalAtracoes .hotel-card', function () {
+      return chip('🎟️', 'Destaques e ingressos em ' + d, 'Viator · confirmação imediata', tp('3249', 'https://www.viator.com/pt-BR/searchResults/all?text=' + enc(d)));
+    });
     ligarTracking();
   }
 
