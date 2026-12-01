@@ -329,6 +329,11 @@ footer a:hover{color:#c9f4ff!important}
   font-weight:800!important;
   color:var(--st-on-surface)!important
 }
+.rot-rede{grid-template-columns:repeat(auto-fit,minmax(168px,1fr))!important;gap:10px!important}
+.rot-cart{padding:14px!important}
+.rot-cart b{font-size:.92rem!important}
+.rot-cart span{font-size:.78rem!important}
+
 .rot-hero{
   border-radius:var(--st-raio)!important;
   background:linear-gradient(150deg,#fff 0%,var(--st-surface-low,#faf2ee) 100%)!important;

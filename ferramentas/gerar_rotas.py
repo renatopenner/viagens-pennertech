@@ -165,7 +165,7 @@ def pagina(titulo, descricao, url, corpo, jsonld=""):
 <meta property="og:site_name" content="PennerTech Viagens">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="stylesheet" href="../css/visual-2026.css?v=2026d">
-<link rel="stylesheet" href="../css/stitch-hero.css?v=2">
+<link rel="stylesheet" href="../css/stitch-hero.css?v=3">
 <style>%s</style>
 %s
 </head>
@@ -190,7 +190,16 @@ Ao reservar por um link do site, podemos receber comissão, sem custo adicional 
 <script src="../js/alertas.js?v=20261129_v23"></script>
 <script src="../js/consentimento.js?v=20261129_v23"></script>
 <script src="../img/fix-imgs.js"></script>
-<script src="../js/stitch-ui.js?v=2" defer></script>\n</body></html>""" % (titulo, descricao, url, titulo, descricao, url, ESTILO, jsonld, corpo)
+<script src="../js/stitch-ui.js?v=3" defer></script>\n</body></html>""" % (titulo, descricao, url, titulo, descricao, url, ESTILO, jsonld, corpo)
+
+
+BRASIL = {
+    "Balneário Camboriú", "Belo Horizonte", "Brasília", "Campo Grande", "Cuiabá", "Curitiba",
+    "Florianópolis", "Fortaleza", "Foz do Iguaçu", "Goiânia", "Ilhéus", "Jericoacoara",
+    "João Pessoa", "Macapá", "Maceió", "Manaus", "Marabá", "Natal", "Porto Alegre",
+    "Porto Seguro", "Porto Velho", "Recife", "Rio de Janeiro", "Salvador", "Santarém",
+    "São Luís", "São Paulo", "Teresina", "Vitória",
+}
 
 
 def cartao_hotel(dest_nome, checkin, checkout):
@@ -199,10 +208,13 @@ def cartao_hotel(dest_nome, checkin, checkout):
 <a class="rot-cart" href="%s" target="_blank" rel="noopener sponsored"><b>🎟️ Passeios e ingressos</b><span>Atrações em %s no Viator</span></a>
 <a class="rot-cart" href="%s" target="_blank" rel="noopener sponsored"><b>📱 Chip eSIM</b><span>Internet no destino sem roaming</span></a>
 <a class="rot-cart" href="%s" target="_blank" rel="noopener sponsored"><b>🛡️ Seguro viagem</b><span>Cotação em 2 minutos</span></a>
+<a class="rot-cart" href="%s" target="_blank" rel="noopener sponsored"><b>🚗 Aluguel de carros</b><span>%s</span></a>
 </div>""" % (
         af.booking_hotel(dest_nome, checkin, checkout), dest_nome,
         af.viator("searchProducts?text=" + dest_nome.replace(" ", "%20")), dest_nome,
-        af.esim("europe"), af.seguro())
+        af.esim("europe"), af.seguro(),
+        af.unidas() if dest_nome in BRASIL else af.carros(),
+        ("Unidas — retirada no aeroporto de %s" % dest_nome) if dest_nome in BRASIL else ("Compare locadoras em %s" % dest_nome))
 
 
 def cartao_alerta(o, d, nome_d, ida, volta, preco):
