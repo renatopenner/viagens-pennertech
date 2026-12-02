@@ -16,6 +16,11 @@ AWIN_VIATOR = "10476"     # Viator ES & LATAM — o p=3249 do Travelpayouts esta
 AWIN_RENTCARS = "114348"
 AWIN_LOCALIZA = "106065"
 AWIN_UNIDAS = "70066"
+PCRID = "15876"
+SEGUROS_PROMO = "https://www.segurospromo.com.br/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog"
+VAI_DE_PROMO = "https://www.vaidepromo.com.br/passagens-aereas/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog"
+TRAVEL_BDS = "https://www.parceirospromo.com.br/partners/affiliate/travel-bds?page=https://travelbds.com&utm_medium=afiliado&pcrid=15876&utm_source=site-blog"
+FLUENCY_PASS = "https://www.parceirospromo.com.br/partners/affiliate/fluencypass?page=https://fluencypass.com/plans&utm_medium=afiliado&pcrid=15876&utm_source=site-blog"
 MARKER = "812990"
 P_BOOKING = "4115"
 P_AVIASALES = "4114"
@@ -74,7 +79,23 @@ def esim(regiao="europe"):
 
 
 def seguro():
-    return _awin(AWIN_SEGURO, "https://www.melhorseguro.com.br/")
+    """Seguro viagem na Seguros Promo (Parceiros Promo pcrid=15876 - ativo)."""
+    return SEGUROS_PROMO
+
+
+def vai_de_promo():
+    """Passagens aereas no Vai de Promo (Parceiros Promo pcrid=15876 - ativo)."""
+    return VAI_DE_PROMO
+
+
+def esim_travelbds():
+    """Chip internacional e-SIM Travel BDS (Parceiros Promo pcrid=15876 - ativo)."""
+    return TRAVEL_BDS
+
+
+def fluencypass():
+    """Ingles para viagem / intercambio FluencyPass (Parceiros Promo pcrid=15876 - ativo)."""
+    return FLUENCY_PASS
 
 
 def carros(caminho=""):

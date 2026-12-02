@@ -208,14 +208,16 @@
     } else {
       principal = [
         chip('🚗', 'Aluguel de carros', 'Rentcars · comparador', awin(AFF.rentMid, 'https://www.rentcars.com/pt-br/')),
-        chip('📶', 'eSIM 5G', 'Internet em 180+ países', awin(AFF.esimMid, 'https://esimprime.com/')),
-        chip('🛡️', 'Seguro viagem', 'Melhor Seguro', awin(AFF.seguroMid, 'https://www.melhorseguro.com.br/'))
+        chip('📶', 'eSIM Prime 5G', 'Internet em 180+ países', 'https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987'),
+        chip('🛡️', 'Seguro viagem', 'Seguros Promo · até 15% OFF', 'https://www.segurospromo.com.br/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog')
       ];
       extra = '<div class="bv-row bv-mais" hidden id="bvMaisFim">'
+        + chip('✈️', 'Vai de Promo', 'Passagens aéreas em oferta', 'https://www.vaidepromo.com.br/passagens-aereas/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog')
+        + chip('📱', 'e-SIM Travel BDS', 'Chip internacional', 'https://www.parceirospromo.com.br/partners/affiliate/travel-bds?page=https://travelbds.com&utm_medium=afiliado&pcrid=15876&utm_source=site-blog')
+        + chip('🚗', 'Unidas', 'Tarifas no Brasil', 'https://www.awin1.com/cread.php?awinmid=70066&awinaffid=3169987')
+        + chip('🗣️', 'FluencyPass', 'Inglês para viagem e intercâmbio', 'https://www.parceirospromo.com.br/partners/affiliate/fluencypass?page=https://fluencypass.com/plans&utm_medium=afiliado&pcrid=15876&utm_source=site-blog')
         + chip('🎒', 'Pacotes de viagem', 'Decolar · aéreo + hotel', awin('102459', 'https://www.decolar.com/pacotes/'))
         + chip('🚙', 'Localiza', 'Retirada no aeroporto', awin('106065', 'https://www.localiza.com/brasil/pt-br'))
-        + chip('🚗', 'Unidas', 'Tarifas no Brasil', awin('70066', 'https://www.unidas.com.br/'))
-        + chip('📱', 'eSIM Europa', '30 dias de dados', awin(AFF.esimMid, 'https://esimprime.com/'))
         + '</div><button type="button" class="bv-toggle" data-alvo="bvMaisFim">＋ ver mais opções</button>';
     }
     var html = '';

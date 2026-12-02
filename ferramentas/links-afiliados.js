@@ -41,8 +41,12 @@ const awin = (mid, url) =>
 export const linksFixos = {
   trip: awin("119147", "https://br.trip.com/flights/"),
   rentcars: awin("114348", "https://www.rentcars.com/pt-br/"),
-  esim: awin("131908", "https://esimprime.com/"),
-  seguro: awin("120992", "https://www.melhorseguro.com.br/"),
+  unidas: "https://www.awin1.com/cread.php?awinmid=70066&awinaffid=3169987",
+  esim: "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987",
+  esimTravelBds: "https://www.parceirospromo.com.br/partners/affiliate/travel-bds?page=https://travelbds.com&utm_medium=afiliado&pcrid=15876&utm_source=site-blog",
+  seguro: "https://www.segurospromo.com.br/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog",
+  vaiDePromo: "https://www.vaidepromo.com.br/passagens-aereas/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog",
+  fluencypass: "https://www.parceirospromo.com.br/partners/affiliate/fluencypass?page=https://fluencypass.com/plans&utm_medium=afiliado&pcrid=15876&utm_source=site-blog",
   viator: awin("10476", "https://www.viator.com/pt-BR/"),
   localiza: awin("106065", "https://www.localiza.com/brasil/pt-br"),
 };
@@ -55,10 +59,14 @@ export function linksDoDestino(destino, checkin, checkout, adultos = 2, urlHotel
       ? [{ nome: "Ficha do hotel", href: bookingHotel(urlHotel, checkin, checkout, adultos), ativo: true }]
       : []),
     { nome: "Passagens Aviasales", href: aviasales(), ativo: true },
+    { nome: "Passagens Vai de Promo", href: linksFixos.vaiDePromo, ativo: true },
     { nome: "Passagens Trip.com", href: linksFixos.trip, ativo: false },
-    { nome: "Aluguel de carro", href: linksFixos.rentcars, ativo: false },
-    { nome: "Chip internacional eSIM", href: linksFixos.esim, ativo: true },
-    { nome: "Seguro viagem", href: linksFixos.seguro, ativo: false },
+    { nome: "Aluguel de carro Unidas", href: linksFixos.unidas, ativo: true },
+    { nome: "Aluguel de carro Rentcars", href: linksFixos.rentcars, ativo: false },
+    { nome: "Chip internacional eSIM Prime", href: linksFixos.esim, ativo: true },
+    { nome: "Chip internacional e-SIM Travel BDS", href: linksFixos.esimTravelBds, ativo: true },
+    { nome: "Seguro viagem Seguros Promo", href: linksFixos.seguro, ativo: true },
+    { nome: "Inglês para viagem FluencyPass", href: linksFixos.fluencypass, ativo: true },
     { nome: "Passeios Viator", href: linksFixos.viator, ativo: false },
   ];
 }

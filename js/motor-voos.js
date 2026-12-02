@@ -88,8 +88,16 @@
       '&ued=' + enc('https://esimprime.com/europe');
   }
   function linkSeguro() {
-    return 'https://www.awin1.com/cread.php?awinmid=' + AFF.seguroMid + '&awinaffid=' + AFF.awin +
-      '&ued=' + enc('https://www.melhorseguro.com.br/');
+    return 'https://www.segurospromo.com.br/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog';
+  }
+  function linkVaiDePromo() {
+    return 'https://www.vaidepromo.com.br/passagens-aereas/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog';
+  }
+  function linkEsimTravelBds() {
+    return 'https://www.parceirospromo.com.br/partners/affiliate/travel-bds?page=https://travelbds.com&utm_medium=afiliado&pcrid=15876&utm_source=site-blog';
+  }
+  function linkFluencyPass() {
+    return 'https://www.parceirospromo.com.br/partners/affiliate/fluencypass?page=https://fluencypass.com/plans&utm_medium=afiliado&pcrid=15876&utm_source=site-blog';
   }
 
   // ---------- rastreamento ----------
@@ -251,9 +259,15 @@
       '<a class="ptv-serv" href="' + linkAtracoes(nomeDestino) + '" target="_blank" rel="noopener sponsored" data-parceiro="viator">' +
       '<b>🎟️ Passeios e ingressos</b><span>Viator · ' + esc(nomeDestino) + '</span></a>' +
       '<a class="ptv-serv" href="' + linkEsim() + '" target="_blank" rel="noopener sponsored" data-parceiro="esim">' +
-      '<b>📱 Chip eSIM</b><span>Internet no destino</span></a>' +
+      '<b>📱 Chip eSIM Prime</b><span>Internet no destino</span></a>' +
+      '<a class="ptv-serv" href="' + linkEsimTravelBds() + '" target="_blank" rel="noopener sponsored" data-parceiro="esim_travelbds">' +
+      '<b>📶 e-SIM Travel BDS</b><span>Chip internacional</span></a>' +
       '<a class="ptv-serv" href="' + linkSeguro() + '" target="_blank" rel="noopener sponsored" data-parceiro="seguro">' +
-      '<b>🛡️ Seguro viagem</b><span>Cotação em 2 minutos</span></a>' +
+      '<b>🛡️ Seguros Promo</b><span>Cotação em 2 minutos</span></a>' +
+      '<a class="ptv-serv" href="' + linkVaiDePromo() + '" target="_blank" rel="noopener sponsored" data-parceiro="vaidepromo">' +
+      '<b>✈️ Vai de Promo</b><span>Passagens em promoção</span></a>' +
+      '<a class="ptv-serv" href="' + linkFluencyPass() + '" target="_blank" rel="noopener sponsored" data-parceiro="fluencypass">' +
+      '<b>🗣️ FluencyPass</b><span>Inglês para viagem</span></a>' +
       '</div>';
   }
 

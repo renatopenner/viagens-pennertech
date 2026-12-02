@@ -1847,7 +1847,7 @@ function executarFiltroPorDestino(destino, cin, cout, orig) {
 
   // eSIM e Seguro Viagem
   var urlEsim = (destInfo && destInfo.link_esim) ? destInfo.link_esim : ('https://www.awin1.com/cread.php?awinmid=131908&awinaffid=' + AWIN_AFFID + '&ued=https%3A%2F%2Fesimprime.com%2F');
-  var urlSeguro = (destInfo && destInfo.link_seguro) ? destInfo.link_seguro : ('https://www.awin1.com/cread.php?awinmid=120992&awinaffid=' + AWIN_AFFID + '&ued=https%3A%2F%2Fwww.melhorseguro.com.br%2F');
+  var urlSeguro = (destInfo && destInfo.link_seguro) ? destInfo.link_seguro : 'https://www.segurospromo.com.br/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog';
   var urlCarros = (destInfo && destInfo.link_carros) ? destInfo.link_carros : ('https://www.awin1.com/cread.php?awinmid=114348&awinaffid=3169987&ued=https%3A%2F%2Fwww.rentcars.com%2Fpt-br%2F' + enc + '?requestorid=6864');
 
   var bannerBox = document.getElementById('bannerResultadoCidade');
