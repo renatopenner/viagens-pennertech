@@ -73,4 +73,41 @@
   } else {
     iniciar();
   }
+
+  window.copiarCupomRentcars = function (btn) {
+    var codigo = 'PENNERVIAGENS';
+    var ok = function () {
+      if (!btn) return;
+      var orig = btn.innerHTML;
+      btn.classList.add('copiado');
+      btn.innerHTML = '✓ Copiado!';
+      setTimeout(function () {
+        btn.classList.remove('copiado');
+        btn.innerHTML = orig;
+      }, 2200);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(codigo).then(ok).catch(function () {
+        var ta = document.createElement('textarea');
+        ta.value = codigo;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        ok();
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = codigo;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      ok();
+    }
+  };
 })();
