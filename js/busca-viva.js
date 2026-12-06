@@ -182,7 +182,7 @@
     var d = cidade(dest);
     document.getElementById('bvResultados').innerHTML = ''
       + secao(1, '✈️', 'Passagens aéreas', 'Menor tarifa registrada agora — o botão abre a mesma oferta.', '<div id="bvPassagens"></div>', '#bvAlerta', '📬 Alerta de preço')
-      + secao(2, '🏨', 'Hotéis em ' + d, 'Curadoria própria e Booking com cancelamento grátis.', '<div class="bv-row" id="bvHoteis"></div>', 'hospedagens.html', 'Ver hospedagens')
+      + secao(2, '🏨', 'Hotéis em ' + d, 'Seleção própria e Booking com cancelamento grátis.', '<div class="bv-row" id="bvHoteis"></div>', 'hospedagens.html', 'Ver hospedagens')
       + secao(3, '🎟️', 'Atrações em ' + d, 'Destaques curados com foto e ingresso oficial comissionado.', '<div class="bv-row" id="bvAtracoes"></div>', 'atracoes.html', 'Ver atrações')
       + secao(4, '🧳', 'Fechando a viagem', 'Carro, internet e seguro com desconto de parceiro.', linha(d, 'fim'), '', '');
     ligarTracking();
@@ -207,7 +207,7 @@
         + '</div><button type="button" class="bv-toggle" data-alvo="bvMaisAtr">＋ ver mais opções</button>';
     } else {
       principal = [
-        chip('🚗', 'Aluguel de carros', 'Rentcars · comparador', awin(AFF.rentMid, 'https://www.rentcars.com/pt-br/')),
+        chip('🚗', 'Aluguel de carros', 'Rentcars · comparador', 'https://www.rentcars.com/pt-br/?requestorid=11431&utm_source=viagens.pennertech.com.br&utm_medium=afiliado-link'),
         chip('📶', 'eSIM Prime 5G', 'Internet em 180+ países', 'https://www.awin1.com/cread.php?awinmid=131908&awinaffid=3169987'),
         chip('🛡️', 'Seguro viagem', 'Seguros Promo · até 15% OFF', 'https://www.segurospromo.com.br/?utm_medium=afiliado&pcrid=15876&utm_source=site-blog')
       ];
