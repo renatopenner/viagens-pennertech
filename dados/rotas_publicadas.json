@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T06:19",
+ "gerado_em": "2026-12-26T06:27",
  "rotas": [
   {
    "arquivo": "belem-brasilia.html",
@@ -83,7 +83,7 @@
    "d": "FOR",
    "menor": 578,
    "data_menor": "2027-02-14",
-   "n": 11
+   "n": 10
   },
   {
    "arquivo": "belem-rio-de-janeiro.html",
@@ -95,7 +95,7 @@
    "d": "GIG",
    "menor": 1220,
    "data_menor": "2027-02-01",
-   "n": 4
+   "n": 3
   },
   {
    "arquivo": "belem-sao-paulo.html",
@@ -107,7 +107,7 @@
    "d": "GRU",
    "menor": 668,
    "data_menor": "2027-02-17",
-   "n": 15
+   "n": 13
   },
   {
    "arquivo": "belem-goiania.html",
@@ -254,18 +254,6 @@
    "n": 15
   },
   {
-   "arquivo": "belem-rio-branco.html",
-   "url": "https://viagens.pennertech.com.br/rotas/belem-rio-branco.html",
-   "titulo": "Passagens de Belém para Rio Branco",
-   "nome_o": "Belém",
-   "nome_d": "Rio Branco",
-   "o": "BEL",
-   "d": "RBR",
-   "menor": 1256,
-   "data_menor": "2026-12-30",
-   "n": 1
-  },
-  {
    "arquivo": "belem-recife.html",
    "url": "https://viagens.pennertech.com.br/rotas/belem-recife.html",
    "titulo": "Passagens de Belém para Recife",
@@ -275,18 +263,6 @@
    "d": "REC",
    "menor": 1378,
    "data_menor": "2027-01-17",
-   "n": 1
-  },
-  {
-   "arquivo": "belem-sao-luis.html",
-   "url": "https://viagens.pennertech.com.br/rotas/belem-sao-luis.html",
-   "titulo": "Passagens de Belém para São Luís",
-   "nome_o": "Belém",
-   "nome_d": "São Luís",
-   "o": "BEL",
-   "d": "SLZ",
-   "menor": 876,
-   "data_menor": "2026-12-30",
    "n": 1
   },
   {
@@ -371,7 +347,7 @@
    "d": "CDG",
    "menor": 4556,
    "data_menor": "2027-02-10",
-   "n": 7
+   "n": 8
   },
   {
    "arquivo": "brasilia-cuiaba.html",
@@ -430,8 +406,8 @@
    "o": "BSB",
    "d": "CUZ",
    "menor": 1766,
-   "data_menor": "2026-12-30",
-   "n": 5
+   "data_menor": "2026-12-31",
+   "n": 3
   },
   {
    "arquivo": "brasilia-curitiba.html",
@@ -491,7 +467,7 @@
    "d": "FLN",
    "menor": 426,
    "data_menor": "2027-02-20",
-   "n": 3
+   "n": 4
   },
   {
    "arquivo": "brasilia-fortaleza.html",
@@ -503,7 +479,7 @@
    "d": "FOR",
    "menor": 655,
    "data_menor": "2027-02-12",
-   "n": 33
+   "n": 34
   },
   {
    "arquivo": "brasilia-rio-de-janeiro.html",
@@ -513,9 +489,9 @@
    "nome_d": "Rio de Janeiro",
    "o": "BSB",
    "d": "GIG",
-   "menor": 486,
+   "menor": 458,
    "data_menor": "2027-02-26",
-   "n": 31
+   "n": 30
   },
   {
    "arquivo": "brasilia-sao-paulo.html",
@@ -527,7 +503,7 @@
    "d": "GRU",
    "menor": 363,
    "data_menor": "2027-02-12",
-   "n": 31
+   "n": 29
   },
   {
    "arquivo": "brasilia-goiania.html",
@@ -563,7 +539,7 @@
    "d": "IOS",
    "menor": 1161,
    "data_menor": "2027-02-23",
-   "n": 10
+   "n": 11
   },
   {
    "arquivo": "brasilia-istambul.html",
@@ -575,7 +551,7 @@
    "d": "IST",
    "menor": 8222,
    "data_menor": "2027-02-01",
-   "n": 2
+   "n": 3
   },
   {
    "arquivo": "brasilia-nova-york.html",
@@ -599,7 +575,7 @@
    "d": "JPA",
    "menor": 1498,
    "data_menor": "2027-02-19",
-   "n": 8
+   "n": 9
   },
   {
    "arquivo": "brasilia-londres.html",
@@ -623,7 +599,7 @@
    "d": "LIM",
    "menor": 2864,
    "data_menor": "2027-01-10",
-   "n": 2
+   "n": 1
   },
   {
    "arquivo": "brasilia-lisboa.html",
@@ -633,9 +609,9 @@
    "nome_d": "Lisboa",
    "o": "BSB",
    "d": "LIS",
-   "menor": 3239,
-   "data_menor": "2026-12-30",
-   "n": 32
+   "menor": 3522,
+   "data_menor": "2026-12-31",
+   "n": 31
   },
   {
    "arquivo": "brasilia-manaus.html",
@@ -659,7 +635,7 @@
    "d": "MCO",
    "menor": 3841,
    "data_menor": "2027-02-19",
-   "n": 17
+   "n": 10
   },
   {
    "arquivo": "brasilia-maceio.html",
@@ -671,7 +647,7 @@
    "d": "MCZ",
    "menor": 682,
    "data_menor": "2027-02-12",
-   "n": 22
+   "n": 23
   },
   {
    "arquivo": "brasilia-miami.html",
@@ -681,9 +657,9 @@
    "nome_d": "Miami",
    "o": "BSB",
    "d": "MIA",
-   "menor": 3206,
-   "data_menor": "2026-12-30",
-   "n": 5
+   "menor": 3248,
+   "data_menor": "2027-02-12",
+   "n": 4
   },
   {
    "arquivo": "brasilia-natal.html",
@@ -695,7 +671,7 @@
    "d": "NAT",
    "menor": 735,
    "data_menor": "2027-02-19",
-   "n": 23
+   "n": 24
   },
   {
    "arquivo": "brasilia-toquio.html",
@@ -731,7 +707,7 @@
    "d": "POA",
    "menor": 680,
    "data_menor": "2027-02-20",
-   "n": 29
+   "n": 30
   },
   {
    "arquivo": "brasilia-recife.html",
@@ -765,9 +741,9 @@
    "nome_d": "São Luís",
    "o": "BSB",
    "d": "SLZ",
-   "menor": 977,
-   "data_menor": "2027-01-24",
-   "n": 23
+   "menor": 842,
+   "data_menor": "2027-01-30",
+   "n": 24
   },
   {
    "arquivo": "brasilia-salvador.html",
@@ -779,7 +755,7 @@
    "d": "SSA",
    "menor": 524,
    "data_menor": "2027-02-12",
-   "n": 22
+   "n": 21
   },
   {
    "arquivo": "brasilia-santarem.html",
@@ -815,7 +791,7 @@
    "d": "VIX",
    "menor": 251,
    "data_menor": "2027-01-30",
-   "n": 17
+   "n": 18
   },
   {
    "arquivo": "belo-horizonte-barcelona.html",
@@ -830,18 +806,6 @@
    "n": 1
   },
   {
-   "arquivo": "belo-horizonte-bogota.html",
-   "url": "https://viagens.pennertech.com.br/rotas/belo-horizonte-bogota.html",
-   "titulo": "Passagens de Belo Horizonte para Bogotá",
-   "nome_o": "Belo Horizonte",
-   "nome_d": "Bogotá",
-   "o": "CNF",
-   "d": "BOG",
-   "menor": 1853,
-   "data_menor": "2026-12-30",
-   "n": 1
-  },
-  {
    "arquivo": "belo-horizonte-porto-seguro.html",
    "url": "https://viagens.pennertech.com.br/rotas/belo-horizonte-porto-seguro.html",
    "titulo": "Passagens de Belo Horizonte para Porto Seguro",
@@ -851,7 +815,7 @@
    "d": "BPS",
    "menor": 958,
    "data_menor": "2027-01-06",
-   "n": 24
+   "n": 28
   },
   {
    "arquivo": "belo-horizonte-brasilia.html",
@@ -863,7 +827,7 @@
    "d": "BSB",
    "menor": 373,
    "data_menor": "2026-12-31",
-   "n": 7
+   "n": 10
   },
   {
    "arquivo": "belo-horizonte-paris.html",
@@ -875,7 +839,7 @@
    "d": "CDG",
    "menor": 4830,
    "data_menor": "2027-02-08",
-   "n": 3
+   "n": 4
   },
   {
    "arquivo": "belo-horizonte-curitiba.html",
@@ -885,9 +849,9 @@
    "nome_d": "Curitiba",
    "o": "CNF",
    "d": "CWB",
-   "menor": 453,
-   "data_menor": "2027-02-06",
-   "n": 22
+   "menor": 446,
+   "data_menor": "2027-01-29",
+   "n": 27
   },
   {
    "arquivo": "belo-horizonte-buenos-aires.html",
@@ -897,9 +861,9 @@
    "nome_d": "Buenos Aires",
    "o": "CNF",
    "d": "EZE",
-   "menor": 2461,
+   "menor": 2429,
    "data_menor": "2027-02-26",
-   "n": 5
+   "n": 6
   },
   {
    "arquivo": "belo-horizonte-florianopolis.html",
@@ -909,9 +873,9 @@
    "nome_d": "Florianópolis",
    "o": "CNF",
    "d": "FLN",
-   "menor": 518,
+   "menor": 510,
    "data_menor": "2027-02-17",
-   "n": 22
+   "n": 27
   },
   {
    "arquivo": "belo-horizonte-fortaleza.html",
@@ -923,7 +887,7 @@
    "d": "FOR",
    "menor": 1006,
    "data_menor": "2027-02-20",
-   "n": 8
+   "n": 10
   },
   {
    "arquivo": "belo-horizonte-rio-de-janeiro.html",
@@ -935,7 +899,7 @@
    "d": "GIG",
    "menor": 616,
    "data_menor": "2027-01-18",
-   "n": 20
+   "n": 22
   },
   {
    "arquivo": "belo-horizonte-sao-paulo.html",
@@ -945,9 +909,9 @@
    "nome_d": "São Paulo",
    "o": "CNF",
    "d": "GRU",
-   "menor": 346,
-   "data_menor": "2027-01-22",
-   "n": 25
+   "menor": 291,
+   "data_menor": "2026-12-31",
+   "n": 24
   },
   {
    "arquivo": "belo-horizonte-goiania.html",
@@ -959,7 +923,7 @@
    "d": "GYN",
    "menor": 731,
    "data_menor": "2027-02-18",
-   "n": 6
+   "n": 7
   },
   {
    "arquivo": "belo-horizonte-foz-do-iguacu.html",
@@ -971,7 +935,7 @@
    "d": "IGU",
    "menor": 1189,
    "data_menor": "2027-02-18",
-   "n": 21
+   "n": 22
   },
   {
    "arquivo": "belo-horizonte-ilheus.html",
@@ -983,7 +947,7 @@
    "d": "IOS",
    "menor": 2700,
    "data_menor": "2027-01-04",
-   "n": 4
+   "n": 5
   },
   {
    "arquivo": "belo-horizonte-nova-york.html",
@@ -1017,9 +981,9 @@
    "nome_d": "João Pessoa",
    "o": "CNF",
    "d": "JPA",
-   "menor": 1580,
-   "data_menor": "2026-12-30",
-   "n": 2
+   "menor": 2116,
+   "data_menor": "2027-01-04",
+   "n": 1
   },
   {
    "arquivo": "belo-horizonte-lisboa.html",
@@ -1067,7 +1031,7 @@
    "d": "MCO",
    "menor": 3733,
    "data_menor": "2027-02-27",
-   "n": 7
+   "n": 10
   },
   {
    "arquivo": "belo-horizonte-maceio.html",
@@ -1079,7 +1043,7 @@
    "d": "MCZ",
    "menor": 1235,
    "data_menor": "2027-02-02",
-   "n": 14
+   "n": 13
   },
   {
    "arquivo": "belo-horizonte-miami.html",
@@ -1115,7 +1079,7 @@
    "d": "MXP",
    "menor": 5450,
    "data_menor": "2027-01-25",
-   "n": 2
+   "n": 3
   },
   {
    "arquivo": "belo-horizonte-natal.html",
@@ -1127,7 +1091,7 @@
    "d": "NAT",
    "menor": 1825,
    "data_menor": "2027-01-08",
-   "n": 14
+   "n": 15
   },
   {
    "arquivo": "belo-horizonte-toquio.html",
@@ -1151,7 +1115,7 @@
    "d": "POA",
    "menor": 623,
    "data_menor": "2027-01-11",
-   "n": 12
+   "n": 15
   },
   {
    "arquivo": "belo-horizonte-recife.html",
@@ -1163,7 +1127,7 @@
    "d": "REC",
    "menor": 1590,
    "data_menor": "2027-01-23",
-   "n": 20
+   "n": 22
   },
   {
    "arquivo": "belo-horizonte-sao-luis.html",
@@ -1175,7 +1139,7 @@
    "d": "SLZ",
    "menor": 1779,
    "data_menor": "2027-01-06",
-   "n": 2
+   "n": 3
   },
   {
    "arquivo": "belo-horizonte-salvador.html",
@@ -1187,7 +1151,7 @@
    "d": "SSA",
    "menor": 954,
    "data_menor": "2027-02-24",
-   "n": 22
+   "n": 24
   },
   {
    "arquivo": "belo-horizonte-teresina.html",
@@ -1211,7 +1175,7 @@
    "d": "VIX",
    "menor": 605,
    "data_menor": "2027-02-20",
-   "n": 3
+   "n": 4
   },
   {
    "arquivo": "belo-horizonte-zurique.html",
@@ -1223,7 +1187,7 @@
    "d": "ZRH",
    "menor": 7086,
    "data_menor": "2027-01-29",
-   "n": 2
+   "n": 3
   },
   {
    "arquivo": "curitiba-porto-seguro.html",
@@ -1235,7 +1199,7 @@
    "d": "BPS",
    "menor": 1201,
    "data_menor": "2027-01-12",
-   "n": 19
+   "n": 23
   },
   {
    "arquivo": "curitiba-brasilia.html",
@@ -1247,7 +1211,7 @@
    "d": "BSB",
    "menor": 962,
    "data_menor": "2027-02-01",
-   "n": 12
+   "n": 13
   },
   {
    "arquivo": "curitiba-paris.html",
@@ -1259,7 +1223,7 @@
    "d": "CDG",
    "menor": 4776,
    "data_menor": "2027-02-17",
-   "n": 7
+   "n": 9
   },
   {
    "arquivo": "curitiba-cuiaba.html",
@@ -1271,7 +1235,7 @@
    "d": "CGB",
    "menor": 728,
    "data_menor": "2026-12-31",
-   "n": 4
+   "n": 5
   },
   {
    "arquivo": "curitiba-campo-grande.html",
@@ -1283,7 +1247,7 @@
    "d": "CGR",
    "menor": 1008,
    "data_menor": "2027-02-05",
-   "n": 4
+   "n": 5
   },
   {
    "arquivo": "curitiba-belo-horizonte.html",
@@ -1295,7 +1259,7 @@
    "d": "CNF",
    "menor": 455,
    "data_menor": "2027-01-22",
-   "n": 4
+   "n": 5
   },
   {
    "arquivo": "curitiba-dubai.html",
@@ -1307,7 +1271,7 @@
    "d": "DXB",
    "menor": 7266,
    "data_menor": "2027-01-16",
-   "n": 3
+   "n": 4
   },
   {
    "arquivo": "curitiba-buenos-aires.html",
@@ -1319,19 +1283,7 @@
    "d": "EZE",
    "menor": 2932,
    "data_menor": "2027-02-03",
-   "n": 4
-  },
-  {
-   "arquivo": "curitiba-florianopolis.html",
-   "url": "https://viagens.pennertech.com.br/rotas/curitiba-florianopolis.html",
-   "titulo": "Passagens de Curitiba para Florianópolis",
-   "nome_o": "Curitiba",
-   "nome_d": "Florianópolis",
-   "o": "CWB",
-   "d": "FLN",
-   "menor": 1153,
-   "data_menor": "2026-12-30",
-   "n": 1
+   "n": 6
   },
   {
    "arquivo": "curitiba-fortaleza.html",
@@ -1355,7 +1307,7 @@
    "d": "FRA",
    "menor": 5655,
    "data_menor": "2027-02-06",
-   "n": 2
+   "n": 3
   },
   {
    "arquivo": "curitiba-rio-de-janeiro.html",
@@ -1379,7 +1331,7 @@
    "d": "GRU",
    "menor": 373,
    "data_menor": "2027-01-22",
-   "n": 8
+   "n": 15
   },
   {
    "arquivo": "curitiba-goiania.html",
@@ -1391,7 +1343,7 @@
    "d": "GYN",
    "menor": 1172,
    "data_menor": "2027-01-08",
-   "n": 7
+   "n": 6
   },
   {
    "arquivo": "curitiba-foz-do-iguacu.html",
@@ -1403,7 +1355,7 @@
    "d": "IGU",
    "menor": 717,
    "data_menor": "2026-12-31",
-   "n": 22
+   "n": 25
   },
   {
    "arquivo": "curitiba-istambul.html",
@@ -1427,7 +1379,7 @@
    "d": "JFK",
    "menor": 3977,
    "data_menor": "2027-02-18",
-   "n": 3
+   "n": 4
   },
   {
    "arquivo": "curitiba-jericoacoara.html",
@@ -1439,7 +1391,7 @@
    "d": "JJD",
    "menor": 1684,
    "data_menor": "2027-01-24",
-   "n": 7
+   "n": 8
   },
   {
    "arquivo": "curitiba-joao-pessoa.html",
@@ -1451,7 +1403,7 @@
    "d": "JPA",
    "menor": 1400,
    "data_menor": "2027-01-22",
-   "n": 5
+   "n": 6
   },
   {
    "arquivo": "curitiba-lima.html",
@@ -1487,7 +1439,7 @@
    "d": "MAO",
    "menor": 1385,
    "data_menor": "2027-01-20",
-   "n": 9
+   "n": 10
   },
   {
    "arquivo": "curitiba-orlando.html",
@@ -1509,9 +1461,9 @@
    "nome_d": "Maceió",
    "o": "CWB",
    "d": "MCZ",
-   "menor": 1254,
+   "menor": 1158,
    "data_menor": "2027-02-10",
-   "n": 9
+   "n": 10
   },
   {
    "arquivo": "curitiba-miami.html",
@@ -1523,7 +1475,19 @@
    "d": "MIA",
    "menor": 3846,
    "data_menor": "2027-01-31",
-   "n": 2
+   "n": 3
+  },
+  {
+   "arquivo": "curitiba-montevideu.html",
+   "url": "https://viagens.pennertech.com.br/rotas/curitiba-montevideu.html",
+   "titulo": "Passagens de Curitiba para Montevidéu",
+   "nome_o": "Curitiba",
+   "nome_d": "Montevidéu",
+   "o": "CWB",
+   "d": "MVD",
+   "menor": 2520,
+   "data_menor": "2027-02-06",
+   "n": 1
   },
   {
    "arquivo": "curitiba-natal.html",
@@ -1535,7 +1499,7 @@
    "d": "NAT",
    "menor": 1458,
    "data_menor": "2027-01-20",
-   "n": 5
+   "n": 6
   },
   {
    "arquivo": "curitiba-porto-alegre.html",
@@ -1559,7 +1523,7 @@
    "d": "REC",
    "menor": 1232,
    "data_menor": "2027-02-18",
-   "n": 5
+   "n": 8
   },
   {
    "arquivo": "curitiba-sao-luis.html",
@@ -1571,7 +1535,7 @@
    "d": "SLZ",
    "menor": 1579,
    "data_menor": "2027-01-15",
-   "n": 6
+   "n": 7
   },
   {
    "arquivo": "curitiba-salvador.html",
@@ -1581,9 +1545,9 @@
    "nome_d": "Salvador",
    "o": "CWB",
    "d": "SSA",
-   "menor": 1006,
-   "data_menor": "2026-12-30",
-   "n": 18
+   "menor": 1060,
+   "data_menor": "2027-02-26",
+   "n": 19
   },
   {
    "arquivo": "curitiba-vitoria.html",
@@ -1607,7 +1571,7 @@
    "d": "AMS",
    "menor": 5099,
    "data_menor": "2027-02-15",
-   "n": 14
+   "n": 15
   },
   {
    "arquivo": "fortaleza-barcelona.html",
@@ -1619,7 +1583,7 @@
    "d": "BCN",
    "menor": 3809,
    "data_menor": "2027-02-19",
-   "n": 20
+   "n": 21
   },
   {
    "arquivo": "fortaleza-bogota.html",
@@ -1643,7 +1607,7 @@
    "d": "BPS",
    "menor": 1475,
    "data_menor": "2027-02-15",
-   "n": 17
+   "n": 19
   },
   {
    "arquivo": "fortaleza-brasilia.html",
@@ -1679,7 +1643,7 @@
    "d": "CGR",
    "menor": 896,
    "data_menor": "2027-01-30",
-   "n": 17
+   "n": 21
   },
   {
    "arquivo": "fortaleza-belo-horizonte.html",
@@ -1703,7 +1667,7 @@
    "d": "CUN",
    "menor": 4112,
    "data_menor": "2027-02-15",
-   "n": 19
+   "n": 20
   },
   {
    "arquivo": "fortaleza-curitiba.html",
@@ -1751,7 +1715,7 @@
    "d": "FCO",
    "menor": 4523,
    "data_menor": "2027-02-15",
-   "n": 29
+   "n": 30
   },
   {
    "arquivo": "fortaleza-florianopolis.html",
@@ -1763,7 +1727,7 @@
    "d": "FLN",
    "menor": 1232,
    "data_menor": "2027-02-07",
-   "n": 29
+   "n": 32
   },
   {
    "arquivo": "fortaleza-rio-de-janeiro.html",
@@ -1773,9 +1737,9 @@
    "nome_d": "Rio de Janeiro",
    "o": "FOR",
    "d": "GIG",
-   "menor": 539,
-   "data_menor": "2026-12-30",
-   "n": 23
+   "menor": 673,
+   "data_menor": "2026-12-31",
+   "n": 21
   },
   {
    "arquivo": "fortaleza-sao-paulo.html",
@@ -1787,7 +1751,7 @@
    "d": "GRU",
    "menor": 380,
    "data_menor": "2026-12-31",
-   "n": 4
+   "n": 2
   },
   {
    "arquivo": "fortaleza-goiania.html",
@@ -1811,7 +1775,7 @@
    "d": "IGU",
    "menor": 1302,
    "data_menor": "2027-01-30",
-   "n": 35
+   "n": 36
   },
   {
    "arquivo": "fortaleza-istambul.html",
@@ -1859,7 +1823,7 @@
    "d": "JPA",
    "menor": 1090,
    "data_menor": "2027-02-08",
-   "n": 18
+   "n": 19
   },
   {
    "arquivo": "fortaleza-londres.html",
@@ -1871,7 +1835,7 @@
    "d": "LHR",
    "menor": 4377,
    "data_menor": "2027-02-15",
-   "n": 16
+   "n": 17
   },
   {
    "arquivo": "fortaleza-lima.html",
@@ -1895,7 +1859,7 @@
    "d": "LIS",
    "menor": 3900,
    "data_menor": "2027-02-23",
-   "n": 32
+   "n": 33
   },
   {
    "arquivo": "fortaleza-madri.html",
@@ -1931,7 +1895,7 @@
    "d": "MCO",
    "menor": 4395,
    "data_menor": "2027-02-08",
-   "n": 26
+   "n": 27
   },
   {
    "arquivo": "fortaleza-macapa.html",
@@ -1953,9 +1917,9 @@
    "nome_d": "Maceió",
    "o": "FOR",
    "d": "MCZ",
-   "menor": 1090,
-   "data_menor": "2027-02-07",
-   "n": 23
+   "menor": 1051,
+   "data_menor": "2027-02-08",
+   "n": 25
   },
   {
    "arquivo": "fortaleza-miami.html",
@@ -2013,8 +1977,8 @@
    "nome_d": "Porto Alegre",
    "o": "FOR",
    "d": "POA",
-   "menor": 1071,
-   "data_menor": "2026-12-30",
+   "menor": 1327,
+   "data_menor": "2027-02-07",
    "n": 28
   },
   {
@@ -2039,7 +2003,7 @@
    "d": "REC",
    "menor": 378,
    "data_menor": "2026-12-31",
-   "n": 28
+   "n": 26
   },
   {
    "arquivo": "fortaleza-santiago.html",
@@ -2061,8 +2025,8 @@
    "nome_d": "São Luís",
    "o": "FOR",
    "d": "SLZ",
-   "menor": 935,
-   "data_menor": "2027-02-15",
+   "menor": 921,
+   "data_menor": "2027-02-08",
    "n": 38
   },
   {
@@ -2099,7 +2063,7 @@
    "d": "VIX",
    "menor": 700,
    "data_menor": "2026-12-31",
-   "n": 9
+   "n": 5
   },
   {
    "arquivo": "rio-de-janeiro-atenas.html",
@@ -2123,7 +2087,7 @@
    "d": "BCN",
    "menor": 3869,
    "data_menor": "2026-12-31",
-   "n": 19
+   "n": 18
   },
   {
    "arquivo": "rio-de-janeiro-bogota.html",
@@ -2147,7 +2111,7 @@
    "d": "BPS",
    "menor": 638,
    "data_menor": "2027-02-26",
-   "n": 30
+   "n": 28
   },
   {
    "arquivo": "rio-de-janeiro-brasilia.html",
@@ -2171,7 +2135,7 @@
    "d": "CDG",
    "menor": 4830,
    "data_menor": "2027-02-01",
-   "n": 8
+   "n": 9
   },
   {
    "arquivo": "rio-de-janeiro-cuiaba.html",
@@ -2217,9 +2181,9 @@
    "nome_d": "Cancún",
    "o": "GIG",
    "d": "CUN",
-   "menor": 2971,
-   "data_menor": "2026-12-30",
-   "n": 9
+   "menor": 3294,
+   "data_menor": "2026-12-31",
+   "n": 7
   },
   {
    "arquivo": "rio-de-janeiro-cusco.html",
@@ -2229,9 +2193,9 @@
    "nome_d": "Cusco",
    "o": "GIG",
    "d": "CUZ",
-   "menor": 1648,
-   "data_menor": "2026-12-30",
-   "n": 23
+   "menor": 1719,
+   "data_menor": "2026-12-31",
+   "n": 20
   },
   {
    "arquivo": "rio-de-janeiro-curitiba.html",
@@ -2241,9 +2205,9 @@
    "nome_d": "Curitiba",
    "o": "GIG",
    "d": "CWB",
-   "menor": 255,
-   "data_menor": "2026-12-30",
-   "n": 14
+   "menor": 447,
+   "data_menor": "2027-02-23",
+   "n": 11
   },
   {
    "arquivo": "rio-de-janeiro-dublin.html",
@@ -2265,9 +2229,9 @@
    "nome_d": "Dubai",
    "o": "GIG",
    "d": "DXB",
-   "menor": 3786,
+   "menor": 3718,
    "data_menor": "2026-12-31",
-   "n": 8
+   "n": 4
   },
   {
    "arquivo": "rio-de-janeiro-buenos-aires.html",
@@ -2279,7 +2243,7 @@
    "d": "EZE",
    "menor": 560,
    "data_menor": "2026-12-31",
-   "n": 9
+   "n": 7
   },
   {
    "arquivo": "rio-de-janeiro-roma.html",
@@ -2289,9 +2253,9 @@
    "nome_d": "Roma",
    "o": "GIG",
    "d": "FCO",
-   "menor": 4736,
-   "data_menor": "2026-12-30",
-   "n": 8
+   "menor": 5015,
+   "data_menor": "2027-02-08",
+   "n": 7
   },
   {
    "arquivo": "rio-de-janeiro-florianopolis.html",
@@ -2303,7 +2267,7 @@
    "d": "FLN",
    "menor": 447,
    "data_menor": "2026-12-31",
-   "n": 17
+   "n": 15
   },
   {
    "arquivo": "rio-de-janeiro-fortaleza.html",
@@ -2327,7 +2291,7 @@
    "d": "GRU",
    "menor": 159,
    "data_menor": "2026-12-31",
-   "n": 19
+   "n": 15
   },
   {
    "arquivo": "rio-de-janeiro-goiania.html",
@@ -2339,7 +2303,7 @@
    "d": "GYN",
    "menor": 241,
    "data_menor": "2026-12-31",
-   "n": 19
+   "n": 21
   },
   {
    "arquivo": "rio-de-janeiro-foz-do-iguacu.html",
@@ -2351,7 +2315,7 @@
    "d": "IGU",
    "menor": 373,
    "data_menor": "2026-12-31",
-   "n": 5
+   "n": 2
   },
   {
    "arquivo": "rio-de-janeiro-istambul.html",
@@ -2361,9 +2325,9 @@
    "nome_d": "Istambul",
    "o": "GIG",
    "d": "IST",
-   "menor": 4266,
-   "data_menor": "2026-12-30",
-   "n": 5
+   "menor": 4396,
+   "data_menor": "2026-12-31",
+   "n": 3
   },
   {
    "arquivo": "rio-de-janeiro-nova-york.html",
@@ -2375,7 +2339,7 @@
    "d": "JFK",
    "menor": 3285,
    "data_menor": "2027-02-01",
-   "n": 12
+   "n": 14
   },
   {
    "arquivo": "rio-de-janeiro-jericoacoara.html",
@@ -2385,9 +2349,9 @@
    "nome_d": "Jericoacoara",
    "o": "GIG",
    "d": "JJD",
-   "menor": 1394,
-   "data_menor": "2026-12-30",
-   "n": 2
+   "menor": 3026,
+   "data_menor": "2027-01-05",
+   "n": 1
   },
   {
    "arquivo": "rio-de-janeiro-joao-pessoa.html",
@@ -2399,7 +2363,7 @@
    "d": "JPA",
    "menor": 1025,
    "data_menor": "2026-12-31",
-   "n": 15
+   "n": 14
   },
   {
    "arquivo": "rio-de-janeiro-londres.html",
@@ -2409,9 +2373,9 @@
    "nome_d": "Londres",
    "o": "GIG",
    "d": "LHR",
-   "menor": 3744,
-   "data_menor": "2026-12-30",
-   "n": 10
+   "menor": 8320,
+   "data_menor": "2027-01-12",
+   "n": 9
   },
   {
    "arquivo": "rio-de-janeiro-lima.html",
@@ -2423,7 +2387,7 @@
    "d": "LIM",
    "menor": 1120,
    "data_menor": "2026-12-31",
-   "n": 17
+   "n": 14
   },
   {
    "arquivo": "rio-de-janeiro-lisboa.html",
@@ -2507,7 +2471,7 @@
    "d": "MIA",
    "menor": 3293,
    "data_menor": "2026-12-31",
-   "n": 14
+   "n": 15
   },
   {
    "arquivo": "rio-de-janeiro-montevideu.html",
@@ -2519,7 +2483,7 @@
    "d": "MVD",
    "menor": 421,
    "data_menor": "2026-12-31",
-   "n": 14
+   "n": 13
   },
   {
    "arquivo": "rio-de-janeiro-milao.html",
@@ -2577,9 +2541,9 @@
    "nome_d": "Porto",
    "o": "GIG",
    "d": "OPO",
-   "menor": 8294,
-   "data_menor": "2026-12-30",
-   "n": 4
+   "menor": 8705,
+   "data_menor": "2027-01-17",
+   "n": 3
   },
   {
    "arquivo": "rio-de-janeiro-porto-alegre.html",
@@ -2591,7 +2555,7 @@
    "d": "POA",
    "menor": 531,
    "data_menor": "2027-02-26",
-   "n": 16
+   "n": 14
   },
   {
    "arquivo": "rio-de-janeiro-punta-cana.html",
@@ -2625,9 +2589,9 @@
    "nome_d": "Recife",
    "o": "GIG",
    "d": "REC",
-   "menor": 953,
-   "data_menor": "2026-12-30",
-   "n": 23
+   "menor": 1063,
+   "data_menor": "2027-02-26",
+   "n": 19
   },
   {
    "arquivo": "rio-de-janeiro-santiago.html",
@@ -2639,7 +2603,7 @@
    "d": "SCL",
    "menor": 876,
    "data_menor": "2026-12-31",
-   "n": 25
+   "n": 24
   },
   {
    "arquivo": "rio-de-janeiro-sao-luis.html",
@@ -2663,7 +2627,7 @@
    "d": "SSA",
    "menor": 575,
    "data_menor": "2026-12-31",
-   "n": 23
+   "n": 22
   },
   {
    "arquivo": "rio-de-janeiro-santarem.html",
@@ -2723,7 +2687,7 @@
    "d": "AMS",
    "menor": 4848,
    "data_menor": "2027-02-18",
-   "n": 16
+   "n": 17
   },
   {
    "arquivo": "sao-paulo-atenas.html",
@@ -2733,9 +2697,9 @@
    "nome_d": "Atenas",
    "o": "GRU",
    "d": "ATH",
-   "menor": 5242,
+   "menor": 5167,
    "data_menor": "2027-02-18",
-   "n": 3
+   "n": 4
   },
   {
    "arquivo": "sao-paulo-barcelona.html",
@@ -2759,7 +2723,7 @@
    "d": "BOG",
    "menor": 1790,
    "data_menor": "2026-12-31",
-   "n": 5
+   "n": 3
   },
   {
    "arquivo": "sao-paulo-porto-seguro.html",
@@ -2805,9 +2769,9 @@
    "nome_d": "Cuiabá",
    "o": "GRU",
    "d": "CGB",
-   "menor": 236,
-   "data_menor": "2026-12-30",
-   "n": 25
+   "menor": 272,
+   "data_menor": "2026-12-31",
+   "n": 23
   },
   {
    "arquivo": "sao-paulo-campo-grande.html",
@@ -2843,7 +2807,7 @@
    "d": "CUN",
    "menor": 2303,
    "data_menor": "2027-02-19",
-   "n": 9
+   "n": 10
   },
   {
    "arquivo": "sao-paulo-cusco.html",
@@ -2853,9 +2817,9 @@
    "nome_d": "Cusco",
    "o": "GRU",
    "d": "CUZ",
-   "menor": 1632,
-   "data_menor": "2026-12-30",
-   "n": 21
+   "menor": 2222,
+   "data_menor": "2027-02-21",
+   "n": 20
   },
   {
    "arquivo": "sao-paulo-curitiba.html",
@@ -2879,7 +2843,7 @@
    "d": "DUB",
    "menor": 4283,
    "data_menor": "2027-02-09",
-   "n": 4
+   "n": 5
   },
   {
    "arquivo": "sao-paulo-dubai.html",
@@ -2891,7 +2855,7 @@
    "d": "DXB",
    "menor": 4008,
    "data_menor": "2026-12-31",
-   "n": 6
+   "n": 2
   },
   {
    "arquivo": "sao-paulo-buenos-aires.html",
@@ -2903,7 +2867,7 @@
    "d": "EZE",
    "menor": 669,
    "data_menor": "2026-12-31",
-   "n": 9
+   "n": 6
   },
   {
    "arquivo": "sao-paulo-roma.html",
@@ -2913,9 +2877,9 @@
    "nome_d": "Roma",
    "o": "GRU",
    "d": "FCO",
-   "menor": 2538,
-   "data_menor": "2026-12-30",
-   "n": 17
+   "menor": 3910,
+   "data_menor": "2027-02-11",
+   "n": 16
   },
   {
    "arquivo": "sao-paulo-florianopolis.html",
@@ -2925,9 +2889,9 @@
    "nome_d": "Florianópolis",
    "o": "GRU",
    "d": "FLN",
-   "menor": 199,
-   "data_menor": "2026-12-30",
-   "n": 36
+   "menor": 247,
+   "data_menor": "2027-02-19",
+   "n": 35
   },
   {
    "arquivo": "sao-paulo-fortaleza.html",
@@ -2985,9 +2949,9 @@
    "nome_d": "Foz do Iguaçu",
    "o": "GRU",
    "d": "IGU",
-   "menor": 327,
-   "data_menor": "2026-12-30",
-   "n": 13
+   "menor": 337,
+   "data_menor": "2026-12-31",
+   "n": 12
   },
   {
    "arquivo": "sao-paulo-ilheus.html",
@@ -3009,9 +2973,9 @@
    "nome_d": "Istambul",
    "o": "GRU",
    "d": "IST",
-   "menor": 3253,
-   "data_menor": "2026-12-30",
-   "n": 4
+   "menor": 3701,
+   "data_menor": "2026-12-31",
+   "n": 1
   },
   {
    "arquivo": "sao-paulo-nova-york.html",
@@ -3023,7 +2987,7 @@
    "d": "JFK",
    "menor": 2694,
    "data_menor": "2027-02-16",
-   "n": 27
+   "n": 26
   },
   {
    "arquivo": "sao-paulo-jericoacoara.html",
@@ -3035,7 +2999,7 @@
    "d": "JJD",
    "menor": 1279,
    "data_menor": "2027-01-17",
-   "n": 27
+   "n": 28
   },
   {
    "arquivo": "sao-paulo-joao-pessoa.html",
@@ -3060,18 +3024,6 @@
    "menor": 2638,
    "data_menor": "2026-12-31",
    "n": 18
-  },
-  {
-   "arquivo": "sao-paulo-lima.html",
-   "url": "https://viagens.pennertech.com.br/rotas/sao-paulo-lima.html",
-   "titulo": "Passagens de São Paulo para Lima",
-   "nome_o": "São Paulo",
-   "nome_d": "Lima",
-   "o": "GRU",
-   "d": "LIM",
-   "menor": 968,
-   "data_menor": "2026-12-30",
-   "n": 9
   },
   {
    "arquivo": "sao-paulo-lisboa.html",
@@ -3143,7 +3095,7 @@
    "d": "MCP",
    "menor": 1099,
    "data_menor": "2027-02-19",
-   "n": 7
+   "n": 6
   },
   {
    "arquivo": "sao-paulo-maceio.html",
@@ -3155,7 +3107,7 @@
    "d": "MCZ",
    "menor": 696,
    "data_menor": "2027-02-24",
-   "n": 36
+   "n": 35
   },
   {
    "arquivo": "sao-paulo-miami.html",
@@ -3191,7 +3143,7 @@
    "d": "MVD",
    "menor": 589,
    "data_menor": "2026-12-31",
-   "n": 11
+   "n": 8
   },
   {
    "arquivo": "sao-paulo-milao.html",
@@ -3203,7 +3155,7 @@
    "d": "MXP",
    "menor": 4174,
    "data_menor": "2027-02-01",
-   "n": 24
+   "n": 23
   },
   {
    "arquivo": "sao-paulo-natal.html",
@@ -3225,9 +3177,9 @@
    "nome_d": "Tóquio",
    "o": "GRU",
    "d": "NRT",
-   "menor": 6338,
-   "data_menor": "2026-12-30",
-   "n": 24
+   "menor": 6611,
+   "data_menor": "2026-12-31",
+   "n": 23
   },
   {
    "arquivo": "sao-paulo-balneario-camboriu.html",
@@ -3251,7 +3203,7 @@
    "d": "OPO",
    "menor": 3742,
    "data_menor": "2027-02-24",
-   "n": 24
+   "n": 23
   },
   {
    "arquivo": "sao-paulo-porto-alegre.html",
@@ -3263,7 +3215,7 @@
    "d": "POA",
    "menor": 288,
    "data_menor": "2027-02-26",
-   "n": 38
+   "n": 37
   },
   {
    "arquivo": "sao-paulo-punta-cana.html",
@@ -3275,7 +3227,7 @@
    "d": "PUJ",
    "menor": 1535,
    "data_menor": "2026-12-31",
-   "n": 3
+   "n": 2
   },
   {
    "arquivo": "sao-paulo-porto-velho.html",
@@ -3323,7 +3275,7 @@
    "d": "SCL",
    "menor": 707,
    "data_menor": "2026-12-31",
-   "n": 9
+   "n": 7
   },
   {
    "arquivo": "sao-paulo-sao-luis.html",
@@ -3335,7 +3287,7 @@
    "d": "SLZ",
    "menor": 652,
    "data_menor": "2027-02-20",
-   "n": 38
+   "n": 37
   },
   {
    "arquivo": "sao-paulo-salvador.html",
@@ -3371,7 +3323,7 @@
    "d": "THE",
    "menor": 659,
    "data_menor": "2027-02-19",
-   "n": 34
+   "n": 33
   },
   {
    "arquivo": "sao-paulo-veneza.html",
@@ -3405,7 +3357,7 @@
    "nome_d": "Zurique",
    "o": "GRU",
    "d": "ZRH",
-   "menor": 4931,
+   "menor": 4748,
    "data_menor": "2027-02-11",
    "n": 3
   },
@@ -3443,7 +3395,7 @@
    "d": "BSB",
    "menor": 1182,
    "data_menor": "2027-01-25",
-   "n": 9
+   "n": 10
   },
   {
    "arquivo": "manaus-belo-horizonte.html",
@@ -3467,7 +3419,7 @@
    "d": "FLN",
    "menor": 1422,
    "data_menor": "2027-02-01",
-   "n": 4
+   "n": 5
   },
   {
    "arquivo": "manaus-fortaleza.html",
@@ -3491,7 +3443,7 @@
    "d": "GIG",
    "menor": 1096,
    "data_menor": "2027-01-29",
-   "n": 26
+   "n": 25
   },
   {
    "arquivo": "manaus-sao-paulo.html",
@@ -3501,9 +3453,9 @@
    "nome_d": "São Paulo",
    "o": "MAO",
    "d": "GRU",
-   "menor": 1016,
-   "data_menor": "2026-12-30",
-   "n": 16
+   "menor": 1075,
+   "data_menor": "2027-01-30",
+   "n": 14
   },
   {
    "arquivo": "manaus-goiania.html",
@@ -3549,9 +3501,9 @@
    "nome_d": "Orlando",
    "o": "MAO",
    "d": "MCO",
-   "menor": 5964,
-   "data_menor": "2027-01-11",
-   "n": 2
+   "menor": 3661,
+   "data_menor": "2027-01-31",
+   "n": 3
   },
   {
    "arquivo": "manaus-miami.html",
@@ -3683,7 +3635,7 @@
    "d": "BOG",
    "menor": 3317,
    "data_menor": "2027-01-12",
-   "n": 7
+   "n": 8
   },
   {
    "arquivo": "porto-alegre-porto-seguro.html",
@@ -3695,7 +3647,7 @@
    "d": "BPS",
    "menor": 1327,
    "data_menor": "2027-01-23",
-   "n": 5
+   "n": 6
   },
   {
    "arquivo": "porto-alegre-brasilia.html",
@@ -3803,7 +3755,7 @@
    "d": "FOR",
    "menor": 1230,
    "data_menor": "2027-02-17",
-   "n": 15
+   "n": 17
   },
   {
    "arquivo": "porto-alegre-rio-de-janeiro.html",
@@ -3827,7 +3779,7 @@
    "d": "GRU",
    "menor": 335,
    "data_menor": "2027-02-23",
-   "n": 33
+   "n": 34
   },
   {
    "arquivo": "porto-alegre-goiania.html",
@@ -3851,7 +3803,7 @@
    "d": "IGU",
    "menor": 984,
    "data_menor": "2027-01-21",
-   "n": 13
+   "n": 16
   },
   {
    "arquivo": "porto-alegre-nova-york.html",
@@ -3863,19 +3815,7 @@
    "d": "JFK",
    "menor": 4487,
    "data_menor": "2027-02-07",
-   "n": 3
-  },
-  {
-   "arquivo": "porto-alegre-joao-pessoa.html",
-   "url": "https://viagens.pennertech.com.br/rotas/porto-alegre-joao-pessoa.html",
-   "titulo": "Passagens de Porto Alegre para João Pessoa",
-   "nome_o": "Porto Alegre",
-   "nome_d": "João Pessoa",
-   "o": "POA",
-   "d": "JPA",
-   "menor": 3362,
-   "data_menor": "2026-12-30",
-   "n": 1
+   "n": 4
   },
   {
    "arquivo": "porto-alegre-lima.html",
@@ -3887,7 +3827,7 @@
    "d": "LIM",
    "menor": 3073,
    "data_menor": "2027-01-15",
-   "n": 1
+   "n": 3
   },
   {
    "arquivo": "porto-alegre-maraba.html",
@@ -3899,7 +3839,7 @@
    "d": "MAB",
    "menor": 1326,
    "data_menor": "2027-01-22",
-   "n": 5
+   "n": 7
   },
   {
    "arquivo": "porto-alegre-orlando.html",
@@ -3911,7 +3851,7 @@
    "d": "MCO",
    "menor": 3495,
    "data_menor": "2027-02-21",
-   "n": 21
+   "n": 22
   },
   {
    "arquivo": "porto-alegre-maceio.html",
@@ -3923,7 +3863,7 @@
    "d": "MCZ",
    "menor": 1395,
    "data_menor": "2027-02-22",
-   "n": 13
+   "n": 14
   },
   {
    "arquivo": "porto-alegre-miami.html",
@@ -3935,7 +3875,7 @@
    "d": "MIA",
    "menor": 4290,
    "data_menor": "2027-01-20",
-   "n": 6
+   "n": 7
   },
   {
    "arquivo": "porto-alegre-montevideu.html",
@@ -3947,19 +3887,7 @@
    "d": "MVD",
    "menor": 1712,
    "data_menor": "2027-01-15",
-   "n": 15
-  },
-  {
-   "arquivo": "porto-alegre-milao.html",
-   "url": "https://viagens.pennertech.com.br/rotas/porto-alegre-milao.html",
-   "titulo": "Passagens de Porto Alegre para Milão",
-   "nome_o": "Porto Alegre",
-   "nome_d": "Milão",
-   "o": "POA",
-   "d": "MXP",
-   "menor": 5400,
-   "data_menor": "2026-12-30",
-   "n": 1
+   "n": 17
   },
   {
    "arquivo": "porto-alegre-natal.html",
@@ -3971,7 +3899,7 @@
    "d": "NAT",
    "menor": 1505,
    "data_menor": "2027-02-25",
-   "n": 8
+   "n": 9
   },
   {
    "arquivo": "porto-alegre-balneario-camboriu.html",
@@ -3986,16 +3914,16 @@
    "n": 10
   },
   {
-   "arquivo": "porto-alegre-porto.html",
-   "url": "https://viagens.pennertech.com.br/rotas/porto-alegre-porto.html",
-   "titulo": "Passagens de Porto Alegre para Porto",
+   "arquivo": "porto-alegre-punta-cana.html",
+   "url": "https://viagens.pennertech.com.br/rotas/porto-alegre-punta-cana.html",
+   "titulo": "Passagens de Porto Alegre para Punta Cana",
    "nome_o": "Porto Alegre",
-   "nome_d": "Porto",
+   "nome_d": "Punta Cana",
    "o": "POA",
-   "d": "OPO",
-   "menor": 4891,
-   "data_menor": "2026-12-30",
-   "n": 2
+   "d": "PUJ",
+   "menor": 4781,
+   "data_menor": "2027-01-13",
+   "n": 1
   },
   {
    "arquivo": "porto-alegre-porto-velho.html",
@@ -4007,7 +3935,7 @@
    "d": "PVH",
    "menor": 1329,
    "data_menor": "2026-12-31",
-   "n": 9
+   "n": 10
   },
   {
    "arquivo": "porto-alegre-rio-branco.html",
@@ -4031,7 +3959,7 @@
    "d": "REC",
    "menor": 1217,
    "data_menor": "2027-02-18",
-   "n": 13
+   "n": 15
   },
   {
    "arquivo": "porto-alegre-santiago.html",
@@ -4055,7 +3983,7 @@
    "d": "SSA",
    "menor": 939,
    "data_menor": "2027-02-12",
-   "n": 24
+   "n": 26
   },
   {
    "arquivo": "porto-alegre-vitoria.html",
@@ -4080,18 +4008,6 @@
    "menor": 4001,
    "data_menor": "2027-02-08",
    "n": 3
-  },
-  {
-   "arquivo": "recife-porto-seguro.html",
-   "url": "https://viagens.pennertech.com.br/rotas/recife-porto-seguro.html",
-   "titulo": "Passagens de Recife para Porto Seguro",
-   "nome_o": "Recife",
-   "nome_d": "Porto Seguro",
-   "o": "REC",
-   "d": "BPS",
-   "menor": 1303,
-   "data_menor": "2026-12-30",
-   "n": 1
   },
   {
    "arquivo": "recife-brasilia.html",
@@ -4163,7 +4079,7 @@
    "d": "EZE",
    "menor": 854,
    "data_menor": "2026-12-31",
-   "n": 22
+   "n": 21
   },
   {
    "arquivo": "recife-roma.html",
@@ -4209,9 +4125,9 @@
    "nome_d": "Rio de Janeiro",
    "o": "REC",
    "d": "GIG",
-   "menor": 509,
-   "data_menor": "2026-12-30",
-   "n": 18
+   "menor": 522,
+   "data_menor": "2026-12-31",
+   "n": 14
   },
   {
    "arquivo": "recife-sao-paulo.html",
@@ -4221,9 +4137,9 @@
    "nome_d": "São Paulo",
    "o": "REC",
    "d": "GRU",
-   "menor": 353,
-   "data_menor": "2026-12-30",
-   "n": 6
+   "menor": 723,
+   "data_menor": "2027-02-12",
+   "n": 3
   },
   {
    "arquivo": "recife-goiania.html",
@@ -4248,18 +4164,6 @@
    "menor": 2027,
    "data_menor": "2027-01-08",
    "n": 26
-  },
-  {
-   "arquivo": "recife-istambul.html",
-   "url": "https://viagens.pennertech.com.br/rotas/recife-istambul.html",
-   "titulo": "Passagens de Recife para Istambul",
-   "nome_o": "Recife",
-   "nome_d": "Istambul",
-   "o": "REC",
-   "d": "IST",
-   "menor": 9400,
-   "data_menor": "2026-12-30",
-   "n": 2
   },
   {
    "arquivo": "recife-lima.html",
@@ -4319,7 +4223,7 @@
    "d": "MCO",
    "menor": 6289,
    "data_menor": "2027-01-26",
-   "n": 5
+   "n": 4
   },
   {
    "arquivo": "recife-maceio.html",
@@ -4329,9 +4233,9 @@
    "nome_d": "Maceió",
    "o": "REC",
    "d": "MCZ",
-   "menor": 1021,
-   "data_menor": "2026-12-30",
-   "n": 3
+   "menor": 1620,
+   "data_menor": "2027-01-10",
+   "n": 1
   },
   {
    "arquivo": "recife-miami.html",
@@ -4343,7 +4247,7 @@
    "d": "MIA",
    "menor": 5036,
    "data_menor": "2027-01-26",
-   "n": 21
+   "n": 23
   },
   {
    "arquivo": "recife-montevideu.html",
@@ -4358,6 +4262,18 @@
    "n": 1
   },
   {
+   "arquivo": "recife-toquio.html",
+   "url": "https://viagens.pennertech.com.br/rotas/recife-toquio.html",
+   "titulo": "Passagens de Recife para Tóquio",
+   "nome_o": "Recife",
+   "nome_d": "Tóquio",
+   "o": "REC",
+   "d": "NRT",
+   "menor": 8413,
+   "data_menor": "2027-02-22",
+   "n": 1
+  },
+  {
    "arquivo": "recife-porto-alegre.html",
    "url": "https://viagens.pennertech.com.br/rotas/recife-porto-alegre.html",
    "titulo": "Passagens de Recife para Porto Alegre",
@@ -4367,7 +4283,7 @@
    "d": "POA",
    "menor": 1350,
    "data_menor": "2027-01-15",
-   "n": 18
+   "n": 19
   },
   {
    "arquivo": "recife-santiago.html",
@@ -4415,7 +4331,7 @@
    "d": "VIX",
    "menor": 1249,
    "data_menor": "2027-02-02",
-   "n": 13
+   "n": 14
   },
   {
    "arquivo": "salvador-barcelona.html",
@@ -4451,7 +4367,7 @@
    "d": "BPS",
    "menor": 758,
    "data_menor": "2027-01-27",
-   "n": 6
+   "n": 5
   },
   {
    "arquivo": "salvador-brasilia.html",
@@ -4463,7 +4379,7 @@
    "d": "BSB",
    "menor": 502,
    "data_menor": "2027-02-26",
-   "n": 24
+   "n": 25
   },
   {
    "arquivo": "salvador-belo-horizonte.html",
@@ -4475,7 +4391,7 @@
    "d": "CNF",
    "menor": 559,
    "data_menor": "2026-12-31",
-   "n": 18
+   "n": 17
   },
   {
    "arquivo": "salvador-cancun.html",
@@ -4487,7 +4403,7 @@
    "d": "CUN",
    "menor": 5053,
    "data_menor": "2027-01-25",
-   "n": 8
+   "n": 9
   },
   {
    "arquivo": "salvador-dublin.html",
@@ -4535,7 +4451,7 @@
    "d": "FOR",
    "menor": 724,
    "data_menor": "2027-01-28",
-   "n": 21
+   "n": 22
   },
   {
    "arquivo": "salvador-frankfurt.html",
@@ -4557,21 +4473,9 @@
    "nome_d": "Rio de Janeiro",
    "o": "SSA",
    "d": "GIG",
-   "menor": 249,
-   "data_menor": "2026-12-30",
-   "n": 10
-  },
-  {
-   "arquivo": "salvador-sao-paulo.html",
-   "url": "https://viagens.pennertech.com.br/rotas/salvador-sao-paulo.html",
-   "titulo": "Passagens de Salvador para São Paulo",
-   "nome_o": "Salvador",
-   "nome_d": "São Paulo",
-   "o": "SSA",
-   "d": "GRU",
-   "menor": 309,
-   "data_menor": "2026-12-30",
-   "n": 2
+   "menor": 738,
+   "data_menor": "2027-02-26",
+   "n": 6
   },
   {
    "arquivo": "salvador-goiania.html",
@@ -4583,7 +4487,7 @@
    "d": "GYN",
    "menor": 1169,
    "data_menor": "2027-02-06",
-   "n": 20
+   "n": 21
   },
   {
    "arquivo": "salvador-foz-do-iguacu.html",
@@ -4595,7 +4499,7 @@
    "d": "IGU",
    "menor": 969,
    "data_menor": "2027-02-19",
-   "n": 5
+   "n": 7
   },
   {
    "arquivo": "salvador-ilheus.html",
@@ -4679,7 +4583,7 @@
    "d": "MCZ",
    "menor": 1207,
    "data_menor": "2027-02-19",
-   "n": 13
+   "n": 14
   },
   {
    "arquivo": "salvador-miami.html",
@@ -4751,19 +4655,7 @@
    "d": "ZRH",
    "menor": 4496,
    "data_menor": "2027-02-12",
-   "n": 6
-  },
-  {
-   "arquivo": "vitoria-porto-seguro.html",
-   "url": "https://viagens.pennertech.com.br/rotas/vitoria-porto-seguro.html",
-   "titulo": "Passagens de Vitória para Porto Seguro",
-   "nome_o": "Vitória",
-   "nome_d": "Porto Seguro",
-   "o": "VIX",
-   "d": "BPS",
-   "menor": 1398,
-   "data_menor": "2026-12-30",
-   "n": 1
+   "n": 8
   },
   {
    "arquivo": "vitoria-brasilia.html",
@@ -4775,7 +4667,7 @@
    "d": "BSB",
    "menor": 599,
    "data_menor": "2027-01-26",
-   "n": 7
+   "n": 8
   },
   {
    "arquivo": "vitoria-campo-grande.html",
@@ -4799,7 +4691,7 @@
    "d": "CNF",
    "menor": 1042,
    "data_menor": "2027-02-06",
-   "n": 6
+   "n": 10
   },
   {
    "arquivo": "vitoria-curitiba.html",
@@ -4811,7 +4703,7 @@
    "d": "CWB",
    "menor": 985,
    "data_menor": "2027-02-06",
-   "n": 3
+   "n": 4
   },
   {
    "arquivo": "vitoria-buenos-aires.html",
@@ -4838,18 +4730,6 @@
    "n": 1
   },
   {
-   "arquivo": "vitoria-fortaleza.html",
-   "url": "https://viagens.pennertech.com.br/rotas/vitoria-fortaleza.html",
-   "titulo": "Passagens de Vitória para Fortaleza",
-   "nome_o": "Vitória",
-   "nome_d": "Fortaleza",
-   "o": "VIX",
-   "d": "FOR",
-   "menor": 1777,
-   "data_menor": "2026-12-30",
-   "n": 1
-  },
-  {
    "arquivo": "vitoria-rio-de-janeiro.html",
    "url": "https://viagens.pennertech.com.br/rotas/vitoria-rio-de-janeiro.html",
    "titulo": "Passagens de Vitória para Rio de Janeiro",
@@ -4869,20 +4749,20 @@
    "nome_d": "São Paulo",
    "o": "VIX",
    "d": "GRU",
-   "menor": 246,
-   "data_menor": "2026-12-30",
+   "menor": 471,
+   "data_menor": "2027-02-01",
    "n": 21
   },
   {
-   "arquivo": "vitoria-ilheus.html",
-   "url": "https://viagens.pennertech.com.br/rotas/vitoria-ilheus.html",
-   "titulo": "Passagens de Vitória para Ilhéus",
+   "arquivo": "vitoria-nova-york.html",
+   "url": "https://viagens.pennertech.com.br/rotas/vitoria-nova-york.html",
+   "titulo": "Passagens de Vitória para Nova York",
    "nome_o": "Vitória",
-   "nome_d": "Ilhéus",
+   "nome_d": "Nova York",
    "o": "VIX",
-   "d": "IOS",
-   "menor": 1107,
-   "data_menor": "2026-12-30",
+   "d": "JFK",
+   "menor": 5575,
+   "data_menor": "2027-01-26",
    "n": 1
   },
   {
@@ -4910,6 +4790,18 @@
    "n": 1
   },
   {
+   "arquivo": "vitoria-orlando.html",
+   "url": "https://viagens.pennertech.com.br/rotas/vitoria-orlando.html",
+   "titulo": "Passagens de Vitória para Orlando",
+   "nome_o": "Vitória",
+   "nome_d": "Orlando",
+   "o": "VIX",
+   "d": "MCO",
+   "menor": 4258,
+   "data_menor": "2027-02-12",
+   "n": 1
+  },
+  {
    "arquivo": "vitoria-macapa.html",
    "url": "https://viagens.pennertech.com.br/rotas/vitoria-macapa.html",
    "titulo": "Passagens de Vitória para Macapá",
@@ -4919,7 +4811,7 @@
    "d": "MCP",
    "menor": 1566,
    "data_menor": "2027-01-19",
-   "n": 2
+   "n": 3
   },
   {
    "arquivo": "vitoria-maceio.html",
@@ -4943,7 +4835,7 @@
    "d": "MXP",
    "menor": 6601,
    "data_menor": "2027-01-14",
-   "n": 3
+   "n": 4
   },
   {
    "arquivo": "vitoria-natal.html",
@@ -4955,19 +4847,7 @@
    "d": "NAT",
    "menor": 2016,
    "data_menor": "2027-01-12",
-   "n": 2
-  },
-  {
-   "arquivo": "vitoria-porto-alegre.html",
-   "url": "https://viagens.pennertech.com.br/rotas/vitoria-porto-alegre.html",
-   "titulo": "Passagens de Vitória para Porto Alegre",
-   "nome_o": "Vitória",
-   "nome_d": "Porto Alegre",
-   "o": "VIX",
-   "d": "POA",
-   "menor": 911,
-   "data_menor": "2026-12-30",
-   "n": 1
+   "n": 3
   },
   {
    "arquivo": "vitoria-porto-velho.html",
@@ -4979,7 +4859,7 @@
    "d": "PVH",
    "menor": 1037,
    "data_menor": "2026-12-31",
-   "n": 4
+   "n": 5
   },
   {
    "arquivo": "vitoria-recife.html",
@@ -4991,7 +4871,7 @@
    "d": "REC",
    "menor": 1344,
    "data_menor": "2027-01-12",
-   "n": 10
+   "n": 12
   },
   {
    "arquivo": "vitoria-santiago.html",
@@ -5015,7 +4895,7 @@
    "d": "SLZ",
    "menor": 1249,
    "data_menor": "2027-02-06",
-   "n": 4
+   "n": 5
   },
   {
    "arquivo": "vitoria-salvador.html",
@@ -5027,7 +4907,19 @@
    "d": "SSA",
    "menor": 1301,
    "data_menor": "2027-02-26",
-   "n": 7
+   "n": 5
+  },
+  {
+   "arquivo": "vitoria-veneza.html",
+   "url": "https://viagens.pennertech.com.br/rotas/vitoria-veneza.html",
+   "titulo": "Passagens de Vitória para Veneza",
+   "nome_o": "Vitória",
+   "nome_d": "Veneza",
+   "o": "VIX",
+   "d": "VCE",
+   "menor": 3355,
+   "data_menor": "2026-12-31",
+   "n": 1
   }
  ]
 }
