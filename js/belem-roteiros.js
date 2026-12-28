@@ -27,8 +27,8 @@
       dias: [1, 3, 7],
       lat: -1.4524,
       lng: -48.5037,
-      desc: "Cartão-postal de Belém às margens da Baía do Guajará. Vá cedo (7h–9h) para ver a feira, as erveiras e comer peixe frito com açaí nos restaurantes locais.",
-      descEn: "Belém's iconic waterfront market on Guajará Bay. Arrive early (7–9 AM) for herbalists and fresh fried fish with pure açaí."
+      desc: "Cartão-postal de Belém às margens da Baía do Guajará. Almoçar dentro do Ver-o-Peso é bom, barato e super tradicional! Dica do Renato: peixe frito com açaí se come alternando — uma colher de açaí e depois um pedaço de peixe, sem misturar.",
+      descEn: "Belém's iconic market. Having lunch inside Ver-o-Peso is great, affordable, and authentic! Renato's tip: eat fried fish and açaí separately — a spoonful of açaí, then a bite of fish, never mixed together."
     },
     {
       id: "feliz-lusitania",
