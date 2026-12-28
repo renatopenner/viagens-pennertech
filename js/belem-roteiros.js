@@ -15,7 +15,7 @@
   };
 
   // ------------------------------------------------------------------------
-  // 2. PONTOS DO MAPA INTERATIVO (Curadoria de Belenense Nato — Renato Penner)
+  // 2. PONTOS DO MAPA INTERATIVO (Recomendações de Belenense Nato — Renato Penner)
   // ------------------------------------------------------------------------
   window.PONTOS_BELEM = [
     // --- PONTOS TURÍSTICOS ---
