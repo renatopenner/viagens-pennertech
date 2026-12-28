@@ -1,5 +1,5 @@
-/* ==========================================================================
-   PennerTech Viagens — Roteiros de Belém do Pará (Luxe Explorer Editorial)
+﻿/* ==========================================================================
+   PennerTech Viagens â€” Roteiros de BelÃ©m do ParÃ¡ (Luxe Explorer Editorial)
    ========================================================================== */
 :root {
   --bg: #faf8f5;
@@ -125,7 +125,7 @@ body {
   color: #ffffff;
 }
 
-/* Hero Editorial Belém */
+/* Hero Editorial BelÃ©m */
 .belem-hero {
   display: grid;
   grid-template-columns: 1.25fr 0.95fr;
@@ -148,7 +148,7 @@ body {
   margin-bottom: 14px;
 }
 .belem-hero h1 {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   font-size: clamp(32px, 4.4vw, 52px);
   line-height: 1.08;
   font-weight: 600;
@@ -156,7 +156,7 @@ body {
   color: var(--texto);
 }
 .belem-hero h1 em {
-  font-style: italic;
+  font-style: normal;
   color: var(--acento);
 }
 .belem-lead {
@@ -209,7 +209,7 @@ body {
   font-weight: 600;
 }
 
-/* Seções */
+/* SeÃ§Ãµes */
 .belem-section {
   padding: 34px 0;
   border-top: 1px solid var(--linha);
@@ -223,7 +223,7 @@ body {
   margin-bottom: 22px;
 }
 .sec-head h2 {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   font-size: clamp(24px, 3vw, 34px);
   font-weight: 600;
   color: var(--texto);
@@ -291,7 +291,7 @@ body {
   flex: 1;
 }
 .plano-body h3 {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   font-size: 22px;
   color: var(--texto);
   margin-bottom: 8px;
@@ -310,7 +310,7 @@ body {
   color: var(--texto-corpo);
 }
 .plano-lista li::before {
-  content: "✓ ";
+  content: "âœ“ ";
   color: var(--verde);
   font-weight: 800;
 }
@@ -385,7 +385,7 @@ body {
   letter-spacing: 0.05em;
 }
 .dia-header h3 {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   font-size: 24px;
   color: var(--texto);
   margin-top: 6px;
@@ -434,6 +434,74 @@ body {
   color: var(--verde);
 }
 
+/* Lista Numerada Vertical Editorial (1, 2, 3...) */
+.lista-editorial {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.item-editorial {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 16px;
+  padding: 20px 22px;
+  box-shadow: var(--sombra);
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  transition: border-color 0.15s ease;
+}
+.item-editorial:hover {
+  border-color: var(--acento);
+}
+.item-num {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: rgba(var(--acento-rgb), 0.12);
+  color: var(--acento);
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.item-conteudo {
+  flex: 1;
+}
+.item-topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.item-conteudo h3 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 22px;
+  color: var(--texto);
+  margin: 0;
+}
+.item-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--verde);
+  background: rgba(4, 120, 87, 0.10);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.item-conteudo p {
+  font-size: 14.8px;
+  color: var(--texto-corpo);
+  line-height: 1.65;
+  margin: 4px 0 0;
+}
+.item-conteudo p strong {
+  color: var(--texto);
+}
+
 /* Gastronomia Grid */
 .gastro-grid {
   display: grid;
@@ -472,7 +540,7 @@ body {
   color: var(--verde);
 }
 .gastro-card h3 {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   font-size: 20px;
   color: var(--texto);
 }
@@ -521,7 +589,7 @@ body {
   z-index: 1;
 }
 
-/* Slot de Vídeo YouTube — Penner Viajando */
+/* Slot de VÃ­deo YouTube â€” Penner Viajando */
 .video-box {
   background: var(--card);
   border: 1px solid var(--card-borda);
@@ -571,7 +639,7 @@ body {
   box-shadow: 0 10px 24px rgba(220, 38, 38, 0.4);
 }
 
-/* Bloco de Afiliados & Serviços */
+/* Bloco de Afiliados & ServiÃ§os */
 .afiliados-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -606,7 +674,7 @@ body {
   margin-bottom: 6px;
 }
 
-/* FAQ Acordeão */
+/* FAQ AcordeÃ£o */
 .faq-list {
   display: grid;
   gap: 10px;
@@ -682,3 +750,4 @@ body {
     height: 350px;
   }
 }
+
