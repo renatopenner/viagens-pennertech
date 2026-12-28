@@ -40,7 +40,7 @@ html[data-tema="escuro"] {
 }
 
 body {
-  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-family: 'Outfit', 'DM Sans', system-ui, sans-serif;
   background: var(--bg);
   color: var(--texto);
 }
@@ -148,7 +148,7 @@ body {
   margin-bottom: 14px;
 }
 .belem-hero h1 {
-  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-family: 'Outfit', 'DM Sans', system-ui, sans-serif;
   font-size: clamp(32px, 4.4vw, 52px);
   line-height: 1.08;
   font-weight: 600;
@@ -223,7 +223,7 @@ body {
   margin-bottom: 22px;
 }
 .sec-head h2 {
-  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-family: 'Outfit', 'DM Sans', system-ui, sans-serif;
   font-size: clamp(24px, 3vw, 34px);
   font-weight: 600;
   color: var(--texto);
@@ -291,7 +291,7 @@ body {
   flex: 1;
 }
 .plano-body h3 {
-  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-family: 'Outfit', 'DM Sans', system-ui, sans-serif;
   font-size: 22px;
   color: var(--texto);
   margin-bottom: 8px;
@@ -385,7 +385,7 @@ body {
   letter-spacing: 0.05em;
 }
 .dia-header h3 {
-  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-family: 'Outfit', 'DM Sans', system-ui, sans-serif;
   font-size: 24px;
   color: var(--texto);
   margin-top: 6px;
@@ -462,7 +462,7 @@ body {
   gap: 10px;
 }
 .item-editorial h3 {
-  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-family: 'Outfit', 'DM Sans', system-ui, sans-serif;
   font-size: 22px;
   font-weight: 800;
   color: var(--texto);
@@ -542,7 +542,7 @@ body {
   color: var(--verde);
 }
 .gastro-card h3 {
-  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-family: 'Outfit', 'DM Sans', system-ui, sans-serif;
   font-size: 20px;
   color: var(--texto);
 }
@@ -752,4 +752,5 @@ body {
     height: 350px;
   }
 }
+
 
