@@ -1,5 +1,5 @@
-﻿/* ==========================================================================
-   PennerTech Viagens â€” Roteiros de BelÃ©m do ParÃ¡ (Luxe Explorer Editorial)
+/* ==========================================================================
+   PennerTech Viagens — Roteiros de Belém do Pará (Luxe Explorer Editorial)
    ========================================================================== */
 :root {
   --bg: #faf8f5;
@@ -125,13 +125,13 @@ body {
   color: #ffffff;
 }
 
-/* Hero Editorial BelÃ©m */
+/* Hero Editorial Belém */
 .belem-hero {
   display: grid;
-  grid-template-columns: 1.25fr 0.95fr;
-  gap: 32px;
-  align-items: center;
-  padding: 18px 0 36px;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  padding: 18px 0 32px;
+  max-width: 860px;
 }
 .belem-badge {
   display: inline-flex;
@@ -209,7 +209,7 @@ body {
   font-weight: 600;
 }
 
-/* SeÃ§Ãµes */
+/* Seções */
 .belem-section {
   padding: 34px 0;
   border-top: 1px solid var(--linha);
@@ -239,8 +239,9 @@ body {
 /* Cards comparativos 1, 3, 7 dias */
 .comparativo-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr;
   gap: 20px;
+  max-width: 860px;
 }
 .plano-card {
   background: var(--card);
@@ -310,7 +311,7 @@ body {
   color: var(--texto-corpo);
 }
 .plano-lista li::before {
-  content: "âœ“ ";
+  content: "✓ ";
   color: var(--verde);
   font-weight: 800;
 }
@@ -626,7 +627,7 @@ body {
   z-index: 1;
 }
 
-/* Slot de VÃ­deo YouTube â€” Penner Viajando */
+/* Slot de Vídeo YouTube — Penner Viajando */
 .video-box {
   background: var(--card);
   border: 1px solid var(--card-borda);
@@ -634,9 +635,9 @@ body {
   padding: 22px;
   box-shadow: var(--sombra);
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 24px;
-  align-items: center;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 860px;
 }
 .video-frame-wrap {
   position: relative;
@@ -676,7 +677,7 @@ body {
   box-shadow: 0 10px 24px rgba(220, 38, 38, 0.4);
 }
 
-/* Bloco de Afiliados & ServiÃ§os */
+/* Bloco de Afiliados & Serviços */
 .afiliados-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -711,7 +712,7 @@ body {
   margin-bottom: 6px;
 }
 
-/* FAQ AcordeÃ£o */
+/* FAQ Acordeão */
 .faq-list {
   display: grid;
   gap: 10px;
