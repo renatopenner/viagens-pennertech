@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Roteiros em Belém do Pará (1, 3 e 7 dias) por um Belenense Nato | Penner Viajando</title>
+  <meta name="description" content="Guia completo de Belém do Pará feito por um paraense nato: roteiros de 1, 3 e 7 dias, melhores restaurantes (Roxy Bar, Estilo Bistrô, Ver-o-Açaí, Casa do Saulo, Mirakuru) e mapa interativo.">
+  <meta name="keywords" content="roteiro belem do para, o que fazer em belem 1 dia, roteiro belem 3 dias, roteiro belem 7 dias, melhores restaurantes belem, roxy bar belem, penner viajando">
+  <meta name="author" content="Renato Penner — Penner Viajando">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://viagens.pennertech.com.br/roteiro-belem.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="PennerTech Viagens">
+  <meta property="og:url" content="https://viagens.pennertech.com.br/roteiro-belem.html">
+  <meta property="og:title" content="Roteiros em Belém do Pará (1, 3 e 7 dias) por um Belenense Nato">
+  <meta property="og:description" content="Onde ir e onde comer em Belém segundo quem nasceu e vive lá: Ver-o-Peso, Estação das Docas, Combu, Marajó e os melhores restaurantes da cidade.">
+  <meta property="og:image" content="https://viagens.pennertech.com.br/img/belem-estacao-das-docas.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Roteiros em Belém do Pará (1, 3 e 7 dias) por um Belenense Nato",
+        "description": "Curadoria local de roteiros e gastronomia em Belém do Pará para viagens de 1, 3 ou 7 dias.",
+        "author": {"@type": "Person", "name": "Renato Penner"},
+        "publisher": {"@type": "Organization", "name": "PennerTech Viagens", "url": "https://viagens.pennertech.com.br/"},
+        "image": "https://viagens.pennertech.com.br/img/belem-estacao-das-docas.jpg",
+        "datePublished": "2026-12-28",
+        "dateModified": "2026-12-28"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "PennerTech Viagens", "item": "https://viagens.pennertech.com.br/"},
+          {"@type": "ListItem", "position": 2, "name": "Roteiros Belém do Pará", "item": "https://viagens.pennertech.com.br/roteiro-belem.html"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quantos dias ficar em Belém do Pará?",
+            "acceptedAnswer": {"@type": "Answer", "text": "3 dias é o equilíbrio ideal para conhecer o centro histórico (Ver-o-Peso, Feliz Lusitânia, Estação das Docas), a Basílica de Nazaré, o Mangal das Garças e fazer a travessia para a Ilha do Combu. Com 1 dia você faz o essencial; com 7 dias inclui Icoaraci, Utinga, Mosqueiro ou Marajó."}
+          },
+          {
+            "@type": "Question",
+            "name": "Qual o melhor restaurante de Belém segundo um local?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Na curadoria do Renato Penner (belenense nato), o Top 1 é o Roxy Bar da Av. Senador Lemos, seguido por Estilo Bistrô, La Traviata, Velho Moinho e Tio Armênio na Estação das Docas — além de joias como Ver-o-Açaí Umarizal, Mirakuru, Casa do Saulo e Tacacá do Renato."}
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)pt_tema=(escuro|claro)/);document.documentElement.setAttribute("data-tema",m?m[1]:"claro")}catch(e){document.documentElement.setAttribute("data-tema","claro")}})();</script>
+  <link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/belem-roteiros.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" class="logo" aria-label="PennerTech Viagens">
+      <img width="1024" height="1024" src="img/marca.png" alt="">
+      <span><b>PENNER</b> <em>VIAJANDO</em><small>ROTEIROS BELÉM • PA</small></span>
+    </a>
+    <div class="dir">
+      <div class="lang-switch" aria-label="Selecionar idioma">
+        <button type="button" class="lang-btn ativo" data-lang="pt">PT</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button id="btn-tema" class="tema" type="button" aria-label="Alternar tema">🌙</button>
+      <a class="link" href="hospedagens.html" data-pt="Hotéis" data-en="Hotels">Hotéis</a>
+      <a class="link" href="https://www.youtube.com/@renatopenner" target="_blank" rel="noopener">YouTube ↗</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="belem-subnav" aria-label="Navegação dos roteiros de Belém">
+    <div class="breadcrumb">
+      <a href="/" data-pt="Início" data-en="Home">Início</a> ›
+      <strong data-pt="Guia de Belém (PA)" data-en="Belém Travel Guide">Guia de Belém (PA)</strong>
+    </div>
+    <div class="roteiro-pills">
+      <a href="roteiro-belem.html" class="roteiro-pill ativo" data-pt="📍 Visão Geral" data-en="📍 Overview">📍 Visão Geral</a>
+      <a href="roteiro-belem-1-dia.html" class="roteiro-pill" data-pt="⏱️ 1 Dia" data-en="⏱️ 1 Day">⏱️ 1 Dia</a>
+      <a href="roteiro-belem-3-dias.html" class="roteiro-pill" data-pt="🌿 3 Dias" data-en="🌿 3 Days">🌿 3 Dias</a>
+      <a href="roteiro-belem-7-dias.html" class="roteiro-pill" data-pt="🌴 7 Dias" data-en="🌴 7 Days">🌴 7 Dias</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="belem-hero">
+    <div>
+      <span class="belem-badge" data-pt="✦ Curadoria de um Belenense Nato • Penner Viajando" data-en="✦ Curated by a Local Born & Raised in Belém">✦ Curadoria de um Belenense Nato • Penner Viajando</span>
+      <h1 data-html data-pt="Belém do Pará sem armadilha:<br><em>roteiros de 1, 3 e 7 dias</em>" data-en="Belém do Pará like a local:<br><em>1, 3 & 7-day itineraries</em>">Belém do Pará sem armadilha:<br><em>roteiros de 1, 3 e 7 dias</em></h1>
+      <p class="belem-lead" data-pt="Belém vive o maior destaque nacional e internacional da sua história. Aqui você encontra o mapa exato de quem nasceu e vive na cidade: o que visitar em cada janela de tempo e os restaurantes que os próprios belenenses frequentam de verdade." data-en="Belém is in the global spotlight. Here is the exact playbook from a local born and raised in the city: what to visit in 1, 3, or 7 days and the real restaurants locals actually love.">Belém vive o maior destaque nacional e internacional da sua história. Aqui você encontra o mapa exato de quem nasceu e vive na cidade: o que visitar em cada janela de tempo e os restaurantes que os próprios belenenses frequentam de verdade.</p>
+      <div class="belem-meta-row">
+        <span class="belem-meta-item" data-pt="📍 Belém, PA — Amazônia" data-en="📍 Belém, PA — Brazilian Amazon">📍 Belém, PA — Amazônia</span>
+        <span class="belem-meta-item" data-pt="🍽️ 20+ Restaurantes testados" data-en="🍽️ 20+ Local-vetted Restaurants">🍽️ 20+ Restaurantes testados</span>
+        <span class="belem-meta-item" data-pt="🗺️ Mapa interativo incluído" data-en="🗺️ Interactive map included">🗺️ Mapa interativo incluído</span>
+      </div>
+    </div>
+    <div class="belem-hero-media">
+      <img src="img/belem-estacao-das-docas.jpg" alt="Estação das Docas em Belém do Pará ao entardecer">
+      <div class="belem-hero-caption" data-pt="Estação das Docas & Baía do Guajará — parada obrigatória em qualquer roteiro" data-en="Estação das Docas & Guajará Bay — essential stop on every itinerary">Estação das Docas & Baía do Guajará — parada obrigatória em qualquer roteiro</div>
+    </div>
+  </section>
+
+  <!-- ESCOLHA SEU ROTEIRO -->
+  <section class="belem-section">
+    <div class="sec-head">
+      <div>
+        <h2 data-pt="Escolha o seu roteiro por tempo de viagem" data-en="Choose your itinerary by trip length">Escolha o seu roteiro por tempo de viagem</h2>
+        <p data-pt="Clique no roteiro ideal para acessar a programação hora a hora, dicas de deslocamento e onde comer perto de cada atração." data-en="Pick your ideal duration for a step-by-step schedule, transport tips, and nearby dining recommendations.">Clique no roteiro ideal para acessar a programação hora a hora, dicas de deslocamento e onde comer perto de cada atração.</p>
+      </div>
+    </div>
+
+    <div class="comparativo-grid">
+      <article class="plano-card">
+        <div class="plano-img">
+          <img src="img/belem-ver-o-peso.jpg" alt="Mercado Ver-o-Peso em Belém do Pará" loading="lazy">
+          <span class="plano-tag" data-pt="Roteiro Expresso" data-en="Express Route">Roteiro Expresso</span>
+        </div>
+        <div class="plano-body">
+          <h3 data-pt="Belém em 1 Dia" data-en="Belém in 1 Day">Belém em 1 Dia</h3>
+          <p data-pt="Ideal para escala, viagem a trabalho ou bate-volta rápido pegando o filé da cidade." data-en="Ideal for short layovers, business trips, or a tight schedule hitting the absolute essentials.">Ideal para escala, viagem a trabalho ou bate-volta rápido pegando o filé da cidade.</p>
+          <ul class="plano-lista">
+            <li data-pt="Ver-o-Peso & Feliz Lusitânia pela manhã" data-en="Ver-o-Peso & Feliz Lusitânia in the morning">Ver-o-Peso & Feliz Lusitânia pela manhã</li>
+            <li data-pt="Basílica de Nazaré & Theatro da Paz" data-en="Basilica of Nazareth & Theatro da Paz">Basílica de Nazaré & Theatro da Paz</li>
+            <li data-pt="Pôr do sol e jantar na Estação das Docas ou Roxy Bar" data-en="Sunset & dinner at Estação das Docas or Roxy Bar">Pôr do sol e jantar na Estação das Docas ou Roxy Bar</li>
+          </ul>
+          <a href="roteiro-belem-1-dia.html" class="btn-primario" data-pt="Abrir Roteiro de 1 Dia →" data-en="Open 1-Day Itinerary →">Abrir Roteiro de 1 Dia →</a>
+        </div>
+      </article>
+
+      <article class="plano-card destaque">
+        <div class="plano-img">
+          <img src="img/belem-ilha-do-combu.jpg" alt="Ilha do Combu em Belém do Pará" loading="lazy">
+          <span class="plano-tag" data-pt="★ Mais Recomendado" data-en="★ Most Recommended">★ Mais Recomendado</span>
+        </div>
+        <div class="plano-body">
+          <h3 data-pt="Belém em 3 Dias" data-en="Belém in 3 Days">Belém em 3 Dias</h3>
+          <p data-pt="O equilíbrio perfeito entre história, natureza amazônica na Ilha do Combu e gastronomia." data-en="The sweet spot combining history, Amazonian nature on Combu Island, and top dining.">O equilíbrio perfeito entre história, natureza amazônica na Ilha do Combu e gastronomia.</p>
+          <ul class="plano-lista">
+            <li data-pt="Tudo do Dia 1 + Mangal das Garças & São Brás" data-en="All of Day 1 + Mangal das Garças & São Brás">Tudo do Dia 1 + Mangal das Garças & São Brás</li>
+            <li data-pt="Travessia de barco para a Ilha do Combu" data-en="Boat trip to Combu Island">Travessia de barco para a Ilha do Combu</li>
+            <li data-pt="Noites no Roxy Bar, Estilo Bistrô, Manga Jambu ou Porto Ver-o-Rio" data-en="Evenings at Roxy Bar, Estilo Bistrô, Manga Jambu or Porto Ver-o-Rio">Noites no Roxy Bar, Estilo Bistrô, Manga Jambu ou Porto Ver-o-Rio</li>
+          </ul>
+          <a href="roteiro-belem-3-dias.html" class="btn-primario" data-pt="Abrir Roteiro de 3 Dias →" data-en="Open 3-Day Itinerary →">Abrir Roteiro de 3 Dias →</a>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img">
+          <img src="img/marajo-bufalos.jpg" alt="Ilha do Marajó no Pará" loading="lazy">
+          <span class="plano-tag" data-pt="Imersão Completa" data-en="Full Immersion">Imersão Completa</span>
+        </div>
+        <div class="plano-body">
+          <h3 data-pt="Belém & Pará em 7 Dias" data-en="Belém & Pará in 7 Days">Belém & Pará em 7 Dias</h3>
+          <p data-pt="Para viver Belém sem pressa e explorar Icoaraci, Utinga, Mosqueiro e a Ilha do Marajó." data-en="Experience Belém unhurried plus Icoaraci, Utinga Park, Mosqueiro, and Marajó Island.">Para viver Belém sem pressa e explorar Icoaraci, Utinga, Mosqueiro e a Ilha do Marajó.</p>
+          <ul class="plano-lista">
+            <li data-pt="3 dias completos na capital + joias escondidas" data-en="3 full days in the capital + hidden gems">3 dias completos na capital + joias escondidas</li>
+            <li data-pt="Icoaraci (cerâmica) + Parque do Utinga" data-en="Icoaraci (pottery) + Utinga State Park">Icoaraci (cerâmica) + Parque do Utinga</li>
+            <li data-pt="Bate-volta a Mosqueiro e 2 dias no Marajó" data-en="Mosqueiro day trip & 2 days in Marajó Island">Bate-volta a Mosqueiro e 2 dias no Marajó</li>
+          </ul>
+          <a href="roteiro-belem-7-dias.html" class="btn-primario" data-pt="Abrir Roteiro de 7 Dias →" data-en="Open 7-Day Itinerary →">Abrir Roteiro de 7 Dias →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- OS 18 PONTOS TURÍSTICOS DE BELÉM -->
+  <section class="belem-section" id="pontos-turisticos">
+    <div class="sec-head">
+      <div>
+        <h2 data-pt="Os 18 Pontos Turísticos Imperdíveis de Belém" data-en="18 Must-See Sights in Belém">Os 18 Pontos Turísticos Imperdíveis de Belém</h2>
+        <p data-pt="O que você encontra em cada lugar e a história resumida por quem nasceu na cidade — dos marcos de 1616 às obras da COP30." data-en="What to see at every stop and its story told by a local — from 1616 landmarks to the new COP30 legacy parks.">O que você encontra em cada lugar e a história resumida por quem nasceu na cidade — dos marcos de 1616 às obras da COP30.</p>
+      </div>
+    </div>
+
+    <div class="gastro-grid">
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-ver-o-peso.jpg" alt="Mercado Ver-o-Peso" loading="lazy"><span class="plano-tag">1625 • Orla</span></div>
+        <div class="plano-body">
+          <h3>Mercado Ver-o-Peso</h3>
+          <p data-pt="Nascido em 1625 como posto fiscal ('Haver o Peso'), teve o Mercado de Ferro inaugurado em 1901. Maior feira livre da América Latina: erveiras, peixes amazônicos, castanhas e açaí." data-en="Founded in 1625 as a tax post; its Iron Market opened in 1901. Latin America's largest open-air market with herbs, fish, nuts, and açaí.">Nascido em 1625 como posto fiscal ('Haver o Peso'), teve o Mercado de Ferro inaugurado em 1901. Maior feira livre da América Latina: erveiras, peixes amazônicos, castanhas e açaí.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-forte-presepio.jpg" alt="Forte do Castelo" loading="lazy"><span class="plano-tag">1616 • Cidade Velha</span></div>
+        <div class="plano-body">
+          <h3>Forte do Castelo (Presépio)</h3>
+          <p data-pt="Marco zero da fundação de Belém (1616) por Francisco Caldeira Castelo Branco. Canhões históricos, vista da Baía do Guajará e Museu do Encontro." data-en="Birthplace of Belém (1616). Historic cannons, panoramic views over Guajará Bay, and the Encounter Museum.">Marco zero da fundação de Belém (1616) por Francisco Caldeira Castelo Branco. Canhões históricos, vista da Baía do Guajará e Museu do Encontro.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-onze-janelas.jpg" alt="Casa das Onze Janelas" loading="lazy"><span class="plano-tag">Séc. XVIII • Cidade Velha</span></div>
+        <div class="plano-body">
+          <h3>Casa das Onze Janelas</h3>
+          <p data-pt="Palacete do século XVIII que já foi residência senhorial e hospital militar. Hoje abriga exposições culturais e o restaurante Casa do Saulo de frente para o rio." data-en="18th-century mansion turned cultural center and home to Casa do Saulo restaurant overlooking the river.">Palacete do século XVIII que já foi residência senhorial e hospital militar. Hoje abriga exposições culturais e o restaurante Casa do Saulo de frente para o rio.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-catedral-se.jpg" alt="Catedral da Sé" loading="lazy"><span class="plano-tag">Séc. XVIII • Cidade Velha</span></div>
+        <div class="plano-body">
+          <h3>Catedral da Sé</h3>
+          <p data-pt="Igreja matriz de Belém em estilo barroco/neoclássico e ponto de partida do Círio de Nazaré. Destaque para os altares em mármore italiano." data-en="Belém's mother church and starting point of the Círio de Nazaré procession, featuring Italian marble altars.">Igreja matriz de Belém em estilo barroco/neoclássico e ponto de partida do Círio de Nazaré. Destaque para os altares em mármore italiano.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-estacao-das-docas.jpg" alt="Estação das Docas" loading="lazy"><span class="plano-tag">Orla • Pôr do Sol</span></div>
+        <div class="plano-body">
+          <h3>Estação das Docas</h3>
+          <p data-pt="Antigos galpões portuários de ferro inglês revitalizados em 2000. Melhor pôr do sol da orla, com Tio Armênio, Marujos (música ao vivo) e Amazon Beer." data-en="Revitalized early-20th-century port warehouses with sunset views, Tio Armênio, Marujos, and Amazon Beer.">Antigos galpões portuários de ferro inglês revitalizados em 2000. Melhor pôr do sol da orla, com Tio Armênio, Marujos (música ao vivo) e Amazon Beer.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-estacao-das-docas.jpg" alt="Porto Futuro e Porto Futuro 2" loading="lazy"><span class="plano-tag">COP30 • Orla</span></div>
+        <div class="plano-body">
+          <h3>Porto Futuro &amp; Porto Futuro 2</h3>
+          <p data-pt="Complexo portuário revitalizado com áreas verdes e o novo Porto Futuro 2 (legado COP30): Museu das Amazônias, Parque de Bioeconomia, Caixa Cultural e gastronomia." data-en="Revitalized port complex and COP30 legacy housing the Museum of the Amazons, Bioeconomy Park, and dining.">Complexo portuário revitalizado com áreas verdes e o novo Porto Futuro 2 (legado COP30): Museu das Amazônias, Parque de Bioeconomia, Caixa Cultural e gastronomia.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-estacao-das-docas.jpg" alt="Nova Doca" loading="lazy"><span class="plano-tag">COP30 • Reduto/Umarizal</span></div>
+        <div class="plano-body">
+          <h3>Nova Doca (Parque Linear)</h3>
+          <p data-pt="Corredor verde de 1,2 km ao longo da Av. Visconde de Souza Franco com passarelas, jardins de chuva, ciclovia, quiosques e iluminação sustentável." data-en="1.2 km green linear park along Doca Ave with walkways, rain gardens, bike lanes, and kiosks.">Corredor verde de 1,2 km ao longo da Av. Visconde de Souza Franco com passarelas, jardins de chuva, ciclovia, quiosques e iluminação sustentável.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-parque-utinga.jpg" alt="Parque da Cidade" loading="lazy"><span class="plano-tag">COP30 • 500 mil m²</span></div>
+        <div class="plano-body">
+          <h3>Parque da Cidade</h3>
+          <p data-pt="Construído no antigo Aeroporto Protásio para sediar a COP30 (Blue e Green Zone). Hoje é o maior parque urbano de lazer, esportes, ciclovias e cultura." data-en="Built on the former airport as the main COP30 venue; now Belém's largest urban park for sports and leisure.">Construído no antigo Aeroporto Protásio para sediar a COP30 (Blue e Green Zone). Hoje é o maior parque urbano de lazer, esportes, ciclovias e cultura.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-parque-utinga.jpg" alt="Parque Estadual do Utinga" loading="lazy"><span class="plano-tag">Natureza • Mananciais</span></div>
+        <div class="plano-body">
+          <h3>Parque Estadual do Utinga</h3>
+          <p data-pt="Reserva criada para proteger os lagos Bolonha e Água Preta. Trilhas na mata, aluguel de bikes e observação de preguiças e aves amazônicas." data-en="Ecological reserve protecting Belém's water lakes, offering forest trails, bike rentals, and wildlife spotting.">Reserva criada para proteger os lagos Bolonha e Água Preta. Trilhas na mata, aluguel de bikes e observação de preguiças e aves amazônicas.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-ilha-do-combu.jpg" alt="Mangal das Garças" loading="lazy"><span class="plano-tag">2005 • Beira do Rio</span></div>
+        <div class="plano-body">
+          <h3>Mangal das Garças</h3>
+          <p data-pt="Parque ecológico na margem do Rio Guamá inaugurado em 2005: garças e guarás soltos, borboletário, mirante do farol e restaurante Manjar das Garças." data-en="Riverside eco-park opened in 2005 with free-roaming herons, butterfly house, lookout tower, and restaurant.">Parque ecológico na margem do Rio Guamá inaugurado em 2005: garças e guarás soltos, borboletário, mirante do farol e restaurante Manjar das Garças.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-basilica-nazare.jpg" alt="Basílica Santuário de Nazaré" loading="lazy"><span class="plano-tag">1909 • Nazaré</span></div>
+        <div class="plano-body">
+          <h3>Basílica de Nazaré</h3>
+          <p data-pt="Erguida onde Plácido encontrou a imagem da padroeira em 1700, inspirada na Basílica de São Paulo Extramuros (Roma). Coração do Círio de Nazaré." data-en="Built where the patron saint's statue was found in 1700; heart of the famous Círio de Nazaré in October.">Erguida onde Plácido encontrou a imagem da padroeira em 1700, inspirada na Basílica de São Paulo Extramuros (Roma). Coração do Círio de Nazaré.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-theatro-da-paz.jpg" alt="Theatro da Paz" loading="lazy"><span class="plano-tag">1878 • Belle Époque</span></div>
+        <div class="plano-body">
+          <h3>Theatro da Paz</h3>
+          <p data-pt="Joia neoclássica de 1878 erguida no auge do Ciclo da Borracha, inspirada no Scala de Milão. Piso de madeira amazônica, lustres de cristal e visita guiada." data-en="1878 neoclassical jewel from the Rubber Boom inspired by La Scala, with Amazonian wood floors and guided tours.">Joia neoclássica de 1878 erguida no auge do Ciclo da Borracha, inspirada no Scala de Milão. Piso de madeira amazônica, lustres de cristal e visita guiada.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-praca-republica.jpg" alt="Praça da República" loading="lazy"><span class="plano-tag">Domingo de Manhã</span></div>
+        <div class="plano-body">
+          <h3>Praça da República (Domingo)</h3>
+          <p data-pt="Antigo Campo da Pólvora urbanizado no Ciclo da Borracha. Aos domingos de manhã recebe feira de artesanato, música, comidas típicas e famílias." data-en="Historic square around Theatro da Paz that comes alive on Sunday mornings with craft fairs and live music.">Antigo Campo da Pólvora urbanizado no Ciclo da Borracha. Aos domingos de manhã recebe feira de artesanato, música, comidas típicas e famílias.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-praca-republica.jpg" alt="Praça Batista Campos" loading="lazy"><span class="plano-tag">1904 • Belle Époque</span></div>
+        <div class="plano-body">
+          <h3>Praça Batista Campos</h3>
+          <p data-pt="Inaugurada em 1904, é considerada uma das praças mais bonitas do Brasil: coretos de ferro, pontes, lagos com carpas e túneis de mangueiras." data-en="Opened in 1904 and ranked among Brazil's prettiest squares, with iron gazebos, bridges, and koi ponds.">Inaugurada em 1904, é considerada uma das praças mais bonitas do Brasil: coretos de ferro, pontes, lagos com carpas e túneis de mangueiras.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-praca-republica.jpg" alt="Praça Santos Dumont / Praça Brasil" loading="lazy"><span class="plano-tag">1935 • Umarizal</span></div>
+        <div class="plano-body">
+          <h3>Praça Santos Dumont (Praça Brasil)</h3>
+          <p data-pt="Inaugurada em 1935 no Umarizal, abriga a estátua de bronze do Índio Guarani (1905), mangueiras centenárias e fica cercada pelos melhores restaurantes." data-en="Opened in 1935 in Umarizal, featuring the bronze Guarani monument and surrounded by Belém's top dining.">Inaugurada em 1935 no Umarizal, abriga a estátua de bronze do Índio Guarani (1905), mangueiras centenárias e fica cercada pelos melhores restaurantes.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-polo-joalheiro.jpg" alt="Polo Joalheiro São José Liberto" loading="lazy"><span class="plano-tag">Cultura &amp; Gemas</span></div>
+        <div class="plano-body">
+          <h3>Polo Joalheiro (São José Liberto)</h3>
+          <p data-pt="Antigo convento do século XVIII que virou presídio e foi transformado em 2002 no Museu de Gemas do Pará, joalheria artesanal e casa do artesão." data-en="18th-century convent turned cultural center in 2002, featuring the Gem Museum and Amazonian jewelry.">Antigo convento do século XVIII que virou presídio e foi transformado em 2002 no Museu de Gemas do Pará, joalheria artesanal e casa do artesão.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-forte-presepio.jpg" alt="Mercado de São Brás" loading="lazy"><span class="plano-tag">1911 • Revitalizado</span></div>
+        <div class="plano-body">
+          <h3>Mercado de São Brás</h3>
+          <p data-pt="Prédio histórico de 1911 em estilo art nouveau e neoclássico, recém-revitalizado como centro gastronômico e cultural com ótimos restaurantes regionais." data-en="1911 art nouveau landmark recently revitalized into a vibrant food and cultural market.">Prédio histórico de 1911 em estilo art nouveau e neoclássico, recém-revitalizado como centro gastronômico e cultural com ótimos restaurantes regionais.</p>
+        </div>
+      </article>
+
+      <article class="plano-card">
+        <div class="plano-img"><img src="img/belem-icoaraci.jpg" alt="Orla de Icoaraci" loading="lazy"><span class="plano-tag">+ Extensões 7 Dias</span></div>
+        <div class="plano-body">
+          <h3>Icoaraci, Mosqueiro &amp; Salinas</h3>
+          <p data-pt="Para quem fica 7 dias: barracas de coco e vento na orla de Icoaraci; Mosqueiro (Praça da Vila, Chapéu Virado, Jurubeba, Canto da Ilha) e resorts de Salinas." data-en="For 7-day trips: breezy coconut stalls in Icoaraci, Mosqueiro's river beaches, and Salinópolis ocean resorts.">Para quem fica 7 dias: barracas de coco e vento na orla de Icoaraci; Mosqueiro (Praça da Vila, Chapéu Virado, Jurubeba, Canto da Ilha) e resorts de Salinas.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CURADORIA GASTRONÔMICA DO RENATO -->
+  <section class="belem-section" id="gastronomia">
+    <div class="sec-head">
+      <div>
+        <h2 data-pt="Onde Comer em Belém — Top Restaurantes de um Belenense" data-en="Where to Eat in Belém — Local Top Picks">Onde Comer em Belém — Top Restaurantes de um Belenense</h2>
+        <p data-pt="Lista real e sem jabá: do Top 1 absoluto até os achados que quase nenhum turista conhece." data-en="Authentic local picks: from the undisputed #1 to hidden gems tourists rarely find.">Lista real e sem jabá: do Top 1 absoluto até os achados que quase nenhum turista conhece.</p>
+      </div>
+    </div>
+
+    <div class="gastro-grid">
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="🏆 #1 Favorito" data-en="🏆 #1 Top Pick">🏆 #1 Favorito</span><span class="gastro-preco">Umarizal</span></div>
+        <h3>Roxy Bar (Av. Senador Lemos)</h3>
+        <p data-pt="O primeiro e principal da lista! Clássico absoluto da Av. Senador Lemos, 231. Ambiente icônico, atendimento de primeira e cozinha impecável." data-en="Renato's #1 undisputed pick in Belém! Iconic Umarizal classic on Senador Lemos Ave with stellar service and cuisine.">O primeiro e principal da lista! Clássico absoluto da Av. Senador Lemos, 231. Ambiente icônico, atendimento de primeira e cozinha impecável.</p>
+        <div class="gastro-prato" data-pt="💡 Dica: chegue cedo ou reserve nos fins de semana." data-en="💡 Tip: arrive early or book ahead on weekends.">💡 Dica: chegue cedo ou reserve nos fins de semana.</div>
+      </article>
+
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="🥈 #2 Imperdível" data-en="🥈 #2 Must-Visit">🥈 #2 Imperdível</span><span class="gastro-preco">Umarizal</span></div>
+        <h3>Estilo Bistrô</h3>
+        <p data-pt="Merece o segundo lugar logo após o Roxy Bar. Bistrô refinado na Trav. Alm. Wandenkolk, 593, ideal para um jantar memorável." data-en="Deserves #2 right after Roxy Bar. Refined bistro in Umarizal, ideal for an unforgettable dinner.">Merece o segundo lugar logo após o Roxy Bar. Bistrô refinado na Trav. Alm. Wandenkolk, 593, ideal para um jantar memorável.</p>
+        <div class="gastro-prato" data-pt="💡 Dica: perfeito para noite especial a dois ou em grupo." data-en="💡 Tip: perfect for a special evening out.">💡 Dica: perfeito para noite especial a dois ou em grupo.</div>
+      </article>
+
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="🥉 Clássicos" data-en="🥉 Classics">🥉 Clássicos</span><span class="gastro-preco">Belém</span></div>
+        <h3>La Traviata &amp; Velho Moinho</h3>
+        <p data-pt="Dois pilares da gastronomia tradicional em Belém que nunca decepcionam quem busca qualidade constante." data-en="Two traditional culinary pillars in Belém that consistently deliver top quality.">Dois pilares da gastronomia tradicional em Belém que nunca decepcionam quem busca qualidade constante.</p>
+        <div class="gastro-prato" data-pt="💡 Dica: excelentes opções tanto para almoço quanto jantar." data-en="💡 Tip: great for both lunch and dinner.">💡 Dica: excelentes opções tanto para almoço quanto jantar.</div>
+      </article>
+
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="⚓ Estação das Docas" data-en="⚓ Waterfront">⚓ Estação das Docas</span><span class="gastro-preco">Orla</span></div>
+        <h3>Tio Armênio, Marujos &amp; Amazon Beer</h3>
+        <p data-pt="Tio Armênio (Top 4) para refeições completas; Marujos para curtir música ao vivo à noite; Amazon Beer com produção própria de cerveja regional dentro do restaurante." data-en="Tio Armênio for full meals; Marujos for live music at night; Amazon Beer brewing regional craft beer right inside the venue.">Tio Armênio (Top 4) para refeições completas; Marujos para curtir música ao vivo à noite; Amazon Beer com produção própria de cerveja regional dentro do restaurante.</p>
+        <div class="gastro-prato" data-pt="💡 Dica: combine o pôr do sol na orla com uma Amazon Beer." data-en="💡 Tip: pair the bay sunset with an Amazon Beer.">💡 Dica: combine o pôr do sol na orla com uma Amazon Beer.</div>
+      </article>
+
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="🌿 Regional Raiz" data-en="🌿 Authentic Pará">🌿 Regional Raiz</span><span class="gastro-preco">Açaí &amp; Tacacá</span></div>
+        <h3>Ver-o-Açaí (Umarizal), Casa do Saulo, Tacacá do Renato &amp; Amazônia na Cuia</h3>
+        <p data-pt="O quarteto obrigatório da culinária paraense: do açaí autêntico no Umarizal à alta gastronomia da Casa do Saulo nas Onze Janelas." data-en="The essential Pará quartet: from authentic thick açaí in Umarizal to Casa do Saulo's fine Amazonian dining.">O quarteto obrigatório da culinária paraense: do açaí autêntico no Umarizal à alta gastronomia da Casa do Saulo nas Onze Janelas.</p>
+        <div class="gastro-prato" data-pt="💡 Dica: Ver-o-Açaí Umarizal deveria estar no topo de todo guia." data-en="💡 Tip: Ver-o-Açaí Umarizal belongs at the top of every guide.">💡 Dica: Ver-o-Açaí Umarizal deveria estar no topo de todo guia.</div>
+      </article>
+
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="💎 Achado Local" data-en="💎 Hidden Gem">💎 Achado Local</span><span class="gastro-preco">Umarizal</span></div>
+        <h3>Mirakuru</h3>
+        <p data-pt="Um dos melhores restaurantes de Belém (Trav. Soares Carneiro, 770) que quase nenhum turista conhece." data-en="One of the very best spots in Belém that almost no visitor knows about.">Um dos melhores restaurantes de Belém (Trav. Soares Carneiro, 770) que quase nenhum turista conhece.</p>
+        <div class="gastro-prato" data-pt="💡 Dica: parada secreta para surpreender seu grupo." data-en="💡 Tip: insider spot to surprise your travel companions.">💡 Dica: parada secreta para surpreender seu grupo.</div>
+      </article>
+
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="⛵ Experiência &amp; Música" data-en="⛵ Boat &amp; Live Music">⛵ Experiência &amp; Música</span><span class="gastro-preco">Orla / Umarizal</span></div>
+        <h3>Porto Ver-o-Rio, Manga Jambu, Pemanet &amp; Porco Voador</h3>
+        <p data-pt="Porto Ver-o-Rio fica dentro de um barco na orla! No Umarizal, o Manga Jambu e o novo Pemanet (bem em frente, na Cônego Jerônimo Pimentel) junto com o Porco Voador entregam gastronomia forte, drinks e música." data-en="Porto Ver-o-Rio is set inside a boat on the riverfront! In Umarizal, Manga Jambu, the new Pemanet right across the street, and Porco Voador deliver great food, drinks, and live music.">Porto Ver-o-Rio fica dentro de um barco na orla! No Umarizal, o Manga Jambu e o novo Pemanet (bem em frente, na Cônego Jerônimo Pimentel) junto com o Porco Voador entregam gastronomia forte, drinks e música.</p>
+        <div class="gastro-prato" data-pt="💡 Dica: confira a programação de bandas antes de ir." data-en="💡 Tip: check the live band schedule ahead.">💡 Dica: confira a programação de bandas antes de ir.</div>
+      </article>
+
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="🍕 Massas &amp; Mundiais" data-en="🍕 Global &amp; Pizza">🍕 Massas &amp; Mundiais</span><span class="gastro-preco">Doca / Boulevard / São Brás</span></div>
+        <h3>Pizza do Fábio, Villa Plaza, Famiglia D'Italia, Cantina Italiana, Libanês, Xícara da Silva &amp; Sushi Boulevard</h3>
+        <p data-pt="Do Boulevard Shopping a Nazaré, São Brás e Doca: italiana espetacular (Famiglia D'Italia e Cantina Italiana), árabe tradicional (Libanês), Villa Plaza (ótimo para quem vai com crianças — tem playground pago à parte e pizza excelente), Pizza do Fábio e japa de alto nível." data-en="From Boulevard Mall to Nazaré, São Brás and Doca: spectacular Italian (Famiglia D'Italia & Cantina Italiana), Lebanese (Libanês), family-friendly Villa Plaza (paid kids' playground and great pizza), Pizza do Fábio, and top sushi.">Do Boulevard Shopping a Nazaré, São Brás e Doca: italiana espetacular (Famiglia D'Italia e Cantina Italiana), árabe tradicional (Libanês), Villa Plaza (ótimo para quem vai com crianças — tem playground pago à parte e pizza excelente), Pizza do Fábio e japa de alto nível.</p>
+        <div class="gastro-prato" data-pt="💡 Dica: Villa Plaza é parada certeira para famílias com filhos." data-en="💡 Tip: Villa Plaza is a top pick for families with kids.">💡 Dica: Villa Plaza é parada certeira para famílias com filhos.</div>
+      </article>
+
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="🥩 Carnes &amp; Burgers" data-en="🥩 Steaks &amp; Burgers">🥩 Carnes &amp; Burgers</span><span class="gastro-preco">Belém</span></div>
+        <h3>Varanda Boi Novo, Carne de Sol do Picuí &amp; Porpino Burger</h3>
+        <p data-pt="Varanda Boi Novo (melhor churrascaria de Belém), Porpino (hambúrguer artesanal top) e Carne de Sol do Picuí — com pedido obrigatório do famoso Purê de Queijo!" data-en="Varanda Boi Novo (best steakhouse), Porpino (top craft burgers), and Carne de Sol do Picuí — don't miss their famous Cheese Purée!">Varanda Boi Novo (melhor churrascaria de Belém), Porpino (hambúrguer artesanal top) e Carne de Sol do Picuí — com pedido obrigatório do famoso Purê de Queijo!</p>
+        <div class="gastro-prato" data-pt="💡 Dica: Mercados Ver-o-Peso e São Brás + Ilha do Combu completam o circuito." data-en="💡 Tip: Ver-o-Peso, São Brás Market & Combu Island round out the circuit.">💡 Dica: Mercados Ver-o-Peso e São Brás + Ilha do Combu completam o circuito.</div>
+      </article>
+
+      <article class="gastro-card">
+        <div class="gastro-top"><span class="gastro-cat" data-pt="🍨 Sorveterias" data-en="🍨 Ice Cream">🍨 Sorveterias</span><span class="gastro-preco">Patrimônio de Belém</span></div>
+        <h3>Sorveteria Cairu, Blaus &amp; Santa Clara</h3>
+        <p data-pt="Cairu e Blaus estão entre as melhores do mundo com sabores amazônicos (bacuri, taperebá, cupuaçu, açaí, castanha-do-pará). No Umarizal, perto do Porpino Burger, a Sorveteria Santa Clara também é excelente!" data-en="Cairu and Blaus are among the world's best with Amazonian flavors (bacuri, taperebá, cupuaçu, açaí). In Umarizal near Porpino Burger, Sorveteria Santa Clara is also fantastic!">Cairu e Blaus estão entre as melhores do mundo com sabores amazônicos (bacuri, taperebá, cupuaçu, açaí, castanha-do-pará). No Umarizal, perto do Porpino Burger, a Sorveteria Santa Clara também é excelente!</p>
+        <div class="gastro-prato" data-pt="💡 Dica: prove o sorvete de bacuri na Estação das Docas ou passe na Santa Clara após o Porpino." data-en="💡 Tip: try bacuri ice cream at Estação das Docas or visit Santa Clara after Porpino.">💡 Dica: prove o sorvete de bacuri na Estação das Docas ou passe na Santa Clara após o Porpino.</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MAPA INTERATIVO -->
+  <section class="belem-section" id="mapa">
+    <div class="sec-head">
+      <div>
+        <h2 data-pt="Mapa Interativo de Belém (Pontos &amp; Restaurantes)" data-en="Interactive Map of Belém (Sights &amp; Dining)">Mapa Interativo de Belém (Pontos &amp; Restaurantes)</h2>
+        <p data-pt="Filtre por categoria e clique em qualquer marcador para abrir direto no Google Maps." data-en="Filter by category and click any pin to open directly in Google Maps.">Filtre por categoria e clique em qualquer marcador para abrir direto no Google Maps.</p>
+      </div>
+    </div>
+
+    <div class="mapa-filtros">
+      <button type="button" class="mapa-filtro-btn ativo" data-cat="todos" data-pt="Todos os pontos" data-en="All spots">Todos os pontos</button>
+      <button type="button" class="mapa-filtro-btn" data-cat="atracao" data-pt="🏛️ Pontos Turísticos" data-en="🏛️ Sights">🏛️ Pontos Turísticos</button>
+      <button type="button" class="mapa-filtro-btn" data-cat="favoritos" data-pt="🏆 Favoritos do Renato" data-en="🏆 Renato's Top Picks">🏆 Favoritos do Renato</button>
+      <button type="button" class="mapa-filtro-btn" data-cat="regional" data-pt="🌿 Gastronomia Paraense" data-en="🌿 Amazonian Food">🌿 Gastronomia Paraense</button>
+      <button type="button" class="mapa-filtro-btn" data-cat="noite" data-pt="🎶 Barco &amp; Música ao Vivo" data-en="🎶 Boat &amp; Live Music">🎶 Barco &amp; Música ao Vivo</button>
+      <button type="button" class="mapa-filtro-btn" data-cat="natureza" data-pt="🌴 Ilhas &amp; Natureza" data-en="🌴 Islands &amp; Nature">🌴 Ilhas &amp; Natureza</button>
+    </div>
+    <div id="mapaBelem" class="mapa-box" data-dia="0"></div>
+  </section>
+
+  <!-- VÍDEO PENNER VIAJANDO -->
+  <section class="belem-section">
+    <div class="video-box">
+      <div class="video-frame-wrap" id="pennerViajandoVideoSlot" data-video-key="hub">
+        <div class="video-placeholder">
+          <div class="video-play-icon">▶</div>
+          <strong style="font-size:17px" data-pt="Série Belém do Pará — Canal Penner Viajando" data-en="Belém do Pará Series — Penner Viajando">Série Belém do Pará — Canal Penner Viajando</strong>
+          <span style="font-size:13px;opacity:.85" data-pt="Novos vídeos em gravação! Inscreva-se no canal para acompanhar cada ponto turístico e restaurante na prática." data-en="New videos coming soon! Subscribe to see every spot and restaurant on video.">Novos vídeos em gravação! Inscreva-se no canal para acompanhar cada ponto turístico e restaurante na prática.</span>
+          <a href="https://www.youtube.com/@renatopenner" target="_blank" rel="noopener" class="btn-primario" style="margin-top:6px" data-pt="Acessar Canal no YouTube ↗" data-en="Visit YouTube Channel ↗">Acessar Canal no YouTube ↗</a>
+        </div>
+      </div>
+      <div>
+        <span class="belem-badge" data-pt="🎬 Integração YouTube" data-en="🎬 YouTube Integration">🎬 Integração YouTube</span>
+        <h2 style="font-family:'Newsreader',serif;font-size:28px;margin-bottom:10px" data-pt="Veja Belém pelos olhos de quem é daqui" data-en="See Belém through a local's eyes">Veja Belém pelos olhos de quem é daqui</h2>
+        <p style="color:var(--texto-corpo);font-size:15px;line-height:1.65;margin-bottom:16px" data-pt="Cada roteiro deste portal é acompanhado por vídeos reais no canal Penner Viajando mostrando preços, acesso, estacionamento, barcos para o Combu e a comida na mesa." data-en="Each itinerary is paired with real videos on the Penner Viajando channel showing prices, access, Combu boats, and the food on the table.">Cada roteiro deste portal é acompanhado por vídeos reais no canal Penner Viajando mostrando preços, acesso, estacionamento, barcos para o Combu e a comida na mesa.</p>
+        <a href="roteiro-belem-3-dias.html" class="btn-secundario" data-pt="Começar pelo Roteiro de 3 Dias →" data-en="Start with the 3-Day Guide →">Começar pelo Roteiro de 3 Dias →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AFILIADOS / PLANEJE SUA VIAGEM -->
+  <section class="belem-section">
+    <div class="sec-head">
+      <div>
+        <h2 data-pt="Planeje sua viagem para Belém com economia" data-en="Plan your Belém trip smartly">Planeje sua viagem para Belém com economia</h2>
+        <p data-pt="Parceiros oficiais selecionados pelo PennerTech Viagens para hospedagem, passeios, carro e passagens." data-en="Trusted partners curated by PennerTech Viagens for hotels, tours, car rentals, and flights.">Parceiros oficiais selecionados pelo PennerTech Viagens para hospedagem, passeios, carro e passagens.</p>
+      </div>
+    </div>
+    <div class="afiliados-grid">
+      <div class="afiliado-card">
+        <span>🏨</span>
+        <h3 data-pt="Hotéis em Belém (Umarizal / Nazaré)" data-en="Hotels in Belém (Umarizal / Nazaré)">Hotéis em Belém (Umarizal / Nazaré)</h3>
+        <p data-pt="Fique perto dos melhores restaurantes (Roxy Bar, Estilo Bistrô, Boulevard) com cancelamento grátis." data-en="Stay close to the top restaurants with free cancellation.">Fique perto dos melhores restaurantes (Roxy Bar, Estilo Bistrô, Boulevard) com cancelamento grátis.</p>
+        <a href="https://www.booking.com/city/br/belem.pt-br.html" target="_blank" rel="noopener sponsored" class="btn-secundario" data-pt="Ver Hotéis no Booking ↗" data-en="Check Hotels on Booking ↗">Ver Hotéis no Booking ↗</a>
+      </div>
+      <div class="afiliado-card">
+        <span>✈️</span>
+        <h3 data-pt="Passagens Aéreas para BEL" data-en="Flights to Belém (BEL)">Passagens Aéreas para BEL</h3>
+        <p data-pt="Compare tarifas de todas as companhias para o Aeroporto Internacional de Val-de-Cans." data-en="Compare fares across airlines to Val-de-Cans International Airport.">Compare tarifas de todas as companhias para o Aeroporto Internacional de Val-de-Cans.</p>
+        <a href="https://www.aviasales.com/?marker=812990" target="_blank" rel="noopener sponsored" class="btn-secundario" data-pt="Buscar Voos Baratos ↗" data-en="Search Cheap Flights ↗">Buscar Voos Baratos ↗</a>
+      </div>
+      <div class="afiliado-card">
+        <span>🚗</span>
+        <h3 data-pt="Aluguel de Carro (Mosqueiro / Salinas)" data-en="Car Rental (Mosqueiro / Day Trips)">Aluguel de Carro (Mosqueiro / Salinas)</h3>
+        <p data-pt="Essencial se você escolher o roteiro de 7 dias para explorar Mosqueiro ou praias do litoral." data-en="Essential for the 7-day itinerary to explore Mosqueiro or coastal beaches.">Essencial se você escolher o roteiro de 7 dias para explorar Mosqueiro ou praias do litoral.</p>
+        <a href="hospedagens.html" class="btn-secundario" data-pt="Ver Curadoria de Serviços →" data-en="View Travel Services →">Ver Curadoria de Serviços →</a>
+      </div>
+      <div class="afiliado-card">
+        <span>📱</span>
+        <h3 data-pt="Chip eSIM Internacional" data-en="International eSIM">Chip eSIM Internacional</h3>
+        <p data-pt="Internet 4G/5G imediata para turistas estrangeiros chegando a Belém." data-en="Instant 4G/5G data for international visitors arriving in Belém.">Internet 4G/5G imediata para turistas estrangeiros chegando a Belém.</p>
+        <a href="internacional-atracoes.html" class="btn-secundario" data-pt="Ver eSIM &amp; Dicas →" data-en="View eSIM &amp; Tips →">Ver eSIM &amp; Dicas →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="belem-section">
+    <div class="sec-head">
+      <div>
+        <h2 data-pt="Perguntas Frequentes de quem vai a Belém" data-en="Frequently Asked Questions about Belém">Perguntas Frequentes de quem vai a Belém</h2>
+      </div>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item aberto">
+        <button type="button" class="faq-q"><span data-pt="Qual o melhor bairro para se hospedar em Belém?" data-en="What is the best neighborhood to stay in Belém?">Qual o melhor bairro para se hospedar em Belém?</span><span class="faq-ico">−</span></button>
+        <div class="faq-a" data-pt="Umarizal e Nazaré são os melhores bairros para turistas: arborizados, seguros, perto de shoppings e a poucos minutos dos principais restaurantes da lista (Roxy Bar, Estilo Bistrô, Ver-o-Açaí, Mirakuru, Manga Jambu)." data-en="Umarizal and Nazaré are the best neighborhoods for visitors: leafy, convenient, and minutes away from the city's top dining spots.">Umarizal e Nazaré são os melhores bairros para turistas: arborizados, seguros, perto de shoppings e a poucos minutos dos principais restaurantes da lista (Roxy Bar, Estilo Bistrô, Ver-o-Açaí, Mirakuru, Manga Jambu).</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q"><span data-pt="Como funciona a famosa chuva da tarde em Belém?" data-en="How does the famous afternoon rain in Belém work?">Como funciona a famosa chuva da tarde em Belém?</span><span class="faq-ico">+</span></button>
+        <div class="faq-a" data-pt="Em Belém costuma chover forte por volta das 14h–15h e abrir sol logo depois. A regra de ouro do belenense é: faça passeios ao ar livre (Ver-o-Peso, Mangal, Combu) pela manhã e deixe almoços longos, museus ou shoppings para o início da tarde." data-en="Belém often gets a strong tropical shower around 2–3 PM, then clears right up. Do outdoor walks in the morning and schedule long lunches or indoor museums for early afternoon.">Em Belém costuma chover forte por volta das 14h–15h e abrir sol logo depois. A regra de ouro do belenense é: faça passeios ao ar livre (Ver-o-Peso, Mangal, Combu) pela manhã e deixe almoços longos, museus ou shoppings para o início da tarde.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q"><span data-pt="Açaí em Belém se toma doce ou salgado?" data-en="Is açaí in Belém eaten sweet or savory?">Açaí em Belém se toma doce ou salgado?</span><span class="faq-ico">+</span></button>
+        <div class="faq-a" data-pt="Em Belém, o açaí verdadeiro é grosso, puro e acompanha pratos salgados — principalmente peixe frito (filhote ou dourada), camarão e farinha d'água (com ou sem açúcar à parte). Prove no Ver-o-Açaí do Umarizal ou nos boxes do Ver-o-Peso!" data-en="In Belém, authentic açaí is thick, unsweetened, and served as a savory meal alongside fried Amazonian fish and manioc flour. Try it at Ver-o-Açaí Umarizal!">Em Belém, o açaí verdadeiro é grosso, puro e acompanha pratos salgados — principalmente peixe frito (filhote ou dourada), camarão e farinha d'água (com ou sem açúcar à parte). Prove no Ver-o-Açaí do Umarizal ou nos boxes do Ver-o-Peso!</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="belem-footer">
+  <div class="wrap belem-footer-grid">
+    <div>
+      <strong>PennerTech Viagens &amp; Penner Viajando</strong> — <span data-pt="Curadoria autêntica por Renato Penner (Belém, PA)." data-en="Authentic local curation by Renato Penner (Belém, PA).">Curadoria autêntica por Renato Penner (Belém, PA).</span>
+    </div>
+    <div class="belem-footer-links">
+      <a href="/">Início</a>
+      <a href="roteiro-belem-1-dia.html">1 Dia</a>
+      <a href="roteiro-belem-3-dias.html">3 Dias</a>
+      <a href="roteiro-belem-7-dias.html">7 Dias</a>
+      <a href="https://loja.pennertech.com.br" target="_blank" rel="noopener">Loja PennerTech ↗</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="js/belem-roteiros.js"></script>
+</body>
+</html>

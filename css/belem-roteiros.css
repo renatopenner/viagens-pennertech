@@ -1,0 +1,684 @@
+/* ==========================================================================
+   PennerTech Viagens — Roteiros de Belém do Pará (Luxe Explorer Editorial)
+   ========================================================================== */
+:root {
+  --bg: #faf8f5;
+  --bg2: #f4efe8;
+  --card: #ffffff;
+  --card-borda: rgba(0, 0, 0, 0.07);
+  --texto: #1c1917;
+  --texto-corpo: #44403c;
+  --texto-sub: #78716c;
+  --acento: #b45309;
+  --acento2: #92400e;
+  --acento-rgb: 180, 83, 9;
+  --verde: #047857;
+  --linha: #e7e2da;
+  --borda-suave: #e7e5e4;
+  --header-bg: rgba(250, 248, 245, 0.90);
+  --sombra: 0 8px 24px rgba(28, 25, 23, 0.05);
+  --sombra-hover: 0 16px 36px rgba(28, 25, 23, 0.10);
+}
+
+html[data-tema="escuro"] {
+  --bg: #141210;
+  --bg2: #1c1917;
+  --card: #211d1a;
+  --card-borda: rgba(255, 255, 255, 0.08);
+  --texto: #fafaf9;
+  --texto-corpo: #d6d3d1;
+  --texto-sub: #a8a29e;
+  --acento: #f59e0b;
+  --acento2: #fbbf24;
+  --acento-rgb: 245, 158, 11;
+  --verde: #10b981;
+  --linha: #2d2723;
+  --borda-suave: #3a332d;
+  --header-bg: rgba(20, 18, 16, 0.90);
+  --sombra: 0 8px 24px rgba(0, 0, 0, 0.30);
+  --sombra-hover: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--texto);
+}
+
+/* Toggle de Idioma PT / EN */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--borda-suave);
+  background: var(--card);
+  border-radius: 999px;
+  padding: 2px;
+  gap: 2px;
+}
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--texto-sub);
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.lang-btn.ativo {
+  background: var(--acento);
+  color: #ffffff;
+}
+
+/* Breadcrumb & Sub-nav dos roteiros */
+.belem-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--linha);
+  margin-bottom: 24px;
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--texto-sub);
+  flex-wrap: wrap;
+}
+.breadcrumb a {
+  color: var(--texto-sub);
+  font-weight: 600;
+}
+.breadcrumb a:hover {
+  color: var(--acento);
+}
+.roteiro-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.roteiro-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--borda-suave);
+  background: var(--card);
+  color: var(--texto);
+  font-size: 12.5px;
+  font-weight: 700;
+  transition: all 0.15s ease;
+}
+.roteiro-pill:hover {
+  border-color: var(--acento);
+  color: var(--acento);
+}
+.roteiro-pill.ativo {
+  background: var(--acento);
+  border-color: var(--acento);
+  color: #ffffff;
+}
+
+/* Hero Editorial Belém */
+.belem-hero {
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 32px;
+  align-items: center;
+  padding: 18px 0 36px;
+}
+.belem-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(var(--acento-rgb), 0.10);
+  color: var(--acento);
+  border: 1px solid rgba(var(--acento-rgb), 0.22);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  margin-bottom: 14px;
+}
+.belem-hero h1 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: clamp(32px, 4.4vw, 52px);
+  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--texto);
+}
+.belem-hero h1 em {
+  font-style: italic;
+  color: var(--acento);
+}
+.belem-lead {
+  color: var(--texto-corpo);
+  font-size: 16.5px;
+  line-height: 1.65;
+  margin-top: 16px;
+}
+.belem-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--texto-sub);
+}
+.belem-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg2);
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: var(--texto);
+}
+.belem-hero-media {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--sombra-hover);
+  border: 1px solid var(--card-borda);
+  aspect-ratio: 4 / 3;
+}
+.belem-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.belem-hero-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 28px 18px 14px;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.78));
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+/* Seções */
+.belem-section {
+  padding: 34px 0;
+  border-top: 1px solid var(--linha);
+}
+.sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.sec-head h2 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 600;
+  color: var(--texto);
+  line-height: 1.15;
+}
+.sec-head p {
+  color: var(--texto-sub);
+  font-size: 15px;
+  max-width: 640px;
+  margin-top: 6px;
+}
+
+/* Cards comparativos 1, 3, 7 dias */
+.comparativo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.plano-card {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--sombra);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.plano-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-hover);
+  border-color: var(--acento);
+}
+.plano-card.destaque {
+  border: 2px solid var(--acento);
+}
+.plano-img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+.plano-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.plano-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(28, 25, 23, 0.86);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+.plano-card.destaque .plano-tag {
+  background: var(--acento);
+}
+.plano-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.plano-body h3 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 22px;
+  color: var(--texto);
+  margin-bottom: 8px;
+}
+.plano-body p {
+  font-size: 14px;
+  color: var(--texto-corpo);
+  margin-bottom: 14px;
+}
+.plano-lista {
+  list-style: none;
+  margin-bottom: 18px;
+  display: grid;
+  gap: 7px;
+  font-size: 13.5px;
+  color: var(--texto-corpo);
+}
+.plano-lista li::before {
+  content: "✓ ";
+  color: var(--verde);
+  font-weight: 800;
+}
+.btn-primario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--acento);
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  margin-top: auto;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+.btn-primario:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+.btn-secundario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--bg2);
+  color: var(--texto) !important;
+  font-weight: 700;
+  font-size: 13.5px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--borda-suave);
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+.btn-secundario:hover {
+  border-color: var(--acento);
+  color: var(--acento) !important;
+}
+
+/* Timeline Dia a Dia */
+.dia-bloco {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: var(--sombra);
+}
+.dia-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--linha);
+  margin-bottom: 18px;
+}
+.dia-num {
+  display: inline-block;
+  background: var(--acento);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.dia-header h3 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 24px;
+  color: var(--texto);
+  margin-top: 6px;
+}
+.turnos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.turno-card {
+  background: var(--bg);
+  border: 1px solid var(--linha);
+  border-radius: 14px;
+  padding: 16px;
+}
+.turno-label {
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--acento);
+  margin-bottom: 6px;
+  display: block;
+}
+.turno-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--texto);
+  margin-bottom: 8px;
+}
+.turno-card p {
+  font-size: 13.8px;
+  color: var(--texto-corpo);
+  line-height: 1.6;
+}
+.dica-nato {
+  margin-top: 16px;
+  background: rgba(4, 120, 87, 0.08);
+  border-left: 4px solid var(--verde);
+  padding: 12px 16px;
+  border-radius: 0 12px 12px 0;
+  font-size: 13.8px;
+  color: var(--texto);
+}
+.dica-nato strong {
+  color: var(--verde);
+}
+
+/* Gastronomia Grid */
+.gastro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+}
+.gastro-card {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: var(--sombra);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.gastro-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.gastro-cat {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(var(--acento-rgb), 0.12);
+  color: var(--acento);
+}
+.gastro-preco {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--verde);
+}
+.gastro-card h3 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 20px;
+  color: var(--texto);
+}
+.gastro-card p {
+  font-size: 13.5px;
+  color: var(--texto-corpo);
+  line-height: 1.55;
+}
+.gastro-prato {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px dashed var(--linha);
+  font-size: 12.5px;
+  color: var(--texto-sub);
+}
+
+/* Mapa Interativo Leaflet */
+.mapa-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.mapa-filtro-btn {
+  border: 1px solid var(--borda-suave);
+  background: var(--card);
+  color: var(--texto-corpo);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.mapa-filtro-btn.ativo {
+  background: var(--acento);
+  border-color: var(--acento);
+  color: #ffffff;
+}
+.mapa-box {
+  width: 100%;
+  height: 440px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--card-borda);
+  box-shadow: var(--sombra);
+  z-index: 1;
+}
+
+/* Slot de Vídeo YouTube — Penner Viajando */
+.video-box {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: var(--sombra);
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+  align-items: center;
+}
+.video-frame-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1c1917, #292524);
+  border: 1px solid var(--borda-suave);
+}
+.video-frame-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.video-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  color: #fafaf9;
+  gap: 10px;
+}
+.video-play-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #dc2626;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  box-shadow: 0 10px 24px rgba(220, 38, 38, 0.4);
+}
+
+/* Bloco de Afiliados & Serviços */
+.afiliados-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+.afiliado-card {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: var(--sombra);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.afiliado-card:hover {
+  border-color: var(--acento);
+  transform: translateY(-2px);
+}
+.afiliado-card span {
+  font-size: 26px;
+}
+.afiliado-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--texto);
+}
+.afiliado-card p {
+  font-size: 13px;
+  color: var(--texto-sub);
+  margin-bottom: 6px;
+}
+
+/* FAQ Acordeão */
+.faq-list {
+  display: grid;
+  gap: 10px;
+}
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--card-borda);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.faq-q {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 16px 20px;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--texto);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+.faq-a {
+  display: none;
+  padding: 0 20px 16px;
+  font-size: 14.2px;
+  color: var(--texto-corpo);
+  line-height: 1.6;
+}
+.faq-item.aberto .faq-a {
+  display: block;
+}
+
+/* Footer */
+.belem-footer {
+  border-top: 1px solid var(--linha);
+  padding: 32px 0 44px;
+  margin-top: 28px;
+  font-size: 13px;
+  color: var(--texto-sub);
+}
+.belem-footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+}
+.belem-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.belem-footer-links a {
+  color: var(--texto-sub);
+  font-weight: 600;
+}
+.belem-footer-links a:hover {
+  color: var(--acento);
+}
+
+@media (max-width: 900px) {
+  .belem-hero,
+  .comparativo-grid,
+  .turnos-grid,
+  .video-box {
+    grid-template-columns: 1fr;
+  }
+  .mapa-box {
+    height: 350px;
+  }
+}
