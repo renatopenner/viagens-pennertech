@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "o-que-fazer-em-belem-guia-completo.html",
+    "titulo": "O que fazer em Belém do Pará: os 21 lugares essenciais por um belenense nato",
+    "resumo": "De Parque da Cidade, Utinga, Mangal das Garças, Nova Doca e Porto Futuro 1 e 2 ao Ver-o-Peso, Forte do Castelo, Basílica de Nazaré e Mercado de São Brás — história, fotos reais e por que recomendo cada um.",
+    "categoria": "Belém & Amazônia",
+    "tags": ["belem", "1 dia", "3 dias", "7 dias", "pontos turisticos"],
+    "data": "2026-12-28",
+    "tempoLeitura": "9 min",
+    "imagem": "../img/belem-parque-da-cidade.jpg"
+  },
+  {
+    "slug": "melhores-restaurantes-de-belem.html",
+    "titulo": "Onde comer em Belém do Pará: os melhores restaurantes na ordem de quem mora lá",
+    "resumo": "Ranking real sem jabá: #1 Roxy Bar (Senador Lemos), #2 Estilo Bistrô, La Traviata, Velho Moinho, Tio Armênio, Ver-o-Açaí Umarizal, Casa do Saulo, Mirakuru, Villa Plaza, Pemanet, Porto Ver-o-Rio, Cairu e Blaus.",
+    "categoria": "Gastronomia",
+    "tags": ["belem", "restaurantes", "gastronomia", "acai", "sorveteria"],
+    "data": "2026-12-28",
+    "tempoLeitura": "8 min",
+    "imagem": "../img/belem-estacao-das-docas.jpg?v=20261228"
+  },
+  {
+    "slug": "icoaraci-mosqueiro-salinas-7-dias.html",
+    "titulo": "O que fazer em Belém em 7 dias: Icoaraci, Mosqueiro e Salinas como um paraense",
+    "resumo": "Extensão completa saindo de Belém: orla ventosa e barracas de coco em Icoaraci, Chácara Laqua Bianca e O Japonês no caminho de Mosqueiro, Canto da Ilha no Murubira e os melhores resorts e restaurantes de Salinas.",
+    "categoria": "7 Dias & Litoral",
+    "tags": ["belem", "7 dias", "icoaraci", "mosqueiro", "salinas"],
+    "data": "2026-12-28",
+    "tempoLeitura": "7 min",
+    "imagem": "../img/belem-icoaraci.jpg?v=20261228"
+  }
+]
