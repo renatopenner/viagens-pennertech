@@ -111,4 +111,60 @@
     initTema();
     initBlog();
   });
+
+  // TELEMETRIA OFICIAL PENNERSERVER2 (BLOG PENNER VIAJANDO)
+  (function () {
+    var EPS = [
+      "https://baixa.duckdns.org:8095/monitor/api/web-analytics/hit",
+      "https://pennerflix.duckdns.org:8095/monitor/api/web-analytics/hit",
+      "https://pennerserver2.tail69feb4.ts.net/monitor/api/web-analytics/hit"
+    ];
+
+    function sendHit(tipo, extra) {
+      var payload = {
+        site: "viagens",
+        type: tipo || "pageview",
+        path: location.pathname || "/blog/",
+        ref: document.referrer || "",
+        target: (extra && extra.target) || "",
+        label: (extra && extra.label) || ""
+      };
+      var body = JSON.stringify(payload);
+      for (var i = 0; i < EPS.length; i++) {
+        try {
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon(EPS[i], body);
+            return;
+          } else {
+            fetch(EPS[i], {
+              method: "POST",
+              headers: { "Content-Type": "text/plain;charset=UTF-8" },
+              body: body,
+              keepalive: true
+            });
+            return;
+          }
+        } catch (e) {}
+      }
+    }
+
+    if (document.readyState === "complete") sendHit("pageview");
+    else window.addEventListener("load", function () { sendHit("pageview"); });
+
+    document.addEventListener("click", function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest("a") : null;
+      if (!a) return;
+      var h = a.href || "", tgt = "";
+      if (h.indexOf("booking.com") !== -1 || h.indexOf("p=4115") !== -1) tgt = "booking";
+      else if (h.indexOf("aviasales") !== -1) tgt = "aviasales";
+      else if (h.indexOf("viator") !== -1 || h.indexOf("awinmid=10476") !== -1 || h.indexOf("p=3249") !== -1) tgt = "viator";
+      else if (h.indexOf("decolar") !== -1) tgt = "decolar";
+      else if (h.indexOf("rentcars") !== -1) tgt = "rentcars";
+      else if (h.indexOf("trip.com") !== -1) tgt = "trip";
+      else if (h.indexOf("melhorseguro") !== -1) tgt = "seguro";
+      else if (h.indexOf("esimprime") !== -1) tgt = "esim";
+      else if (h.indexOf("thefork") !== -1 || h.indexOf("primeiramesa") !== -1 || h.indexOf("duogourmet") !== -1) tgt = "gastronomia";
+      if (tgt) sendHit("click", { target: tgt, label: (a.innerText || "").trim().slice(0, 50) });
+    });
+  })();
 })();
